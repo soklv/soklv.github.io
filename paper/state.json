@@ -6,7 +6,7 @@
  "warmup_archive": "paper/archive/warmup-2026-11-04.json",
  "start_cash": 1000.0,
  "fee_rate": 0.001,
- "cash": 318.226036591024,
+ "cash": 287.2,
  "positions": {
   "XAUTUSDT": {
    "qty": 0.01617947,
@@ -27,6 +27,14 @@
   "USDJPY": {
    "qty": 0.10655082,
    "avg_cost": 159.83
+  },
+  "RQQQUSDT": {
+   "qty": 0.02404875,
+   "avg_cost": 661.57
+  },
+  "JP225": {
+   "qty": 0.00025149,
+   "avg_cost": 60121.67
   }
  },
  "trades": [
@@ -381,127 +389,163 @@
    "fee": 0.1353,
    "cash_after": 318.23,
    "reason": "7d return -8.2% < -8% -> cut position in half (rules v1.6)"
+  },
+  {
+   "date": "2026-11-30",
+   "kind": "live",
+   "action": "BUY",
+   "symbol": "RQQQUSDT",
+   "qty": 0.02404875,
+   "price": 660.9112,
+   "fee": 0.0159,
+   "cash_after": 302.32,
+   "reason": "7d +4.3% > +1% and close > 30d average (659)"
+  },
+  {
+   "date": "2026-11-30",
+   "kind": "live",
+   "action": "BUY",
+   "symbol": "JP225",
+   "qty": 0.00025149,
+   "price": 60062.5,
+   "fee": 0.0151,
+   "cash_after": 287.2,
+   "reason": "7d +6.7% > +1% and close > 30d average (60054)"
   }
  ],
  "equity_history": [
   {
    "date": "2026-11-04",
-   "equity": 963.63
+   "equity": 964.08
   },
   {
    "date": "2026-11-05",
-   "equity": 955.65
+   "equity": 954.79
   },
   {
    "date": "2026-11-06",
-   "equity": 955.09
+   "equity": 954.52
   },
   {
    "date": "2026-11-07",
-   "equity": 955.01
+   "equity": 954.42
   },
   {
    "date": "2026-11-08",
-   "equity": 956.09
+   "equity": 955.95
   },
   {
    "date": "2026-11-09",
-   "equity": 960.5
+   "equity": 960.9
   },
   {
    "date": "2026-11-10",
-   "equity": 958.31
+   "equity": 959.09
   },
   {
    "date": "2026-11-11",
-   "equity": 955.03
+   "equity": 956.09
   },
   {
    "date": "2026-11-12",
-   "equity": 952.21
+   "equity": 952.89
   },
   {
    "date": "2026-11-13",
-   "equity": 949.65
+   "equity": 950.11
   },
   {
    "date": "2026-11-14",
-   "equity": 949.42
+   "equity": 949.87
   },
   {
    "date": "2026-11-15",
-   "equity": 950.36
+   "equity": 950.83
   },
   {
    "date": "2026-11-16",
-   "equity": 946.29
+   "equity": 945.86
   },
   {
    "date": "2026-11-17",
-   "equity": 937.39
+   "equity": 937.21
   },
   {
    "date": "2026-11-18",
-   "equity": 928.85
+   "equity": 928.6
   },
   {
    "date": "2026-11-19",
-   "equity": 917.07
+   "equity": 915.68
   },
   {
    "date": "2026-11-20",
-   "equity": 905.32
+   "equity": 903.03
   },
   {
    "date": "2026-11-21",
-   "equity": 905.42
+   "equity": 903.23
   },
   {
    "date": "2026-11-22",
-   "equity": 908.5
+   "equity": 907.32
   },
   {
    "date": "2026-11-23",
-   "equity": 916.77
+   "equity": 915.55
   },
   {
    "date": "2026-11-24",
-   "equity": 912.75
+   "equity": 910.82
   },
   {
    "date": "2026-11-25",
-   "equity": 912.82
+   "equity": 911.61
   },
   {
    "date": "2026-11-26",
-   "equity": 914.52
+   "equity": 913.53
   },
   {
    "date": "2026-11-27",
+   "equity": 924.29
+  },
+  {
+   "date": "2026-11-28",
+   "equity": 924.68
+  },
+  {
+   "date": "2026-11-29",
    "equity": 925.02
+  },
+  {
+   "date": "2026-11-30",
+   "equity": 923.73
   }
  ],
- "last_processed": "2026-11-27",
+ "last_processed": "2026-11-30",
  "review": {
-  "checked_utc": "2026-11-28 09:13 UTC",
+  "checked_utc": "2026-12-01 10:28 UTC",
   "checks": {
    "ledger": "PASS",
-   "equity": "PASS",
+   "equity": "FIXED (max drift 2.29 USDT)",
    "rules": "PASS",
    "fresh": "PASS",
    "page": "PASS",
    "sitemap": "PASS"
   },
-  "repairs": [],
+  "repairs": [
+   "equity_history recomputed from real closes"
+  ],
   "analytics": {
-   "pnl_pct": -7.5,
-   "hold_btc_pct": -21.68,
-   "hold_eth_pct": -26.78,
-   "max_drawdown_pct": -9.47,
+   "pnl_pct": -7.63,
+   "hold_btc_pct": -19.75,
+   "hold_eth_pct": -24.3,
+   "max_drawdown_pct": -9.7,
    "sell_win_rate": 0.0,
-   "fees_usdt": 1.23,
-   "avg_exposure_pct": 70.0,
-   "window": "2026-11-04..2026-11-27"
+   "fees_usdt": 1.26,
+   "avg_exposure_pct": 69.0,
+   "window": "2026-11-04..2026-11-30"
   },
   "verdict": "OK"
  }
