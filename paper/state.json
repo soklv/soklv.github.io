@@ -6,7 +6,7 @@
  "warmup_archive": "paper/archive/warmup-2026-11-04.json",
  "start_cash": 1000.0,
  "fee_rate": 0.001,
- "cash": 287.2,
+ "cash": 233.93,
  "positions": {
   "XAUTUSDT": {
    "qty": 0.01617947,
@@ -25,16 +25,20 @@
    "avg_cost": 24416.11
   },
   "USDJPY": {
-   "qty": 0.10655082,
-   "avg_cost": 159.83
+   "qty": 0.18306468,
+   "avg_cost": 160.27
   },
   "RQQQUSDT": {
-   "qty": 0.02404875,
-   "avg_cost": 661.57
+   "qty": 0.04568002,
+   "avg_cost": 662.65
   },
   "JP225": {
-   "qty": 0.00025149,
-   "avg_cost": 60121.67
+   "qty": 0.00046323,
+   "avg_cost": 60617.83
+  },
+  "RSPYUSDT": {
+   "qty": 0.01847417,
+   "avg_cost": 738.33
   }
  },
  "trades": [
@@ -411,124 +415,172 @@
    "fee": 0.0151,
    "cash_after": 287.2,
    "reason": "7d +6.7% > +1% and close > 30d average (60054)"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "live",
+   "action": "BUY",
+   "symbol": "RQQQUSDT",
+   "qty": 0.02163127,
+   "price": 663.19,
+   "fee": 0.0144,
+   "cash_after": 272.84,
+   "reason": "7d +8.6% > +1% and close > 30d average (658)"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "live",
+   "action": "BUY",
+   "symbol": "RSPYUSDT",
+   "qty": 0.01847417,
+   "price": 737.59,
+   "fee": 0.0136,
+   "cash_after": 259.2,
+   "reason": "7d +5.5% > +1% and close > 30d average (735)"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "live",
+   "action": "BUY",
+   "symbol": "JP225",
+   "qty": 0.00021174,
+   "price": 61144.5,
+   "fee": 0.013,
+   "cash_after": 246.24,
+   "reason": "7d +5.7% > +1% and close > 30d average (59939)"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "live",
+   "action": "BUY",
+   "symbol": "USDJPY",
+   "qty": 0.07651386,
+   "price": 160.725,
+   "fee": 0.0123,
+   "cash_after": 233.93,
+   "reason": "7d +1.1% > +1% and close > 30d average (159)"
   }
  ],
  "equity_history": [
   {
    "date": "2026-11-04",
-   "equity": 964.08
+   "equity": 964.04
   },
   {
    "date": "2026-11-05",
-   "equity": 954.79
+   "equity": 953.55
   },
   {
    "date": "2026-11-06",
-   "equity": 954.52
+   "equity": 953.56
   },
   {
    "date": "2026-11-07",
-   "equity": 954.42
+   "equity": 953.41
   },
   {
    "date": "2026-11-08",
-   "equity": 955.95
+   "equity": 955.63
   },
   {
    "date": "2026-11-09",
-   "equity": 960.9
+   "equity": 960.91
   },
   {
    "date": "2026-11-10",
-   "equity": 959.09
+   "equity": 959.71
   },
   {
    "date": "2026-11-11",
-   "equity": 956.09
+   "equity": 957.07
   },
   {
    "date": "2026-11-12",
-   "equity": 952.89
+   "equity": 953.35
   },
   {
    "date": "2026-11-13",
-   "equity": 950.11
+   "equity": 950.33
   },
   {
    "date": "2026-11-14",
-   "equity": 949.87
+   "equity": 950.08
   },
   {
    "date": "2026-11-15",
-   "equity": 950.83
+   "equity": 951.03
   },
   {
    "date": "2026-11-16",
-   "equity": 945.86
+   "equity": 944.98
   },
   {
    "date": "2026-11-17",
-   "equity": 937.21
+   "equity": 936.53
   },
   {
    "date": "2026-11-18",
-   "equity": 928.6
+   "equity": 927.82
   },
   {
    "date": "2026-11-19",
-   "equity": 915.68
+   "equity": 913.52
   },
   {
    "date": "2026-11-20",
-   "equity": 903.03
+   "equity": 899.88
   },
   {
    "date": "2026-11-21",
-   "equity": 903.23
+   "equity": 900.22
   },
   {
    "date": "2026-11-22",
-   "equity": 907.32
+   "equity": 905.62
   },
   {
    "date": "2026-11-23",
-   "equity": 915.55
+   "equity": 913.61
   },
   {
    "date": "2026-11-24",
-   "equity": 910.82
+   "equity": 907.98
   },
   {
    "date": "2026-11-25",
-   "equity": 911.61
+   "equity": 909.84
   },
   {
    "date": "2026-11-26",
-   "equity": 913.53
+   "equity": 912.03
   },
   {
    "date": "2026-11-27",
-   "equity": 924.29
+   "equity": 923.13
   },
   {
    "date": "2026-11-28",
-   "equity": 924.68
+   "equity": 923.8
   },
   {
    "date": "2026-11-29",
-   "equity": 925.02
+   "equity": 924.33
   },
   {
    "date": "2026-11-30",
-   "equity": 923.73
+   "equity": 922.88
+  },
+  {
+   "date": "2026-12-01",
+   "equity": 924.5
   }
  ],
- "last_processed": "2026-11-30",
+ "last_processed": "2026-12-01",
  "review": {
-  "checked_utc": "2026-12-01 10:28 UTC",
+  "checked_utc": "2026-12-02 11:04 UTC",
   "checks": {
    "ledger": "PASS",
-   "equity": "FIXED (max drift 2.29 USDT)",
+   "equity": "FIXED (max drift 3.15 USDT)",
    "rules": "PASS",
    "fresh": "PASS",
    "page": "PASS",
@@ -538,14 +590,14 @@
    "equity_history recomputed from real closes"
   ],
   "analytics": {
-   "pnl_pct": -7.63,
-   "hold_btc_pct": -19.75,
-   "hold_eth_pct": -24.3,
-   "max_drawdown_pct": -9.7,
+   "pnl_pct": -7.55,
+   "hold_btc_pct": -21.52,
+   "hold_eth_pct": -25.99,
+   "max_drawdown_pct": -10.01,
    "sell_win_rate": 0.0,
-   "fees_usdt": 1.26,
-   "avg_exposure_pct": 69.0,
-   "window": "2026-11-04..2026-11-30"
+   "fees_usdt": 1.32,
+   "avg_exposure_pct": 70.0,
+   "window": "2026-11-04..2026-12-01"
   },
   "verdict": "OK"
  }
