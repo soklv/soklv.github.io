@@ -17,5 +17,6 @@
 - [The Real Sky](https://www.sok.lv/horoscope/) | [Dated Issue](https://www.sok.lv/sky/2026-12-07/)
 - [Markets Digest](https://www.sok.lv/markets/) | [Dated Issue](https://www.sok.lv/markets/2026-12-07/)
 - [Paper Trading Desk](https://www.sok.lv/paper/)
+- [Live Network Telemetry ($0.00 infra)](https://www.sok.lv/live/)
 - [Archive (26 days)](https://www.sok.lv/archive/)
 - [Sitemap](https://www.sok.lv/sitemap.xml) | [RSS](https://www.sok.lv/rss.xml) | [News Sitemap](https://www.sok.lv/news-sitemap.xml)
