@@ -19,4 +19,5 @@
 - [Paper Trading Desk](https://www.sok.lv/paper/)
 - [Live Network Telemetry ($0.00 infra)](https://www.sok.lv/live/)
 - [Archive (27 days)](https://www.sok.lv/archive/)
+- [About & Methodology](https://www.sok.lv/about/) | [Contact](https://www.sok.lv/contact/) | [Privacy](https://www.sok.lv/privacy/)
 - [Sitemap](https://www.sok.lv/sitemap.xml) | [RSS](https://www.sok.lv/rss.xml) | [News Sitemap](https://www.sok.lv/news-sitemap.xml)
