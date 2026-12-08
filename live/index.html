@@ -53,8 +53,13 @@
 </div>
 <div class="card">
 <h2>Network Output (6 Domains)</h2>
-<table><thead><tr><th>Site</th><th>Live Items</th><th>Coverage / Progress</th><th>Engine Deploys</th></tr></thead><tbody><tr><td><a href="https://be850.sok.lv/">Book850</a></td><td>81</td><td>Ch 81/850 (then)</td><td>1</td></tr><tr><td><a href="https://eli5.sok.lv/">ELI5</a></td><td>352</td><td>352 pages (185 deferred quarantined)</td><td>1</td></tr><tr><td><a href="https://skychapter.sok.lv/">Sky Chapter</a></td><td>16</td><td>16 daily chapters</td><td>5</td></tr><tr><td><a href="https://vita.sok.lv/">Vita</a></td><td>8</td><td>8 notes (8 topics rotated)</td><td>3</td></tr><tr><td><a href="https://papersky.sok.lv/">Paper Sky</a></td><td>11</td><td>11 market chapters</td><td>3</td></tr><tr><td><a href="https://www.sok.lv/">sok.lv Hub</a></td><td>27</td><td>27 daily hub archives</td><td>0</td></tr></tbody></table>
+<table><thead><tr><th>Site</th><th>Live Items</th><th>Coverage / Progress</th><th>Engine Deploys</th></tr></thead><tbody><tr><td><a href="https://be850.sok.lv/">Book850</a></td><td>81</td><td>Ch 81/850 (then) + 375 Vol.II</td><td>1</td></tr><tr><td><a href="https://eli5.sok.lv/">ELI5</a></td><td>352</td><td>352 pages (46 queued, 185 deferred)</td><td>1</td></tr><tr><td><a href="https://skychapter.sok.lv/">Sky Chapter</a></td><td>16</td><td>16 daily chapters</td><td>5</td></tr><tr><td><a href="https://vita.sok.lv/">Vita</a></td><td>8</td><td>8 notes (8 topics rotated)</td><td>3</td></tr><tr><td><a href="https://papersky.sok.lv/">Paper Sky</a></td><td>11</td><td>11 market chapters</td><td>3</td></tr><tr><td><a href="https://www.sok.lv/">sok.lv Hub</a></td><td>27</td><td>27 daily hub archives</td><td>0</td></tr></tbody></table>
 <p class="note">Total published items across the 6 sites: <b>495</b> &middot; Validated sok-engine production deploys in DuckDB: <b>13</b>.</p>
+</div>
+<div class="card">
+<h2>Pipeline Timing &amp; Token Quota Health</h2>
+<p class="sub" style="margin-bottom:.6rem">24h tracked quota: <b>0</b> tokens across <b>0</b> LLM calls (free-tier pool).</p>
+<table><thead><tr><th>Contour</th><th>Status</th><th>Total</th><th>Model / Tokens</th><th>24h OK/SKIP/ERR</th><th>Step Breakdown</th></tr></thead><tbody><tr><td><b>sok-trade-4h</b></td><td>pending</td><td>0 ms</td><td>0-tok deterministic (0 tok)</td><td>0/0/0</td><td style="font-size:.82rem">-</td></tr><tr><td><b>vita</b></td><td>pending</td><td>0 ms</td><td>0-tok deterministic (0 tok)</td><td>0/0/0</td><td style="font-size:.82rem">-</td></tr><tr><td><b>paper-sky</b></td><td>pending</td><td>0 ms</td><td>0-tok deterministic (0 tok)</td><td>0/0/0</td><td style="font-size:.82rem">-</td></tr><tr><td><b>skychapter</b></td><td>pending</td><td>0 ms</td><td>0-tok deterministic (0 tok)</td><td>0/0/0</td><td style="font-size:.82rem">-</td></tr><tr><td><b>be850</b></td><td>pending</td><td>0 ms</td><td>0-tok deterministic (0 tok)</td><td>0/0/0</td><td style="font-size:.82rem">-</td></tr><tr><td><b>eli5</b></td><td>pending</td><td>0 ms</td><td>0-tok deterministic (0 tok)</td><td>0/0/0</td><td style="font-size:.82rem">-</td></tr><tr><td><b>soklv</b></td><td>pending</td><td>0 ms</td><td>0-tok deterministic (0 tok)</td><td>0/0/0</td><td style="font-size:.82rem">-</td></tr><tr><td><b>backup-daily</b></td><td>pending</td><td>0 ms</td><td>0-tok deterministic (0 tok)</td><td>0/0/0</td><td style="font-size:.82rem">-</td></tr><tr><td><b>youtube-sync</b></td><td>pending</td><td>0 ms</td><td>0-tok deterministic (0 tok)</td><td>0/0/0</td><td style="font-size:.82rem">-</td></tr></tbody></table>
 </div>
 <div class="card">
 <h2>Simulated Paper Desk (sok-trade)</h2>
@@ -75,7 +80,7 @@
 <tr><td>ELI5 Broken-Video Quarantine</td><td>185 unreachable YouTube IDs excluded deterministically (0 broken pages deployed)</td></tr>
 <tr><td>Active Automation</td><td>8 systemd timers &middot; 0 broken deploys</td></tr>
 <tr><td>Cost Discipline</td><td>$0.00 infra / $0.00 paid API / 0 telemetry LLM tokens</td></tr>
-<tr><td>Latest 7-DB Archive</td><td><code>sok-db-2026-12-07.tar.zst</code> (14-day local retention + verified restore)</td></tr>
+<tr><td>Latest 7-DB Archive</td><td><code>sok-db-2026-12-08.tar.zst</code> (14-day local retention + verified restore)</td></tr>
 </tbody></table>
 </div>
 <div class="card">
@@ -83,7 +88,7 @@
 <pre class="social">sok.lv Live Telemetry (2026-12-08) — $0.00 infra/API cost, 0 telemetry LLM tokens.
 Network output: 495 live items — Book850 81/850 (&#x27;then&#x27;), ELI5 352 pages, Sky Chapter 16, Vita 8, Paper Sky 11, sok.lv 27 editions.
 Simulated paper desk: $1,000.00 equity | 0.00% max drawdown | 50/50 WAIT decisions | 41 hit / 7 partial scored reviews.
-Self-healing &amp; backups: 6/6 site validators active | 185 broken ELI5 videos quarantined | 7-DB archive sok-db-2026-12-07.tar.zst.
+Self-healing &amp; backups: 6/6 site validators active | 185 broken ELI5 videos quarantined | 7-DB archive sok-db-2026-12-08.tar.zst.
 Dashboard: https://www.sok.lv/live/</pre>
 </div>
 <footer>&copy; 2026 sok.lv &middot; <a href="https://www.sok.lv/">home</a> &middot; <a href="https://be850.sok.lv/">be850</a> &middot; <a href="https://eli5.sok.lv/">eli5</a> &middot; <a href="https://skychapter.sok.lv/">skychapter</a> &middot; <a href="https://vita.sok.lv/">vita</a> &middot; <a href="https://papersky.sok.lv/">papersky</a> &middot; <a href="https://www.sok.lv/horoscope/">sky</a> &middot; <a href="https://www.sok.lv/markets/">markets</a> &middot; <a href="https://www.sok.lv/paper/">paper</a> &middot; <a href="https://www.sok.lv/live/">live</a> &middot; <a href="https://www.sok.lv/archive/">archive</a> &middot; <a href="https://www.sok.lv/about/">about</a> &middot; <a href="https://www.sok.lv/privacy/">privacy</a></footer>
