@@ -1,6 +1,6 @@
 # sok.lv — Network Hub
 
-> Independent publishing network in Riga, Latvia. Updated 2026-12-09.
+> Independent publishing network in Latvia. Updated 2026-12-09.
 > Aggregates six specialized subdomains and daily ephemeris/markets snapshots.
 
 ## Sibling Sites
