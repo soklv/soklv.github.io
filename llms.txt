@@ -1,13 +1,14 @@
 # sok.lv — Network Hub
 
 > Independent publishing network in Riga, Latvia. Updated 2026-12-08.
-> Aggregates five specialized subdomains and daily ephemeris/markets snapshots.
+> Aggregates six specialized subdomains and daily ephemeris/markets snapshots.
 
 ## Sibling Sites
 
 - [Book850](https://be850.sok.lv/): Chapter 81 (then) — spiral novel using Ogden's 850 Basic English words (https://be850.sok.lv/then/)
 - [ELI5](https://eli5.sok.lv/): 357 explainer articles with videos — latest: Country or Continent? How America Got Its Name (https://eli5.sok.lv/america-name-country-or-continent/)
-- [Sky Chapter](https://skychapter.sok.lv/): Daily computed-ephemeris story — latest (2026-12-09): Sky Chapter · The New Moon Ignition
+- [Neural](https://neural.sok.lv/): Profi-ELI5 daily AI briefings — latest (2026-12-09): Sparse Edit Maps Deliver Fast, Drift-Free Multi-Turn Image Editing
+- [Sky Chapter](https://skychapter.sok.lv/): Daily computed-ephemeris story — latest (2026-12-10): Sky Chapter · The Friction of First Intent
 - [Vita](https://vita.sok.lv/): Evidence-led micronutrient notes — latest (2026-12-09): Iron — The Inorganic Element That Forges Oxygen Transport and Cellular Energy
 - [Paper Sky](https://papersky.sok.lv/): Transparent simulated paper-trading journal — latest (2026-12-09): Chapter 12 · Waiting Beneath the 4H Resistance (equity $1000.00)
 
