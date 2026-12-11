@@ -1,25 +1,25 @@
 # sok.lv — Network Hub
 
-> Independent publishing network in Latvia. Updated 2026-12-10.
+> Independent publishing network in Latvia. Updated 2026-12-11.
 > Aggregates seven specialized subdomains and daily ephemeris/markets snapshots.
 
 ## Sibling Sites
 
 - [Book850](https://be850.sok.lv/): Chapter 81 (then) — spiral novel using Ogden's 850 Basic English words (https://be850.sok.lv/then/)
-- [ELI5](https://eli5.sok.lv/): 362 explainer articles with videos — latest: Country or Continent? How America Got Its Name (https://eli5.sok.lv/america-name-country-or-continent/)
-- [Neural](https://neural.sok.lv/): Profi-ELI5 daily AI briefings — latest (2026-12-10): A Simple World Action Model Strips Out Denoising for Fast Control
-- [Arcana](https://arcana.sok.lv/): Daily 3-card Tarot serial & 78-card spread — latest (2026-12-10): The Architecture of Endurance Under a Fresh New Moon
-- [Sky Chapter](https://skychapter.sok.lv/): Daily computed-ephemeris story — latest (2026-12-11): Sky Chapter · The Architecture of Endurance
-- [Vita](https://vita.sok.lv/): Evidence-led micronutrient notes — latest (2026-12-10): Vitamin E — Molecular bodyguard of the cell membrane bilayer
-- [Paper Sky](https://papersky.sok.lv/): Transparent simulated paper-trading journal — latest (2026-12-10): Chapter 13 · The Friction of First Intent (equity $1000.00)
+- [ELI5](https://eli5.sok.lv/): 367 explainer articles with videos — latest: Country or Continent? How America Got Its Name (https://eli5.sok.lv/america-name-country-or-continent/)
+- [Neural](https://neural.sok.lv/): Profi-ELI5 daily AI briefings — latest (2026-12-11): Behavioral Hijacking of World Models: Two-Stage Adversarial Attacks
+- [Arcana](https://arcana.sok.lv/): Daily 3-card Tarot serial & 78-card spread — latest (2026-12-11): The Architecture of Endurance: Pausing Before the Spark Sparks
+- [Sky Chapter](https://skychapter.sok.lv/): Daily computed-ephemeris story — latest (2026-12-12): Sky Chapter · Fortifying the Foundation
+- [Vita](https://vita.sok.lv/): Evidence-led micronutrient notes — latest (2026-12-11): Selenium — The Earth-Bound Catalyst of Antioxidant Shields and Thyroid Harmony
+- [Paper Sky](https://papersky.sok.lv/): Transparent simulated paper-trading journal — latest (2026-12-11): Chapter 14 · The Architecture of Endurance (equity $1000.00)
 
 ## Hub Pages
 
 - [Home](https://www.sok.lv/): Daily hub overview & Book850 hero
-- [The Real Sky](https://www.sok.lv/horoscope/) | [Dated Issue](https://www.sok.lv/sky/2026-12-10/)
-- [Markets Digest](https://www.sok.lv/markets/) | [Dated Issue](https://www.sok.lv/markets/2026-12-10/)
+- [The Real Sky](https://www.sok.lv/horoscope/) | [Dated Issue](https://www.sok.lv/sky/2026-12-11/)
+- [Markets Digest](https://www.sok.lv/markets/) | [Dated Issue](https://www.sok.lv/markets/2026-12-11/)
 - [Paper Trading Desk](https://www.sok.lv/paper/)
 - [Live Network Telemetry ($0.00 infra)](https://www.sok.lv/live/)
-- [Archive (29 days)](https://www.sok.lv/archive/)
+- [Archive (30 days)](https://www.sok.lv/archive/)
 - [About & Methodology](https://www.sok.lv/about/) | [Contact](https://www.sok.lv/contact/) | [Privacy](https://www.sok.lv/privacy/)
 - [Sitemap](https://www.sok.lv/sitemap.xml) | [RSS](https://www.sok.lv/rss.xml) | [News Sitemap](https://www.sok.lv/news-sitemap.xml)
