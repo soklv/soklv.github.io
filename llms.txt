@@ -1,6 +1,6 @@
 # sok.lv — Network Hub
 
-> Independent publishing network in Latvia. Updated 2026-12-11.
+> Independent publishing network in Latvia. Updated 2026-12-12.
 > Aggregates seven specialized subdomains and daily ephemeris/markets snapshots.
 
 ## Sibling Sites
@@ -17,10 +17,10 @@
 ## Hub Pages
 
 - [Home](https://www.sok.lv/): Daily hub overview & Book850 hero
-- [The Real Sky](https://www.sok.lv/horoscope/) | [Dated Issue](https://www.sok.lv/sky/2026-12-11/)
-- [Markets Digest](https://www.sok.lv/markets/) | [Dated Issue](https://www.sok.lv/markets/2026-12-11/)
+- [The Real Sky](https://www.sok.lv/horoscope/) | [Dated Issue](https://www.sok.lv/sky/2026-12-12/)
+- [Markets Digest](https://www.sok.lv/markets/) | [Dated Issue](https://www.sok.lv/markets/2026-12-12/)
 - [Paper Trading Desk](https://www.sok.lv/paper/)
 - [Live Network Telemetry ($0.00 infra)](https://www.sok.lv/live/)
-- [Archive (30 days)](https://www.sok.lv/archive/)
+- [Archive (31 days)](https://www.sok.lv/archive/)
 - [About & Methodology](https://www.sok.lv/about/) | [Contact](https://www.sok.lv/contact/) | [Privacy](https://www.sok.lv/privacy/)
 - [Sitemap](https://www.sok.lv/sitemap.xml) | [RSS](https://www.sok.lv/rss.xml) | [News Sitemap](https://www.sok.lv/news-sitemap.xml)
