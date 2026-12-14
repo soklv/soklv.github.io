@@ -11,7 +11,7 @@
 - [Neural](https://neural.sok.lv/): Profi-ELI5 daily AI briefings — latest (2026-12-13): Causal Self Forcing: Why Causal Teachers Beat Bidirectional Video Distillation
 - [Arcana](https://arcana.sok.lv/): Daily 3-card Tarot serial & 78-card spread — latest (2026-12-14): From Stalled Sparks to Rapid Flight: The Discipline of Momentum
 - [LV Story](https://lv.sok.lv/): Living Latvian course anchored on BE850 — Nodaļa 5: Starp tiltu, tirgu un kafejnīcu — Chapter 5: Between the Bridge, the Market, and the Café (https://lv.sok.lv/chapters/chapter-05/)
-- [Story (HustleGPT 2.0)](https://story.sok.lv/): Serialized FSABC chronicle & 24-chapter KDP spine — Midpoint 2026-12-13: Ten Live Domains, Zero Infra Cost & Four Google Models (https://story.sok.lv/chapters/chapter-03/)
+- [Story (Minimal Budget, Ten Sites)](https://story.sok.lv/): Serialized FSABC chronicle & 24-chapter KDP spine — Midpoint 2026-12-13: Ten Live Domains, Zero Infra Cost & Four Google Models (https://story.sok.lv/chapters/chapter-03/)
 - [Sky Chapter](https://skychapter.sok.lv/): Daily computed-ephemeris story — latest (2026-12-15): Sky Chapter · The Friction of Expansion
 - [Vita](https://vita.sok.lv/): Evidence-led micronutrient notes — latest (2026-12-14): Vitamin A — The molecular architect of light and cellular identity
 - [Paper Sky](https://papersky.sok.lv/): Transparent simulated paper-trading journal — latest (2026-12-14): Chapter 17 · The Geometry of Purpose (equity $1000.00)
