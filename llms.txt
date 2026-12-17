@@ -1,6 +1,6 @@
 # sok.lv — Network Hub
 
-> Independent publishing network operated by KraSer Lab (Jūrmala, Latvia). Updated 2026-12-16.
+> Independent publishing network operated by KraSer Lab (Jūrmala, Latvia). Updated 2026-12-17.
 > Organizes eight specialized subdomains into three Trust Zones (Languages, Science & ELI5, Daily Signals).
 > Non-affiliation notice: sok.lv / KraSer Lab is independent and unaffiliated with SOK SIA / sokla.lv.
 
@@ -12,17 +12,17 @@
 - [Arcana](https://arcana.sok.lv/): Daily 3-card Tarot serial & 78-card spread — latest (2026-12-17): The Architecture of Intuition
 - [LV Story](https://lv.sok.lv/): Living Latvian course anchored on BE850 — Nodaļa 8: Dzīvā latviešu valoda — Chapter 8: Living Latvian Story (https://lv.sok.lv/chapters/chapter-08/)
 - [Story (Minimal Budget, Ten Sites)](https://story.sok.lv/): Serialized FSABC chronicle & 24-chapter KDP spine — Teaching Machines Not to Cannibalize Themselves (https://story.sok.lv/chapters/chapter-06/)
-- [Sky Chapter](https://skychapter.sok.lv/): Daily computed-ephemeris story — latest (2026-12-17): Sky Chapter · The Crucible of Alignment
+- [Sky Chapter](https://skychapter.sok.lv/): Daily computed-ephemeris story — latest (2026-12-18): Sky Chapter · The Ignition of Intent
 - [Vita](https://vita.sok.lv/): Evidence-led micronutrient notes — latest (2026-12-17): Iron — The Atomic Crucible of Oxygen Transport and Cellular Energy
 - [Paper Sky](https://papersky.sok.lv/): Transparent simulated paper-trading journal — latest (2026-12-17): Chapter 20: Federal Reserve Projections Meet Extreme Fear as Paper Sky Holds WAIT (equity $1000.00)
 
 ## Hub Pages
 
 - [Home](https://www.sok.lv/): Daily hub overview & Book850 hero
-- [The Real Sky](https://www.sok.lv/horoscope/) | [Dated Issue](https://www.sok.lv/sky/2026-12-16/)
-- [Markets Digest](https://www.sok.lv/markets/) | [Dated Issue](https://www.sok.lv/markets/2026-12-16/)
+- [The Real Sky](https://www.sok.lv/horoscope/) | [Dated Issue](https://www.sok.lv/sky/2026-12-17/)
+- [Markets Digest](https://www.sok.lv/markets/) | [Dated Issue](https://www.sok.lv/markets/2026-12-17/)
 - [Paper Trading Desk](https://www.sok.lv/paper/)
 - [Live Network Telemetry ($0.00 infra)](https://www.sok.lv/live/)
-- [Archive (35 days)](https://www.sok.lv/archive/)
+- [Archive (36 days)](https://www.sok.lv/archive/)
 - [About & Methodology](https://www.sok.lv/about/) | [Contact](https://www.sok.lv/contact/) | [Privacy](https://www.sok.lv/privacy/)
 - [Sitemap](https://www.sok.lv/sitemap.xml) | [RSS](https://www.sok.lv/rss.xml) | [News Sitemap](https://www.sok.lv/news-sitemap.xml)
