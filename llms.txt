@@ -8,7 +8,7 @@
 ## Sibling Sites (Canonical Subdomains)
 
 - [Book850](https://be850.sok.lv/): Chapter 98 (west) — spiral novel using Ogden's 850 Basic English words (https://be850.sok.lv/west/)
-- [ELI5](https://eli5.sok.lv/): 254 explainer articles with videos — latest: The 3 Ancient Ingredients Inside Every European's DNA (https://eli5.sok.lv/3-ancient-ingredients-inside-every-european/)
+- [ELI5](https://eli5.sok.lv/): 255 explainer articles with videos — latest: The 3 Ancient Ingredients Inside Every European's DNA (https://eli5.sok.lv/3-ancient-ingredients-inside-every-european/)
 - [Neural](https://neural.sok.lv/): Profi-ELI5 daily AI briefings — latest (2026-12-18): RoVeRSI: Rolling-Verified Recursive Self-Improvement for Noisy Data Streams
 - [Arcana](https://arcana.sok.lv/): Daily 3-card Tarot serial & 78-card spread — latest (2026-12-18): The Air Before the Inversion: Logic Meets the Pause
 - [LV Story](https://lv.sok.lv/): Living Latvian course anchored on BE850 — Nedaudz un daudz: Cits rīts tirgū — A Little and A Lot: Another Morning at the Market (https://lv.sok.lv/chapters/chapter-09/)
