@@ -7,13 +7,13 @@
 
 ## Sibling Sites (Canonical Subdomains)
 
-- [Book850](https://be850.sok.lv/): Chapter 100 (yes) — spiral novel using Ogden's 850 Basic English words (https://be850.sok.lv/yes/)
+- [Book850](https://be850.sok.lv/): Chapter 101 (account) — spiral novel using Ogden's 850 Basic English words (https://be850.sok.lv/account/)
 - [ELI5](https://eli5.sok.lv/): 258 explainer articles with videos — latest: The 3 Ancient Ingredients Inside Every European's DNA (https://eli5.sok.lv/3-ancient-ingredients-inside-every-european/)
 - [Neural](https://neural.sok.lv/): Profi-ELI5 daily AI briefings — latest (2026-12-19): ARC-AGI-3D Bridges Abstract Goal Reasoning to Physics-Based 3D Environments
 - [Arcana](https://arcana.sok.lv/): Daily 3-card Tarot serial & 78-card spread — latest (2026-12-19): Breaking the Loop: From Emotional Drift to Conscious Release
 - [LV Story](https://lv.sok.lv/): Living Latvian course anchored on BE850 — Nodaļa 10: Dzīvā latviešu valoda — Chapter 10: Living Latvian Story (https://lv.sok.lv/chapters/chapter-10/)
 - [Story (Minimal Budget, Ten Sites)](https://story.sok.lv/): Serialized FSABC chronicle & 24-chapter KDP spine — Eleven DuckDB Files Instead of a Fragile Cloud Stack (https://story.sok.lv/chapters/chapter-08/)
-- [Sky Chapter](https://skychapter.sok.lv/): Canonical daily computed-ephemeris horoscope & story — latest (2026-12-19): Sky Chapter · The Long Stride Forward
+- [Sky Chapter](https://skychapter.sok.lv/): Canonical daily computed-ephemeris horoscope & story — latest (2026-12-20): Sky Chapter · The Geometry of Grounding
 - [Vita](https://vita.sok.lv/): Evidence-led micronutrient notes — latest (2026-12-19): Magnesium — The Universal Biological Spark Plug
 - [Paper Sky](https://papersky.sok.lv/): Canonical markets digest & simulated paper-trading journal — latest (2026-12-19): Chapter 22: Extreme Fear and Defensive Moving Averages Keep Paper Sky on Watchful Wait (equity $1000.00)
 
