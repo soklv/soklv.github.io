@@ -37,11 +37,11 @@
         "aio_state": "ACTIVE",
         "contour": "eli5",
         "fresh": true,
-        "is": "OK · 10 deployed, 30 queued",
+        "is": "OK · 10 deployed, 29 queued",
         "kind": "domain",
         "today": "2026-12-21",
         "tomorrow": "Next queued YouTube topic explainer",
-        "was": "prior=OK (2026-12-20)",
+        "was": "prior=OK (2026-12-21)",
         "will_be": "Next queued YouTube topic explainer",
         "yesterday": "2026-12-20"
       },
@@ -133,13 +133,13 @@
         "aio_state": "ACTIVE",
         "contour": "soklv",
         "fresh": true,
-        "is": "OK · 14 deployed",
+        "is": "OK · 15 deployed",
         "kind": "domain",
-        "today": "2026-12-20",
+        "today": "2026-12-21",
         "tomorrow": "Daily 10-domain hub & /live/ digest",
         "was": "prior=OK (2026-12-21)",
         "will_be": "Daily 10-domain hub & /live/ digest",
-        "yesterday": "2026-12-19"
+        "yesterday": "2026-12-20"
       },
       {
         "aio_state": "ACTIVE",
@@ -286,7 +286,7 @@
     "broken_prod_deploys": 0,
     "eli5_quarantined_videos": 185,
     "failed_sok_units": 0,
-    "latest_backup_file": "sok-db-2026-12-20.tar.zst",
+    "latest_backup_file": "sok-db-2026-12-21.tar.zst",
     "risk_engine_active": 1,
     "site_validators_active": 10,
     "timers_active_expected": 18
@@ -340,7 +340,7 @@
     "lab_decisive_target": 12,
     "lab_hit": 79,
     "lab_miss": 54,
-    "lab_next_window_summary": "4H in 2.8h (1 slot)",
+    "lab_next_window_summary": "4H in 2.1h (1 slot)",
     "lab_noise": 55,
     "lab_pending": 139,
     "lab_status": "ADJUSTED",
@@ -577,23 +577,23 @@
       },
       "backup-daily": {
         "contour": "backup-daily",
-        "duration_ms": 7924,
+        "duration_ms": 11345,
         "error_24h": 0,
-        "finished_at": "2026-12-20T13:05:53Z",
+        "finished_at": "2026-12-21T13:06:07Z",
         "llm_calls": 0,
         "model_used": "",
-        "note": "archive=sok-db-2026-12-20.tar.zst drive=quota_blocked_sa_0gb",
+        "note": "archive=sok-db-2026-12-21.tar.zst drive=quota_blocked_sa_0gb",
         "ok_24h": 1,
         "output_tokens": 0,
         "prompt_tokens": 0,
-        "run_id": "backup-daily-20261220T130545Z-771e45",
+        "run_id": "backup-daily-20261221T130556Z-bd3384",
         "skip_24h": 0,
-        "started_at": "2026-12-20T13:05:45Z",
+        "started_at": "2026-12-21T13:05:56Z",
         "status": "OK",
         "steps": [
           {
             "detail": "dbs=11",
-            "duration_ms": 1163,
+            "duration_ms": 1127,
             "model_used": "",
             "seq": 1,
             "status": "OK",
@@ -601,8 +601,8 @@
             "total_tokens": 0
           },
           {
-            "detail": "sok-db-2026-12-20.tar.zst:1020833B",
-            "duration_ms": 159,
+            "detail": "sok-db-2026-12-21.tar.zst:1045251B",
+            "duration_ms": 166,
             "model_used": "",
             "seq": 2,
             "status": "OK",
@@ -610,8 +610,8 @@
             "total_tokens": 0
           },
           {
-            "detail": "12615 rows",
-            "duration_ms": 525,
+            "detail": "13129 rows",
+            "duration_ms": 534,
             "model_used": "",
             "seq": 3,
             "status": "OK",
@@ -620,7 +620,7 @@
           },
           {
             "detail": "quota_blocked_sa_0gb",
-            "duration_ms": 1030,
+            "duration_ms": 973,
             "model_used": "",
             "seq": 4,
             "status": "OK",
@@ -628,8 +628,8 @@
             "total_tokens": 0
           },
           {
-            "detail": "387c1b07b1d9",
-            "duration_ms": 2331,
+            "detail": "5bf7481c8c99",
+            "duration_ms": 2371,
             "model_used": "",
             "seq": 5,
             "status": "OK",
@@ -637,7 +637,7 @@
             "total_tokens": 0
           }
         ],
-        "target_date": "2026-12-20",
+        "target_date": "2026-12-21",
         "total_tokens": 0
       },
       "be850": {
@@ -648,7 +648,7 @@
         "llm_calls": 2,
         "model_used": "gemini-3.5-flash-lite",
         "note": "thread=be850:ch106:agreement",
-        "ok_24h": 4,
+        "ok_24h": 3,
         "output_tokens": 1834,
         "prompt_tokens": 8623,
         "run_id": "be850-20261221T092634Z-99a0e0",
@@ -772,23 +772,23 @@
       },
       "boot-reconcile": {
         "contour": "boot-reconcile",
-        "duration_ms": 82977,
+        "duration_ms": 1384,
         "error_24h": 0,
-        "finished_at": "2026-12-21T06:46:24Z",
+        "finished_at": "2026-12-21T13:30:05Z",
         "llm_calls": 0,
         "model_used": "",
         "note": "net=ONLINE dbs=11/11 git_pushed=0 locks_rm=0 ep_actions=0 trade=FRESH",
         "ok_24h": 2,
         "output_tokens": 0,
         "prompt_tokens": 0,
-        "run_id": "boot-reconcile-20261221T064501Z-177599",
+        "run_id": "boot-reconcile-20261221T133004Z-48960b",
         "skip_24h": 0,
-        "started_at": "2026-12-21T06:45:01Z",
+        "started_at": "2026-12-21T13:30:04Z",
         "status": "OK",
         "steps": [
           {
             "detail": "",
-            "duration_ms": 18,
+            "duration_ms": 38,
             "model_used": "",
             "seq": 1,
             "status": "OK",
@@ -797,7 +797,7 @@
           },
           {
             "detail": "",
-            "duration_ms": 415,
+            "duration_ms": 434,
             "model_used": "",
             "seq": 2,
             "status": "OK",
@@ -806,7 +806,7 @@
           },
           {
             "detail": "",
-            "duration_ms": 439,
+            "duration_ms": 430,
             "model_used": "",
             "seq": 3,
             "status": "OK",
@@ -815,7 +815,7 @@
           },
           {
             "detail": "",
-            "duration_ms": 82101,
+            "duration_ms": 476,
             "model_used": "",
             "seq": 4,
             "status": "OK",
@@ -824,7 +824,7 @@
           },
           {
             "detail": "",
-            "duration_ms": 1,
+            "duration_ms": 3,
             "model_used": "",
             "seq": 5,
             "status": "OK",
@@ -837,23 +837,23 @@
       },
       "eli5": {
         "contour": "eli5",
-        "duration_ms": 28630,
+        "duration_ms": 33685,
         "error_24h": 0,
-        "finished_at": "2026-12-21T03:32:07Z",
+        "finished_at": "2026-12-21T13:32:13Z",
         "llm_calls": 1,
         "model_used": "gemini-3.5-flash-lite",
-        "note": "thread=ai:Z0jhY3OO0yo:western-culture-actually-is",
-        "ok_24h": 3,
-        "output_tokens": 709,
-        "prompt_tokens": 1236,
-        "run_id": "eli5-20261221T033139Z-3322d6",
+        "note": "thread=history:OLXMa7-VSpI:australia-belongs-west",
+        "ok_24h": 4,
+        "output_tokens": 842,
+        "prompt_tokens": 1210,
+        "run_id": "eli5-20261221T133139Z-aa83ef",
         "skip_24h": 0,
-        "started_at": "2026-12-21T03:31:39Z",
+        "started_at": "2026-12-21T13:31:39Z",
         "status": "OK",
         "steps": [
           {
             "detail": "online=generativelanguage.googleapis.com:443 proxy_fb=False",
-            "duration_ms": 18,
+            "duration_ms": 26,
             "model_used": "",
             "seq": 1,
             "status": "OK",
@@ -861,8 +861,8 @@
             "total_tokens": 0
           },
           {
-            "detail": "video=Z0jhY3OO0yo",
-            "duration_ms": 21801,
+            "detail": "video=OLXMa7-VSpI",
+            "duration_ms": 27075,
             "model_used": "",
             "seq": 2,
             "status": "OK",
@@ -871,16 +871,16 @@
           },
           {
             "detail": "",
-            "duration_ms": 3900,
+            "duration_ms": 3622,
             "model_used": "gemini-3.5-flash-lite",
             "seq": 3,
             "status": "OK",
             "step_name": "llm_generate",
-            "total_tokens": 1945
+            "total_tokens": 2052
           },
           {
             "detail": "0 issues",
-            "duration_ms": 184,
+            "duration_ms": 189,
             "model_used": "",
             "seq": 4,
             "status": "OK",
@@ -889,7 +889,7 @@
           },
           {
             "detail": "files=6",
-            "duration_ms": 230,
+            "duration_ms": 238,
             "model_used": "",
             "seq": 5,
             "status": "OK",
@@ -898,7 +898,7 @@
           },
           {
             "detail": "committed=True pushed=True files=6",
-            "duration_ms": 2367,
+            "duration_ms": 2394,
             "model_used": "",
             "seq": 6,
             "status": "OK",
@@ -907,7 +907,7 @@
           }
         ],
         "target_date": "2026-12-21",
-        "total_tokens": 1945
+        "total_tokens": 2052
       },
       "lv": {
         "contour": "lv",
@@ -1263,23 +1263,23 @@
       },
       "soklv": {
         "contour": "soklv",
-        "duration_ms": 5115,
+        "duration_ms": 11531,
         "error_24h": 0,
-        "finished_at": "2026-12-21T11:28:37Z",
-        "llm_calls": 0,
-        "model_used": "rebuild-only",
-        "note": "thread=soklv:2026-12-20:ch106",
-        "ok_24h": 3,
-        "output_tokens": 0,
-        "prompt_tokens": 0,
-        "run_id": "soklv-20261221T112832Z-6cfadc",
+        "finished_at": "2026-12-21T12:46:05Z",
+        "llm_calls": 1,
+        "model_used": "gemini-3.5-flash-lite",
+        "note": "thread=soklv:2026-12-21:ch106",
+        "ok_24h": 4,
+        "output_tokens": 958,
+        "prompt_tokens": 1655,
+        "run_id": "soklv-20261221T124553Z-456baa",
         "skip_24h": 0,
-        "started_at": "2026-12-21T11:28:32Z",
+        "started_at": "2026-12-21T12:45:53Z",
         "status": "OK",
         "steps": [
           {
-            "detail": "online=github.com:443 proxy_fb=False",
-            "duration_ms": 42,
+            "detail": "online=generativelanguage.googleapis.com:443 proxy_fb=False",
+            "duration_ms": 37,
             "model_used": "",
             "seq": 1,
             "status": "OK",
@@ -1288,7 +1288,7 @@
           },
           {
             "detail": "be850=ch106",
-            "duration_ms": 1861,
+            "duration_ms": 1899,
             "model_used": "",
             "seq": 2,
             "status": "OK",
@@ -1296,13 +1296,13 @@
             "total_tokens": 0
           },
           {
-            "detail": "reused 2026-12-20.md",
-            "duration_ms": 0,
-            "model_used": "rebuild-only",
+            "detail": "",
+            "duration_ms": 6247,
+            "model_used": "gemini-3.5-flash-lite",
             "seq": 3,
-            "status": "SKIP",
+            "status": "OK",
             "step_name": "llm_generate",
-            "total_tokens": 0
+            "total_tokens": 2613
           },
           {
             "detail": "0 issues",
@@ -1315,7 +1315,7 @@
           },
           {
             "detail": "files=19",
-            "duration_ms": 74,
+            "duration_ms": 66,
             "model_used": "",
             "seq": 5,
             "status": "OK",
@@ -1324,7 +1324,7 @@
           },
           {
             "detail": "committed=True pushed=True files=12",
-            "duration_ms": 3051,
+            "duration_ms": 3198,
             "model_used": "",
             "seq": 6,
             "status": "OK",
@@ -1332,8 +1332,8 @@
             "total_tokens": 0
           }
         ],
-        "target_date": "2026-12-20",
-        "total_tokens": 0
+        "target_date": "2026-12-21",
+        "total_tokens": 2613
       },
       "story": {
         "contour": "story",
@@ -1561,7 +1561,7 @@
       }
     },
     "llm_calls_24h": 36,
-    "tokens_24h": 140547
+    "tokens_24h": 134593
   },
   "schema_version": 1,
   "self_control": {
@@ -1719,13 +1719,13 @@
       "date": "2026-12-21",
       "db_episodes_deployed": 10,
       "deferred_quarantined": 185,
-      "detail": "267 pages (30 queued, 185 deferred)",
-      "excerpt": "Discover what Western culture actually means by looking at it like a giant historical recipe baked over thousands of years.",
-      "items_live": 267,
+      "detail": "268 pages (29 queued, 185 deferred)",
+      "excerpt": "Discover why Australia and New Zealand are part of the Western world through a giant metaphorical backpack of shared global ideas.",
+      "items_live": 268,
       "label": "ELI5",
-      "latest_url": "https://eli5.sok.lv/western-culture-actually-is/",
-      "queued_long": 30,
-      "title": "What Western Culture Actually Is Explained Like a Cake Recipe",
+      "latest_url": "https://eli5.sok.lv/australia-belongs-west/",
+      "queued_long": 29,
+      "title": "Why Australia Belongs to The West Through a Backpack of Ideas",
       "tracked_total": 635,
       "url": "https://eli5.sok.lv/"
     },
@@ -1778,8 +1778,8 @@
     },
     "soklv": {
       "date": "2026-12-21",
-      "db_editions": 14,
-      "db_episodes_deployed": 14,
+      "db_editions": 15,
+      "db_episodes_deployed": 15,
       "detail": "15 hub editions (1 hub + 9 canonical subdomains)",
       "excerpt": "Single JSON snapshot hub across 1 hub (www) + 9 canonical subdomains = 10 sites.",
       "items_live": 15,
@@ -1815,12 +1815,12 @@
     }
   },
   "snapshot_date": "2026-12-21",
-  "snapshot_utc": "2026-12-21T12:45:55Z",
+  "snapshot_utc": "2026-12-21T13:32:15Z",
   "target_date": "2026-12-21",
   "telemetry_llm_tokens": 0,
   "topology": "1 hub (www) + 9 canonical subdomains = 10 sites",
-  "total_engine_deploys": 128,
-  "total_published_items": 509,
+  "total_engine_deploys": 129,
+  "total_published_items": 510,
   "trade": {
     "btc_price": 45096.0,
     "cash_usd": 1000.0,
