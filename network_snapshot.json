@@ -37,7 +37,7 @@
         "aio_state": "ACTIVE",
         "contour": "eli5",
         "fresh": true,
-        "is": "OK · 10 deployed, 28 queued",
+        "is": "OK · 10 deployed, 29 queued",
         "kind": "domain",
         "today": "2026-12-21",
         "tomorrow": "Next queued YouTube topic explainer",
@@ -340,7 +340,7 @@
     "lab_decisive_target": 12,
     "lab_hit": 90,
     "lab_miss": 58,
-    "lab_next_window_summary": "4H in 3.2h (1 slot)",
+    "lab_next_window_summary": "4H in 0.1h (1 slot)",
     "lab_noise": 64,
     "lab_pending": 151,
     "lab_status": "ADJUSTED",
@@ -648,7 +648,7 @@
         "llm_calls": 2,
         "model_used": "gemini-3.5-flash-lite",
         "note": "thread=be850:ch108:amount",
-        "ok_24h": 5,
+        "ok_24h": 4,
         "output_tokens": 1923,
         "prompt_tokens": 6876,
         "run_id": "be850-20261221T192636Z-b45b2a",
@@ -837,23 +837,23 @@
       },
       "eli5": {
         "contour": "eli5",
-        "duration_ms": 44593,
+        "duration_ms": 39025,
         "error_24h": 0,
-        "finished_at": "2026-12-21T18:32:24Z",
+        "finished_at": "2026-12-21T23:32:19Z",
         "llm_calls": 1,
         "model_used": "gemini-3.5-flash-lite",
-        "note": "thread=language:oETQ9gSXVJg:is-western-canon",
+        "note": "thread=science:2LgZWYXDW70:science-stopped-guessing-scientific-revolution-5",
         "ok_24h": 5,
-        "output_tokens": 861,
-        "prompt_tokens": 1239,
-        "run_id": "eli5-20261221T183139Z-8a719c",
+        "output_tokens": 785,
+        "prompt_tokens": 1202,
+        "run_id": "eli5-20261221T233140Z-647d9f",
         "skip_24h": 0,
-        "started_at": "2026-12-21T18:31:39Z",
+        "started_at": "2026-12-21T23:31:40Z",
         "status": "OK",
         "steps": [
           {
             "detail": "online=generativelanguage.googleapis.com:443 proxy_fb=False",
-            "duration_ms": 23,
+            "duration_ms": 24,
             "model_used": "",
             "seq": 1,
             "status": "OK",
@@ -861,8 +861,8 @@
             "total_tokens": 0
           },
           {
-            "detail": "video=oETQ9gSXVJg",
-            "duration_ms": 30018,
+            "detail": "video=2LgZWYXDW70",
+            "duration_ms": 30301,
             "model_used": "",
             "seq": 2,
             "status": "OK",
@@ -871,16 +871,16 @@
           },
           {
             "detail": "",
-            "duration_ms": 11379,
+            "duration_ms": 5704,
             "model_used": "gemini-3.5-flash-lite",
             "seq": 3,
             "status": "OK",
             "step_name": "llm_generate",
-            "total_tokens": 2100
+            "total_tokens": 1987
           },
           {
             "detail": "0 issues",
-            "duration_ms": 181,
+            "duration_ms": 188,
             "model_used": "",
             "seq": 4,
             "status": "OK",
@@ -889,7 +889,7 @@
           },
           {
             "detail": "files=6",
-            "duration_ms": 234,
+            "duration_ms": 249,
             "model_used": "",
             "seq": 5,
             "status": "OK",
@@ -898,7 +898,7 @@
           },
           {
             "detail": "committed=True pushed=True files=6",
-            "duration_ms": 2587,
+            "duration_ms": 2420,
             "model_used": "",
             "seq": 6,
             "status": "OK",
@@ -907,7 +907,7 @@
           }
         ],
         "target_date": "2026-12-21",
-        "total_tokens": 2100
+        "total_tokens": 1987
       },
       "lv": {
         "contour": "lv",
@@ -1263,23 +1263,23 @@
       },
       "soklv": {
         "contour": "soklv",
-        "duration_ms": 6648,
+        "duration_ms": 5226,
         "error_24h": 0,
-        "finished_at": "2026-12-21T19:28:16Z",
+        "finished_at": "2026-12-21T20:25:35Z",
         "llm_calls": 0,
         "model_used": "rebuild-only",
         "note": "thread=soklv:2026-12-21:ch108",
-        "ok_24h": 9,
+        "ok_24h": 10,
         "output_tokens": 0,
         "prompt_tokens": 0,
-        "run_id": "soklv-20261221T192810Z-a0387f",
+        "run_id": "soklv-20261221T202529Z-b1f175",
         "skip_24h": 0,
-        "started_at": "2026-12-21T19:28:10Z",
+        "started_at": "2026-12-21T20:25:29Z",
         "status": "OK",
         "steps": [
           {
             "detail": "online=github.com:443 proxy_fb=False",
-            "duration_ms": 40,
+            "duration_ms": 41,
             "model_used": "",
             "seq": 1,
             "status": "OK",
@@ -1288,7 +1288,7 @@
           },
           {
             "detail": "be850=ch108",
-            "duration_ms": 2070,
+            "duration_ms": 2080,
             "model_used": "",
             "seq": 2,
             "status": "OK",
@@ -1306,7 +1306,7 @@
           },
           {
             "detail": "0 issues",
-            "duration_ms": 36,
+            "duration_ms": 35,
             "model_used": "",
             "seq": 4,
             "status": "OK",
@@ -1324,7 +1324,7 @@
           },
           {
             "detail": "committed=True pushed=True files=12",
-            "duration_ms": 4382,
+            "duration_ms": 2953,
             "model_used": "",
             "seq": 6,
             "status": "OK",
@@ -1523,23 +1523,23 @@
       },
       "youtube-sync": {
         "contour": "youtube-sync",
-        "duration_ms": 1209,
+        "duration_ms": 2066,
         "error_24h": 0,
-        "finished_at": "2026-12-21T16:11:33Z",
+        "finished_at": "2026-12-21T23:11:34Z",
         "llm_calls": 0,
         "model_used": "",
-        "note": "mode=rss be850_vol2=491 eli5_queued=29",
-        "ok_24h": 3,
+        "note": "mode=rss be850_vol2=490 eli5_queued=30",
+        "ok_24h": 4,
         "output_tokens": 0,
         "prompt_tokens": 0,
-        "run_id": "youtube-sync-20261221T161131Z-22b98d",
+        "run_id": "youtube-sync-20261221T231132Z-d52fa4",
         "skip_24h": 0,
-        "started_at": "2026-12-21T16:11:31Z",
+        "started_at": "2026-12-21T23:11:32Z",
         "status": "OK",
         "steps": [
           {
             "detail": "online=www.youtube.com:443",
-            "duration_ms": 23,
+            "duration_ms": 19,
             "model_used": "",
             "seq": 1,
             "status": "OK",
@@ -1548,7 +1548,7 @@
           },
           {
             "detail": "be850=15 eli5=15",
-            "duration_ms": 1185,
+            "duration_ms": 2046,
             "model_used": "",
             "seq": 2,
             "status": "OK",
@@ -1560,8 +1560,8 @@
         "total_tokens": 0
       }
     },
-    "llm_calls_24h": 37,
-    "tokens_24h": 142213
+    "llm_calls_24h": 33,
+    "tokens_24h": 124937
   },
   "schema_version": 1,
   "self_control": {
@@ -1703,7 +1703,7 @@
     "be850": {
       "date": "2026-12-21",
       "db_episodes_deployed": 9,
-      "detail": "Ch 108/850 (amount) + 491 Vol.II",
+      "detail": "Ch 108/850 (amount) + 490 Vol.II",
       "excerpt": "When you go forward to make a little amount go so that one send goes well with that other account, you take the amount. To take the amount is to give a little much to the keep…",
       "items_live": 108,
       "label": "Book850",
@@ -1712,21 +1712,21 @@
       "target_total": 850,
       "title": "Amount",
       "url": "https://be850.sok.lv/",
-      "volume2_items": 491,
+      "volume2_items": 490,
       "word": "amount"
     },
     "eli5": {
       "date": "2026-12-21",
       "db_episodes_deployed": 10,
       "deferred_quarantined": 185,
-      "detail": "269 pages (28 queued, 185 deferred)",
-      "excerpt": "Discover the Western canon, humanity's 3,000-year playlist of great books, art, and philosophy, and why we still debate who belongs on it.",
-      "items_live": 269,
+      "detail": "270 pages (29 queued, 185 deferred)",
+      "excerpt": "Discover how the Scientific Revolution replaced ancient dusty dogmas with telescopes, rigorous experiments, math, and modern empirical testing.",
+      "items_live": 270,
       "label": "ELI5",
-      "latest_url": "https://eli5.sok.lv/is-western-canon/",
-      "queued_long": 28,
-      "title": "What Is the Western Canon? Humanity's 3,000-Year Playlist!",
-      "tracked_total": 635,
+      "latest_url": "https://eli5.sok.lv/science-stopped-guessing-scientific-revolution-5/",
+      "queued_long": 29,
+      "title": "Why Science Stopped Guessing: The Scientific Revolution Explained",
+      "tracked_total": 638,
       "url": "https://eli5.sok.lv/"
     },
     "lv": {
@@ -1815,12 +1815,12 @@
     }
   },
   "snapshot_date": "2026-12-21",
-  "snapshot_utc": "2026-12-21T20:25:32Z",
+  "snapshot_utc": "2026-12-21T23:32:21Z",
   "target_date": "2026-12-21",
   "telemetry_llm_tokens": 0,
   "topology": "1 hub (www) + 9 canonical subdomains = 10 sites",
   "total_engine_deploys": 129,
-  "total_published_items": 513,
+  "total_published_items": 514,
   "trade": {
     "btc_price": 44749.2,
     "cash_usd": 1000.0,
