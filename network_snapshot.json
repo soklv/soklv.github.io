@@ -25,7 +25,7 @@
         "aio_state": "ACTIVE",
         "contour": "be850",
         "fresh": true,
-        "is": "OK · 107/850 tracked (9 engine)",
+        "is": "OK · 108/850 tracked (9 engine)",
         "kind": "domain",
         "today": "2026-12-21",
         "tomorrow": "Next 850-word chapter + Vol.II Short",
@@ -340,7 +340,7 @@
     "lab_decisive_target": 12,
     "lab_hit": 84,
     "lab_miss": 55,
-    "lab_next_window_summary": "4H in 1.0h (1 slot)",
+    "lab_next_window_summary": "4H in 0.1h (1 slot)",
     "lab_noise": 61,
     "lab_pending": 145,
     "lab_status": "ADJUSTED",
@@ -642,23 +642,23 @@
       },
       "be850": {
         "contour": "be850",
-        "duration_ms": 3468,
+        "duration_ms": 93143,
         "error_24h": 1,
-        "finished_at": "2026-12-21T15:06:28Z",
-        "llm_calls": 0,
-        "model_used": "rebuild-only",
-        "note": "thread=be850:ch107:air",
-        "ok_24h": 4,
-        "output_tokens": 0,
-        "prompt_tokens": 0,
-        "run_id": "be850-20261221T150624Z-fa348d",
+        "finished_at": "2026-12-21T19:28:09Z",
+        "llm_calls": 2,
+        "model_used": "gemini-3.5-flash-lite",
+        "note": "thread=be850:ch108:amount",
+        "ok_24h": 5,
+        "output_tokens": 1923,
+        "prompt_tokens": 6876,
+        "run_id": "be850-20261221T192636Z-b45b2a",
         "skip_24h": 0,
-        "started_at": "2026-12-21T15:06:24Z",
+        "started_at": "2026-12-21T19:26:36Z",
         "status": "OK",
         "steps": [
           {
-            "detail": "online=github.com:443 proxy_fb=False",
-            "duration_ms": 41,
+            "detail": "online=generativelanguage.googleapis.com:443 proxy_fb=False",
+            "duration_ms": 22,
             "model_used": "",
             "seq": 1,
             "status": "OK",
@@ -666,22 +666,22 @@
             "total_tokens": 0
           },
           {
-            "detail": "reused chapter-107.md",
-            "duration_ms": 4,
+            "detail": "ch=108:amount",
+            "duration_ms": 199,
             "model_used": "",
             "seq": 2,
-            "status": "SKIP",
+            "status": "OK",
             "step_name": "fetch_ephemeris",
             "total_tokens": 0
           },
           {
-            "detail": "reused chapter-107.md",
-            "duration_ms": 0,
-            "model_used": "rebuild-only",
+            "detail": "",
+            "duration_ms": 88126,
+            "model_used": "gemini-3.5-flash-lite",
             "seq": 3,
-            "status": "SKIP",
+            "status": "OK",
             "step_name": "llm_generate",
-            "total_tokens": 0
+            "total_tokens": 8799
           },
           {
             "detail": "0 issues",
@@ -693,8 +693,8 @@
             "total_tokens": 0
           },
           {
-            "detail": "files=2",
-            "duration_ms": 483,
+            "detail": "files=3",
+            "duration_ms": 1349,
             "model_used": "",
             "seq": 5,
             "status": "OK",
@@ -702,8 +702,8 @@
             "total_tokens": 0
           },
           {
-            "detail": "committed=False pushed=True files=2",
-            "duration_ms": 2890,
+            "detail": "committed=True pushed=True files=3",
+            "duration_ms": 3393,
             "model_used": "",
             "seq": 6,
             "status": "OK",
@@ -712,7 +712,7 @@
           }
         ],
         "target_date": "2026-12-21",
-        "total_tokens": 0
+        "total_tokens": 8799
       },
       "be850-legacy": {
         "contour": "be850-legacy",
@@ -722,7 +722,7 @@
         "llm_calls": 0,
         "model_used": "0-tok deterministic",
         "note": "processed=2 errors=0 done=70/82",
-        "ok_24h": 5,
+        "ok_24h": 4,
         "output_tokens": 0,
         "prompt_tokens": 0,
         "run_id": "be850-legacy-20261221T152525Z-026415",
@@ -1263,23 +1263,23 @@
       },
       "soklv": {
         "contour": "soklv",
-        "duration_ms": 5148,
+        "duration_ms": 5051,
         "error_24h": 0,
-        "finished_at": "2026-12-21T15:25:34Z",
+        "finished_at": "2026-12-21T18:32:29Z",
         "llm_calls": 0,
         "model_used": "rebuild-only",
         "note": "thread=soklv:2026-12-21:ch107",
-        "ok_24h": 7,
+        "ok_24h": 8,
         "output_tokens": 0,
         "prompt_tokens": 0,
-        "run_id": "soklv-20261221T152529Z-52dcf2",
+        "run_id": "soklv-20261221T183224Z-52b621",
         "skip_24h": 0,
-        "started_at": "2026-12-21T15:25:29Z",
+        "started_at": "2026-12-21T18:32:24Z",
         "status": "OK",
         "steps": [
           {
             "detail": "online=github.com:443 proxy_fb=False",
-            "duration_ms": 44,
+            "duration_ms": 41,
             "model_used": "",
             "seq": 1,
             "status": "OK",
@@ -1288,7 +1288,7 @@
           },
           {
             "detail": "be850=ch107",
-            "duration_ms": 1856,
+            "duration_ms": 1890,
             "model_used": "",
             "seq": 2,
             "status": "OK",
@@ -1315,7 +1315,7 @@
           },
           {
             "detail": "files=19",
-            "duration_ms": 68,
+            "duration_ms": 66,
             "model_used": "",
             "seq": 5,
             "status": "OK",
@@ -1324,7 +1324,7 @@
           },
           {
             "detail": "committed=True pushed=True files=12",
-            "duration_ms": 3095,
+            "duration_ms": 2963,
             "model_used": "",
             "seq": 6,
             "status": "OK",
@@ -1529,7 +1529,7 @@
         "llm_calls": 0,
         "model_used": "",
         "note": "mode=rss be850_vol2=491 eli5_queued=29",
-        "ok_24h": 4,
+        "ok_24h": 3,
         "output_tokens": 0,
         "prompt_tokens": 0,
         "run_id": "youtube-sync-20261221T161131Z-22b98d",
@@ -1560,8 +1560,8 @@
         "total_tokens": 0
       }
     },
-    "llm_calls_24h": 35,
-    "tokens_24h": 133556
+    "llm_calls_24h": 37,
+    "tokens_24h": 142355
   },
   "schema_version": 1,
   "self_control": {
@@ -1703,17 +1703,17 @@
     "be850": {
       "date": "2026-12-21",
       "db_episodes_deployed": 9,
-      "detail": "Ch 107/850 (air) + 491 Vol.II",
-      "excerpt": "When you go forward to make a little air go so that one send goes well with that other account, you take the air. To take the air is to give a little much to the keep with the…",
-      "items_live": 107,
+      "detail": "Ch 108/850 (amount) + 491 Vol.II",
+      "excerpt": "When you go forward to make a little amount go so that one send goes well with that other account, you take the amount. To take the amount is to give a little much to the keep…",
+      "items_live": 108,
       "label": "Book850",
-      "latest_url": "https://be850.sok.lv/air/",
-      "progress_pct": 12.59,
+      "latest_url": "https://be850.sok.lv/amount/",
+      "progress_pct": 12.71,
       "target_total": 850,
-      "title": "Air",
+      "title": "Amount",
       "url": "https://be850.sok.lv/",
       "volume2_items": 491,
-      "word": "air"
+      "word": "amount"
     },
     "eli5": {
       "date": "2026-12-21",
@@ -1815,12 +1815,12 @@
     }
   },
   "snapshot_date": "2026-12-21",
-  "snapshot_utc": "2026-12-21T18:32:26Z",
+  "snapshot_utc": "2026-12-21T19:28:12Z",
   "target_date": "2026-12-21",
   "telemetry_llm_tokens": 0,
   "topology": "1 hub (www) + 9 canonical subdomains = 10 sites",
   "total_engine_deploys": 129,
-  "total_published_items": 512,
+  "total_published_items": 513,
   "trade": {
     "btc_price": 45153.6,
     "cash_usd": 1000.0,
