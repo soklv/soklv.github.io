@@ -77,7 +77,7 @@
         "kind": "domain",
         "today": "2026-12-21",
         "tomorrow": "Daily Two-Stream brief + 4H Lab audit",
-        "was": "prior=OK (2026-12-20)",
+        "was": "prior=OK (2026-12-21)",
         "will_be": "Daily Two-Stream brief + 4H Lab audit",
         "yesterday": "2026-12-20"
       },
@@ -340,7 +340,7 @@
     "lab_decisive_target": 12,
     "lab_hit": 79,
     "lab_miss": 54,
-    "lab_next_window_summary": "4H in 1.1h (1 slot)",
+    "lab_next_window_summary": "4H in 0.2h (1 slot)",
     "lab_noise": 55,
     "lab_pending": 139,
     "lab_status": "ADJUSTED",
@@ -474,23 +474,23 @@
     "contours": {
       "analytics-sync": {
         "contour": "analytics-sync",
-        "duration_ms": 13394,
+        "duration_ms": 5298,
         "error_24h": 0,
-        "finished_at": "2026-12-21T13:59:34Z",
+        "finished_at": "2026-12-21T15:12:03Z",
         "llm_calls": 0,
         "model_used": "",
-        "note": "mirror=df9ee89549ec",
-        "ok_24h": 7,
+        "note": "mirror=b101d1d7fbf1",
+        "ok_24h": 8,
         "output_tokens": 0,
         "prompt_tokens": 0,
-        "run_id": "analytics-sync-20261221T135921Z-c47e0c",
+        "run_id": "analytics-sync-20261221T151157Z-4970fb",
         "skip_24h": 0,
-        "started_at": "2026-12-21T13:59:21Z",
+        "started_at": "2026-12-21T15:11:57Z",
         "status": "OK",
         "steps": [
           {
-            "detail": "sha=df9ee89549ec ready=0 git=committed_and_pushed",
-            "duration_ms": 13317,
+            "detail": "sha=b101d1d7fbf1 ready=0 git=committed_and_pushed",
+            "duration_ms": 5222,
             "model_used": "",
             "seq": 1,
             "status": "OK",
@@ -642,23 +642,23 @@
       },
       "be850": {
         "contour": "be850",
-        "duration_ms": 66398,
+        "duration_ms": 3468,
         "error_24h": 1,
-        "finished_at": "2026-12-21T14:27:42Z",
-        "llm_calls": 5,
-        "model_used": "gemini-4-hydrogen",
+        "finished_at": "2026-12-21T15:06:28Z",
+        "llm_calls": 0,
+        "model_used": "rebuild-only",
         "note": "thread=be850:ch107:air",
-        "ok_24h": 4,
-        "output_tokens": 4633,
-        "prompt_tokens": 19140,
-        "run_id": "be850-20261221T142635Z-430246",
+        "ok_24h": 5,
+        "output_tokens": 0,
+        "prompt_tokens": 0,
+        "run_id": "be850-20261221T150624Z-fa348d",
         "skip_24h": 0,
-        "started_at": "2026-12-21T14:26:35Z",
+        "started_at": "2026-12-21T15:06:24Z",
         "status": "OK",
         "steps": [
           {
-            "detail": "online=generativelanguage.googleapis.com:443 proxy_fb=False",
-            "duration_ms": 23,
+            "detail": "online=github.com:443 proxy_fb=False",
+            "duration_ms": 41,
             "model_used": "",
             "seq": 1,
             "status": "OK",
@@ -666,22 +666,22 @@
             "total_tokens": 0
           },
           {
-            "detail": "ch=107:air",
-            "duration_ms": 185,
+            "detail": "reused chapter-107.md",
+            "duration_ms": 4,
             "model_used": "",
             "seq": 2,
-            "status": "OK",
+            "status": "SKIP",
             "step_name": "fetch_ephemeris",
             "total_tokens": 0
           },
           {
-            "detail": "",
-            "duration_ms": 61223,
-            "model_used": "gemini-4-hydrogen",
+            "detail": "reused chapter-107.md",
+            "duration_ms": 0,
+            "model_used": "rebuild-only",
             "seq": 3,
-            "status": "OK",
+            "status": "SKIP",
             "step_name": "llm_generate",
-            "total_tokens": 25594
+            "total_tokens": 0
           },
           {
             "detail": "0 issues",
@@ -693,8 +693,8 @@
             "total_tokens": 0
           },
           {
-            "detail": "files=3",
-            "duration_ms": 1339,
+            "detail": "files=2",
+            "duration_ms": 483,
             "model_used": "",
             "seq": 5,
             "status": "OK",
@@ -702,8 +702,8 @@
             "total_tokens": 0
           },
           {
-            "detail": "committed=True pushed=True files=3",
-            "duration_ms": 3514,
+            "detail": "committed=False pushed=True files=2",
+            "duration_ms": 2890,
             "model_used": "",
             "seq": 6,
             "status": "OK",
@@ -712,27 +712,27 @@
           }
         ],
         "target_date": "2026-12-21",
-        "total_tokens": 25594
+        "total_tokens": 0
       },
       "be850-legacy": {
         "contour": "be850-legacy",
-        "duration_ms": 3837,
+        "duration_ms": 3937,
         "error_24h": 0,
-        "finished_at": "2026-12-21T10:25:28Z",
+        "finished_at": "2026-12-21T15:25:29Z",
         "llm_calls": 0,
         "model_used": "0-tok deterministic",
-        "note": "processed=2 errors=0 done=68/82",
-        "ok_24h": 4,
+        "note": "processed=2 errors=0 done=70/82",
+        "ok_24h": 5,
         "output_tokens": 0,
         "prompt_tokens": 0,
-        "run_id": "be850-legacy-20261221T102524Z-711e1d",
+        "run_id": "be850-legacy-20261221T152525Z-026415",
         "skip_24h": 0,
-        "started_at": "2026-12-21T10:25:24Z",
+        "started_at": "2026-12-21T15:25:25Z",
         "status": "OK",
         "steps": [
           {
-            "detail": "seeded=0, pending_batch=2, done=66/82",
-            "duration_ms": 274,
+            "detail": "seeded=0, pending_batch=2, done=68/82",
+            "duration_ms": 250,
             "model_used": "",
             "seq": 1,
             "status": "OK",
@@ -741,7 +741,7 @@
           },
           {
             "detail": "aligned=2, changed=2, errors=0",
-            "duration_ms": 5,
+            "duration_ms": 4,
             "model_used": "",
             "seq": 2,
             "status": "OK",
@@ -750,7 +750,7 @@
           },
           {
             "detail": "verified=2, errors=0",
-            "duration_ms": 499,
+            "duration_ms": 489,
             "model_used": "",
             "seq": 3,
             "status": "OK",
@@ -759,7 +759,7 @@
           },
           {
             "detail": "committed=True pushed=True files=2",
-            "duration_ms": 2990,
+            "duration_ms": 3132,
             "model_used": "",
             "seq": 4,
             "status": "OK",
@@ -837,23 +837,23 @@
       },
       "eli5": {
         "contour": "eli5",
-        "duration_ms": 33685,
+        "duration_ms": 3933,
         "error_24h": 0,
-        "finished_at": "2026-12-21T13:32:13Z",
-        "llm_calls": 1,
-        "model_used": "gemini-3.5-flash-lite",
-        "note": "thread=history:OLXMa7-VSpI:australia-belongs-west",
-        "ok_24h": 4,
-        "output_tokens": 842,
-        "prompt_tokens": 1210,
-        "run_id": "eli5-20261221T133139Z-aa83ef",
+        "finished_at": "2026-12-21T15:07:47Z",
+        "llm_calls": 0,
+        "model_used": "rebuild-only",
+        "note": "thread=history:CUA7NjGiGT4:500-year-map-cycle",
+        "ok_24h": 5,
+        "output_tokens": 0,
+        "prompt_tokens": 0,
+        "run_id": "eli5-20261221T150743Z-c80d5c",
         "skip_24h": 0,
-        "started_at": "2026-12-21T13:31:39Z",
+        "started_at": "2026-12-21T15:07:43Z",
         "status": "OK",
         "steps": [
           {
-            "detail": "online=generativelanguage.googleapis.com:443 proxy_fb=False",
-            "duration_ms": 26,
+            "detail": "online=github.com:443 proxy_fb=False",
+            "duration_ms": 43,
             "model_used": "",
             "seq": 1,
             "status": "OK",
@@ -861,26 +861,26 @@
             "total_tokens": 0
           },
           {
-            "detail": "video=OLXMa7-VSpI",
-            "duration_ms": 27075,
+            "detail": "reused 500-year-map-cycle.md (3 vids)",
+            "duration_ms": 181,
             "model_used": "",
             "seq": 2,
-            "status": "OK",
+            "status": "SKIP",
             "step_name": "fetch_ephemeris",
             "total_tokens": 0
           },
           {
-            "detail": "",
-            "duration_ms": 3622,
-            "model_used": "gemini-3.5-flash-lite",
+            "detail": "reused 500-year-map-cycle.md",
+            "duration_ms": 0,
+            "model_used": "rebuild-only",
             "seq": 3,
-            "status": "OK",
+            "status": "SKIP",
             "step_name": "llm_generate",
-            "total_tokens": 2052
+            "total_tokens": 0
           },
           {
             "detail": "0 issues",
-            "duration_ms": 189,
+            "duration_ms": 190,
             "model_used": "",
             "seq": 4,
             "status": "OK",
@@ -889,7 +889,7 @@
           },
           {
             "detail": "files=6",
-            "duration_ms": 238,
+            "duration_ms": 255,
             "model_used": "",
             "seq": 5,
             "status": "OK",
@@ -898,7 +898,7 @@
           },
           {
             "detail": "committed=True pushed=True files=6",
-            "duration_ms": 2394,
+            "duration_ms": 3213,
             "model_used": "",
             "seq": 6,
             "status": "OK",
@@ -907,7 +907,7 @@
           }
         ],
         "target_date": "2026-12-21",
-        "total_tokens": 2052
+        "total_tokens": 0
       },
       "lv": {
         "contour": "lv",
@@ -1059,23 +1059,23 @@
       },
       "paper-sky": {
         "contour": "paper-sky",
-        "duration_ms": 9941,
+        "duration_ms": 3489,
         "error_24h": 0,
-        "finished_at": "2026-12-21T00:45:43Z",
-        "llm_calls": 1,
-        "model_used": "gemini-3.5-flash-lite",
-        "note": "thread=Chapter 24 | WAIT | BTC $46407.7",
-        "ok_24h": 1,
-        "output_tokens": 2137,
-        "prompt_tokens": 4713,
-        "run_id": "paper-sky-20261221T004533Z-973416",
+        "finished_at": "2026-12-21T15:06:47Z",
+        "llm_calls": 0,
+        "model_used": "rebuild-only",
+        "note": "thread=Chapter 24 | WAIT | BTC $45096.0",
+        "ok_24h": 2,
+        "output_tokens": 0,
+        "prompt_tokens": 0,
+        "run_id": "paper-sky-20261221T150643Z-ea4d26",
         "skip_24h": 0,
-        "started_at": "2026-12-21T00:45:33Z",
+        "started_at": "2026-12-21T15:06:43Z",
         "status": "OK",
         "steps": [
           {
-            "detail": "online=generativelanguage.googleapis.com:443 proxy_fb=False",
-            "duration_ms": 21,
+            "detail": "online=github.com:443 proxy_fb=False",
+            "duration_ms": 43,
             "model_used": "",
             "seq": 1,
             "status": "OK",
@@ -1083,26 +1083,26 @@
             "total_tokens": 0
           },
           {
-            "detail": "chapter=24",
-            "duration_ms": 147,
+            "detail": "reused 2026-12-21.md",
+            "duration_ms": 121,
             "model_used": "",
             "seq": 2,
-            "status": "OK",
+            "status": "SKIP",
             "step_name": "fetch_ephemeris",
             "total_tokens": 0
           },
           {
-            "detail": "",
-            "duration_ms": 5480,
-            "model_used": "gemini-3.5-flash-lite",
+            "detail": "reused 2026-12-21.md",
+            "duration_ms": 0,
+            "model_used": "rebuild-only",
             "seq": 3,
-            "status": "OK",
+            "status": "SKIP",
             "step_name": "llm_generate",
-            "total_tokens": 6850
+            "total_tokens": 0
           },
           {
             "detail": "0 issues",
-            "duration_ms": 3,
+            "duration_ms": 4,
             "model_used": "",
             "seq": 4,
             "status": "OK",
@@ -1111,7 +1111,7 @@
           },
           {
             "detail": "files=6",
-            "duration_ms": 484,
+            "duration_ms": 309,
             "model_used": "",
             "seq": 5,
             "status": "OK",
@@ -1120,7 +1120,7 @@
           },
           {
             "detail": "committed=True pushed=True files=6",
-            "duration_ms": 3754,
+            "duration_ms": 2960,
             "model_used": "",
             "seq": 6,
             "status": "OK",
@@ -1129,7 +1129,7 @@
           }
         ],
         "target_date": "2026-12-21",
-        "total_tokens": 6850
+        "total_tokens": 0
       },
       "skychapter": {
         "contour": "skychapter",
@@ -1263,23 +1263,23 @@
       },
       "soklv": {
         "contour": "soklv",
-        "duration_ms": 5174,
+        "duration_ms": 5292,
         "error_24h": 0,
-        "finished_at": "2026-12-21T13:32:18Z",
+        "finished_at": "2026-12-21T14:27:47Z",
         "llm_calls": 0,
         "model_used": "rebuild-only",
-        "note": "thread=soklv:2026-12-21:ch106",
-        "ok_24h": 5,
+        "note": "thread=soklv:2026-12-21:ch107",
+        "ok_24h": 6,
         "output_tokens": 0,
         "prompt_tokens": 0,
-        "run_id": "soklv-20261221T133213Z-a78949",
+        "run_id": "soklv-20261221T142742Z-cdbe0b",
         "skip_24h": 0,
-        "started_at": "2026-12-21T13:32:13Z",
+        "started_at": "2026-12-21T14:27:42Z",
         "status": "OK",
         "steps": [
           {
             "detail": "online=github.com:443 proxy_fb=False",
-            "duration_ms": 40,
+            "duration_ms": 43,
             "model_used": "",
             "seq": 1,
             "status": "OK",
@@ -1287,8 +1287,8 @@
             "total_tokens": 0
           },
           {
-            "detail": "be850=ch106",
-            "duration_ms": 1870,
+            "detail": "be850=ch107",
+            "duration_ms": 2101,
             "model_used": "",
             "seq": 2,
             "status": "OK",
@@ -1306,7 +1306,7 @@
           },
           {
             "detail": "0 issues",
-            "duration_ms": 36,
+            "duration_ms": 37,
             "model_used": "",
             "seq": 4,
             "status": "OK",
@@ -1315,7 +1315,7 @@
           },
           {
             "detail": "files=19",
-            "duration_ms": 65,
+            "duration_ms": 66,
             "model_used": "",
             "seq": 5,
             "status": "OK",
@@ -1324,7 +1324,7 @@
           },
           {
             "detail": "committed=True pushed=True files=12",
-            "duration_ms": 3109,
+            "duration_ms": 2989,
             "model_used": "",
             "seq": 6,
             "status": "OK",
@@ -1815,7 +1815,7 @@
     }
   },
   "snapshot_date": "2026-12-21",
-  "snapshot_utc": "2026-12-21T14:27:44Z",
+  "snapshot_utc": "2026-12-21T15:25:31Z",
   "target_date": "2026-12-21",
   "telemetry_llm_tokens": 0,
   "topology": "1 hub (www) + 9 canonical subdomains = 10 sites",
