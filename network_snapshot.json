@@ -15,7 +15,7 @@
       ],
       "youtube_catalog_rows": {
         "api_v3": 0,
-        "yt_dlp": 2777
+        "yt_dlp": 2790
       },
       "youtube_note": "YouTube Data API v3 403 quotaExceeded is expected on unbilled project quota; keyless yt-dlp fallback is active.",
       "youtube_sync_fallback": "EXPECTED_YTDLP_FALLBACK"
@@ -25,11 +25,11 @@
         "aio_state": "ACTIVE",
         "contour": "be850",
         "fresh": true,
-        "is": "ERROR · 109/850 tracked (10 engine)",
+        "is": "OK · 109/850 tracked (10 engine)",
         "kind": "domain",
         "today": "2026-12-22",
         "tomorrow": "Next 850-word chapter + Vol.II Short",
-        "was": "prior=OK (2026-12-22)",
+        "was": "prior=ERROR (2026-12-22)",
         "will_be": "Next 850-word chapter + Vol.II Short",
         "yesterday": "2026-12-21"
       },
@@ -137,7 +137,7 @@
         "kind": "domain",
         "today": "2026-12-21",
         "tomorrow": "Daily 10-domain hub & /live/ digest",
-        "was": "prior=OK (2026-12-21)",
+        "was": "prior=ERROR (2026-12-22)",
         "will_be": "Daily 10-domain hub & /live/ digest",
         "yesterday": "2026-12-20"
       },
@@ -275,7 +275,7 @@
     "backup_verifier_active": 1,
     "broken_prod_deploys": 0,
     "eli5_quarantined_videos": 185,
-    "failed_sok_units": 1,
+    "failed_sok_units": 2,
     "latest_backup_file": "sok-db-2026-12-21.tar.zst",
     "risk_engine_active": 1,
     "site_validators_active": 10,
@@ -297,14 +297,14 @@
       ],
       "youtube_catalog_rows": {
         "api_v3": 0,
-        "yt_dlp": 2777
+        "yt_dlp": 2790
       },
       "youtube_note": "YouTube Data API v3 403 quotaExceeded is expected on unbilled project quota; keyless yt-dlp fallback is active.",
       "youtube_sync_fallback": "EXPECTED_YTDLP_FALLBACK"
     },
     "domains_fresh": 10,
     "domains_total": 10,
-    "failed_sok_units": 1,
+    "failed_sok_units": 2,
     "horizon_scores": {
       "24h": {
         "hit": 43,
@@ -330,7 +330,7 @@
     "lab_decisive_target": 12,
     "lab_hit": 102,
     "lab_miss": 64,
-    "lab_next_window_summary": "4H in 1.8h (1 slot)",
+    "lab_next_window_summary": "4H in 1.2h (1 slot)",
     "lab_noise": 70,
     "lab_pending": 163,
     "lab_status": "ADJUSTED",
@@ -454,31 +454,85 @@
     "contours": {
       "analytics-sync": {
         "contour": "analytics-sync",
-        "duration_ms": 5298,
+        "duration_ms": 142508,
         "error_24h": 0,
-        "finished_at": "2026-12-21T15:12:03Z",
+        "finished_at": "2026-12-22T06:18:15Z",
         "llm_calls": 0,
         "model_used": "",
-        "note": "mirror=b101d1d7fbf1",
+        "note": "yt=2790 ga4=OK_LIVE gsc=OK_LIVE mirror=OK",
         "ok_24h": 8,
         "output_tokens": 0,
         "prompt_tokens": 0,
-        "run_id": "analytics-sync-20261221T151157Z-4970fb",
+        "run_id": "analytics-sync-20261222T061552Z-c994b4",
         "skip_24h": 0,
-        "started_at": "2026-12-21T15:11:57Z",
+        "started_at": "2026-12-22T06:15:52Z",
         "status": "OK",
         "steps": [
           {
-            "detail": "sha=b101d1d7fbf1 ready=0 git=committed_and_pushed",
-            "duration_ms": 5222,
+            "detail": "EXPECTED_YTDLP_FALLBACK_403_QUOTA: 2790 videos",
+            "duration_ms": 119630,
             "model_used": "",
             "seq": 1,
+            "status": "OK",
+            "step_name": "sync_youtube_catalog",
+            "total_tokens": 0
+          },
+          {
+            "detail": "OK_LIVE",
+            "duration_ms": 3037,
+            "model_used": "",
+            "seq": 2,
+            "status": "OK",
+            "step_name": "sync_ga4",
+            "total_tokens": 0
+          },
+          {
+            "detail": "OK_LIVE",
+            "duration_ms": 1245,
+            "model_used": "",
+            "seq": 3,
+            "status": "OK",
+            "step_name": "sync_gsc",
+            "total_tokens": 0
+          },
+          {
+            "detail": "GH:OK_SYNCED_0|SHEET:OK_SHEET_SYNCED_0 (0 rows)",
+            "duration_ms": 2571,
+            "model_used": "",
+            "seq": 4,
+            "status": "OK",
+            "step_name": "sync_lv_feedback",
+            "total_tokens": 0
+          },
+          {
+            "detail": "yt=2791 an=150",
+            "duration_ms": 9085,
+            "model_used": "",
+            "seq": 5,
+            "status": "OK",
+            "step_name": "push_google_sheets",
+            "total_tokens": 0
+          },
+          {
+            "detail": "NOOP_EMPTY (flushed=0)",
+            "duration_ms": 0,
+            "model_used": "",
+            "seq": 6,
+            "status": "OK",
+            "step_name": "flush_sheet_spool",
+            "total_tokens": 0
+          },
+          {
+            "detail": "sha=6bb42c3a2f57 ready=0 git=committed_and_pushed",
+            "duration_ms": 6860,
+            "model_used": "",
+            "seq": 7,
             "status": "OK",
             "step_name": "registry_mirror",
             "total_tokens": 0
           }
         ],
-        "target_date": "2026-12-21",
+        "target_date": "2026-12-22",
         "total_tokens": 0
       },
       "arcana": {
@@ -678,23 +732,23 @@
       },
       "be850-legacy": {
         "contour": "be850-legacy",
-        "duration_ms": 3825,
+        "duration_ms": 4077,
         "error_24h": 0,
-        "finished_at": "2026-12-22T01:25:30Z",
+        "finished_at": "2026-12-22T06:25:30Z",
         "llm_calls": 0,
         "model_used": "0-tok deterministic",
-        "note": "processed=2 errors=0 done=74/82",
-        "ok_24h": 4,
+        "note": "processed=2 errors=0 done=76/82",
+        "ok_24h": 5,
         "output_tokens": 0,
         "prompt_tokens": 0,
-        "run_id": "be850-legacy-20261222T012526Z-1f12a0",
+        "run_id": "be850-legacy-20261222T062526Z-4eca8e",
         "skip_24h": 0,
-        "started_at": "2026-12-22T01:25:26Z",
+        "started_at": "2026-12-22T06:25:26Z",
         "status": "OK",
         "steps": [
           {
-            "detail": "seeded=0, pending_batch=2, done=72/82",
-            "duration_ms": 278,
+            "detail": "seeded=0, pending_batch=2, done=74/82",
+            "duration_ms": 284,
             "model_used": "",
             "seq": 1,
             "status": "OK",
@@ -703,7 +757,7 @@
           },
           {
             "detail": "aligned=2, changed=2, errors=0",
-            "duration_ms": 5,
+            "duration_ms": 4,
             "model_used": "",
             "seq": 2,
             "status": "OK",
@@ -712,7 +766,7 @@
           },
           {
             "detail": "verified=2, errors=0",
-            "duration_ms": 503,
+            "duration_ms": 511,
             "model_used": "",
             "seq": 3,
             "status": "OK",
@@ -721,7 +775,7 @@
           },
           {
             "detail": "committed=True pushed=True files=2",
-            "duration_ms": 2978,
+            "duration_ms": 3219,
             "model_used": "",
             "seq": 4,
             "status": "OK",
@@ -1225,23 +1279,23 @@
       },
       "soklv": {
         "contour": "soklv",
-        "duration_ms": 4834,
+        "duration_ms": 4955,
         "error_24h": 0,
-        "finished_at": "2026-12-22T04:48:46Z",
+        "finished_at": "2026-12-22T05:45:40Z",
         "llm_calls": 0,
         "model_used": "rebuild-only",
         "note": "thread=soklv:2026-12-21:ch109",
-        "ok_24h": 19,
+        "ok_24h": 20,
         "output_tokens": 0,
         "prompt_tokens": 0,
-        "run_id": "soklv-20261222T044841Z-5cbb43",
+        "run_id": "soklv-20261222T054535Z-dd60d2",
         "skip_24h": 0,
-        "started_at": "2026-12-22T04:48:41Z",
+        "started_at": "2026-12-22T05:45:35Z",
         "status": "OK",
         "steps": [
           {
             "detail": "online=github.com:443 proxy_fb=False",
-            "duration_ms": 41,
+            "duration_ms": 44,
             "model_used": "",
             "seq": 1,
             "status": "OK",
@@ -1250,7 +1304,7 @@
           },
           {
             "detail": "be850=ch109",
-            "duration_ms": 1901,
+            "duration_ms": 1891,
             "model_used": "",
             "seq": 2,
             "status": "OK",
@@ -1286,7 +1340,7 @@
           },
           {
             "detail": "committed=True pushed=True files=12",
-            "duration_ms": 2740,
+            "duration_ms": 2870,
             "model_used": "",
             "seq": 6,
             "status": "OK",
@@ -1305,7 +1359,7 @@
         "llm_calls": 0,
         "model_used": "rebuild-only",
         "note": "thread=story:ch10:act2",
-        "ok_24h": 3,
+        "ok_24h": 2,
         "output_tokens": 0,
         "prompt_tokens": 0,
         "run_id": "story-20261222T054524Z-dbb959",
@@ -1485,23 +1539,23 @@
       },
       "youtube-sync": {
         "contour": "youtube-sync",
-        "duration_ms": 2066,
-        "error_24h": 0,
-        "finished_at": "2026-12-21T23:11:34Z",
+        "duration_ms": 152,
+        "error_24h": 1,
+        "finished_at": "2026-12-22T06:11:33Z",
         "llm_calls": 0,
         "model_used": "",
-        "note": "mode=rss be850_vol2=490 eli5_queued=30",
+        "note": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCqzOsA8oaZFBLNK04JgbKPg",
         "ok_24h": 3,
         "output_tokens": 0,
         "prompt_tokens": 0,
-        "run_id": "youtube-sync-20261221T231132Z-d52fa4",
+        "run_id": "youtube-sync-20261222T061133Z-2819d4",
         "skip_24h": 0,
-        "started_at": "2026-12-21T23:11:32Z",
-        "status": "OK",
+        "started_at": "2026-12-22T06:11:33Z",
+        "status": "ERROR",
         "steps": [
           {
             "detail": "online=www.youtube.com:443",
-            "duration_ms": 19,
+            "duration_ms": 22,
             "model_used": "",
             "seq": 1,
             "status": "OK",
@@ -1509,16 +1563,16 @@
             "total_tokens": 0
           },
           {
-            "detail": "be850=15 eli5=15",
-            "duration_ms": 2046,
+            "detail": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCqzOsA8oaZFBLNK04JgbKPg",
+            "duration_ms": 129,
             "model_used": "",
             "seq": 2,
-            "status": "OK",
+            "status": "ERROR",
             "step_name": "fetch_feeds",
             "total_tokens": 0
           }
         ],
-        "target_date": "2026-12-21",
+        "target_date": "2026-12-22",
         "total_tokens": 0
       }
     },
@@ -1767,7 +1821,7 @@
     }
   },
   "snapshot_date": "2026-12-22",
-  "snapshot_utc": "2026-12-22T05:45:37Z",
+  "snapshot_utc": "2026-12-22T06:25:33Z",
   "target_date": "2026-12-21",
   "telemetry_llm_tokens": 0,
   "topology": "1 hub (www) + 9 canonical subdomains = 10 sites",
