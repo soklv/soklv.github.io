@@ -109,13 +109,13 @@
         "aio_state": "ACTIVE",
         "contour": "lv",
         "fresh": true,
-        "is": "OK · 12 ch deployed, 0 feedback",
+        "is": "OK · 13 ch deployed, 0 feedback",
         "kind": "domain",
-        "today": "2026-12-21",
+        "today": "2026-12-22",
         "tomorrow": "Next CEFR A1->B2 Latvian narrative chapter",
-        "was": "prior=OK (2026-12-20)",
+        "was": "prior=OK (2026-12-21)",
         "will_be": "Next CEFR A1->B2 Latvian narrative chapter",
-        "yesterday": "2026-12-20"
+        "yesterday": "2026-12-21"
       },
       {
         "aio_state": "ACTIVE",
@@ -330,7 +330,7 @@
     "lab_decisive_target": 12,
     "lab_hit": 102,
     "lab_miss": 64,
-    "lab_next_window_summary": "4H in 3.0h (1 slot)",
+    "lab_next_window_summary": "4H in 2.8h (1 slot)",
     "lab_noise": 70,
     "lab_pending": 163,
     "lab_status": "ADJUSTED",
@@ -891,23 +891,23 @@
       },
       "lv": {
         "contour": "lv",
-        "duration_ms": 79219,
+        "duration_ms": 187345,
         "error_24h": 0,
-        "finished_at": "2026-12-21T04:46:43Z",
+        "finished_at": "2026-12-22T04:48:40Z",
         "llm_calls": 1,
         "model_used": "gemini-3.6-flash",
-        "note": "thread=lv:ch12:A1",
+        "note": "thread=lv:ch13:A1",
         "ok_24h": 1,
-        "output_tokens": 2674,
-        "prompt_tokens": 1922,
-        "run_id": "lv-20261221T044524Z-3b05e4",
+        "output_tokens": 2573,
+        "prompt_tokens": 1915,
+        "run_id": "lv-20261222T044533Z-b56260",
         "skip_24h": 0,
-        "started_at": "2026-12-21T04:45:24Z",
+        "started_at": "2026-12-22T04:45:33Z",
         "status": "OK",
         "steps": [
           {
             "detail": "online=generativelanguage.googleapis.com:443 proxy_fb=False",
-            "duration_ms": 28,
+            "duration_ms": 27,
             "model_used": "",
             "seq": 1,
             "status": "OK",
@@ -915,8 +915,8 @@
             "total_tokens": 0
           },
           {
-            "detail": "ch=12:A1",
-            "duration_ms": 192,
+            "detail": "ch=13:A1",
+            "duration_ms": 183,
             "model_used": "",
             "seq": 2,
             "status": "OK",
@@ -925,16 +925,16 @@
           },
           {
             "detail": "",
-            "duration_ms": 66734,
+            "duration_ms": 174663,
             "model_used": "gemini-3.6-flash",
             "seq": 3,
             "status": "OK",
             "step_name": "llm_generate",
-            "total_tokens": 8600
+            "total_tokens": 7446
           },
           {
             "detail": "0 issues",
-            "duration_ms": 183,
+            "duration_ms": 187,
             "model_used": "",
             "seq": 4,
             "status": "OK",
@@ -942,8 +942,8 @@
             "total_tokens": 0
           },
           {
-            "detail": "files=35",
-            "duration_ms": 4143,
+            "detail": "files=37",
+            "duration_ms": 4566,
             "model_used": "",
             "seq": 5,
             "status": "OK",
@@ -951,8 +951,8 @@
             "total_tokens": 0
           },
           {
-            "detail": "committed=True pushed=True files=33",
-            "duration_ms": 7884,
+            "detail": "committed=True pushed=True files=35",
+            "duration_ms": 7667,
             "model_used": "",
             "seq": 6,
             "status": "OK",
@@ -960,8 +960,8 @@
             "total_tokens": 0
           }
         ],
-        "target_date": "2026-12-21",
-        "total_tokens": 8600
+        "target_date": "2026-12-22",
+        "total_tokens": 7446
       },
       "neural": {
         "contour": "neural",
@@ -1243,23 +1243,23 @@
       },
       "soklv": {
         "contour": "soklv",
-        "duration_ms": 5105,
+        "duration_ms": 5137,
         "error_24h": 0,
-        "finished_at": "2026-12-22T03:45:58Z",
+        "finished_at": "2026-12-22T04:32:19Z",
         "llm_calls": 0,
         "model_used": "rebuild-only",
         "note": "thread=soklv:2026-12-21:ch109",
-        "ok_24h": 17,
+        "ok_24h": 18,
         "output_tokens": 0,
         "prompt_tokens": 0,
-        "run_id": "soklv-20261222T034553Z-3e886f",
+        "run_id": "soklv-20261222T043214Z-b8f45f",
         "skip_24h": 0,
-        "started_at": "2026-12-22T03:45:53Z",
+        "started_at": "2026-12-22T04:32:14Z",
         "status": "OK",
         "steps": [
           {
             "detail": "online=github.com:443 proxy_fb=False",
-            "duration_ms": 40,
+            "duration_ms": 41,
             "model_used": "",
             "seq": 1,
             "status": "OK",
@@ -1268,7 +1268,7 @@
           },
           {
             "detail": "be850=ch109",
-            "duration_ms": 1900,
+            "duration_ms": 1971,
             "model_used": "",
             "seq": 2,
             "status": "OK",
@@ -1295,7 +1295,7 @@
           },
           {
             "detail": "files=19",
-            "duration_ms": 69,
+            "duration_ms": 73,
             "model_used": "",
             "seq": 5,
             "status": "OK",
@@ -1304,7 +1304,7 @@
           },
           {
             "detail": "committed=True pushed=True files=12",
-            "duration_ms": 3006,
+            "duration_ms": 2964,
             "model_used": "",
             "seq": 6,
             "status": "OK",
@@ -1541,7 +1541,7 @@
       }
     },
     "llm_calls_24h": 30,
-    "tokens_24h": 126498
+    "tokens_24h": 125344
   },
   "schema_version": 1,
   "self_control": {
@@ -1700,16 +1700,16 @@
       "url": "https://eli5.sok.lv/"
     },
     "lv": {
-      "be850_words": "while, how, when, where, why, again",
+      "be850_words": "ever, far, forward, here, near, now",
       "cefr": "A1",
-      "date": "2026-12-21",
-      "db_episodes_deployed": 12,
-      "detail": "12 Latvian chapters (A1)",
-      "excerpt": "Master Latvian question and time words (kā, kad, kur, kāpēc, kamēr, atkal) with Anna and Jānis in Riga.",
-      "items_live": 12,
+      "date": "2026-12-22",
+      "db_episodes_deployed": 13,
+      "detail": "13 Latvian chapters (A1)",
+      "excerpt": "Learn essential spatial and temporal adverbs in Latvian (here, near, far, forward, now, ever) with Anna and Jānis in winter Riga.",
+      "items_live": 13,
       "label": "LV Story",
-      "latest_url": "https://lv.sok.lv/chapters/chapter-12/",
-      "title": "Dzīvā latviešu valoda — Living Latvian Story",
+      "latest_url": "https://lv.sok.lv/chapters/chapter-13/",
+      "title": "Nodaļa 13: Dzīvā latviešu valoda — Ceļš uz priekšu — Chapter 13: The Road Forward",
       "url": "https://lv.sok.lv/"
     },
     "neural": {
@@ -1785,12 +1785,12 @@
     }
   },
   "snapshot_date": "2026-12-22",
-  "snapshot_utc": "2026-12-22T04:32:16Z",
+  "snapshot_utc": "2026-12-22T04:48:43Z",
   "target_date": "2026-12-21",
   "telemetry_llm_tokens": 0,
   "topology": "1 hub (www) + 9 canonical subdomains = 10 sites",
-  "total_engine_deploys": 135,
-  "total_published_items": 520,
+  "total_engine_deploys": 136,
+  "total_published_items": 521,
   "trade": {
     "btc_price": 45765.7,
     "cash_usd": 1000.0,
