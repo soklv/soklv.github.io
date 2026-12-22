@@ -85,13 +85,13 @@
         "aio_state": "ACTIVE",
         "contour": "neural",
         "fresh": true,
-        "is": "OK · 13 deployed",
+        "is": "OK · 14 deployed",
         "kind": "domain",
-        "today": "2026-12-21",
+        "today": "2026-12-22",
         "tomorrow": "Daily HF/arXiv Profi-ELI5 briefing",
-        "was": "prior=OK (2026-12-20)",
+        "was": "prior=OK (2026-12-21)",
         "will_be": "Daily HF/arXiv Profi-ELI5 briefing",
-        "yesterday": "2026-12-20"
+        "yesterday": "2026-12-21"
       },
       {
         "aio_state": "ACTIVE",
@@ -330,7 +330,7 @@
     "lab_decisive_target": 12,
     "lab_hit": 94,
     "lab_miss": 62,
-    "lab_next_window_summary": "4H in 1.8h (1 slot)",
+    "lab_next_window_summary": "4H in 0.8h (1 slot)",
     "lab_noise": 68,
     "lab_pending": 157,
     "lab_status": "ADJUSTED",
@@ -965,23 +965,23 @@
       },
       "neural": {
         "contour": "neural",
-        "duration_ms": 13394,
+        "duration_ms": 19383,
         "error_24h": 0,
-        "finished_at": "2026-12-21T02:45:24Z",
+        "finished_at": "2026-12-22T02:46:05Z",
         "llm_calls": 1,
         "model_used": "gemini-3.5-flash-lite",
-        "note": "thread=neural:hf:2612.28290",
+        "note": "thread=neural:hf:2612.25872",
         "ok_24h": 1,
-        "output_tokens": 1028,
-        "prompt_tokens": 1621,
-        "run_id": "neural-20261221T024511Z-ca7b92",
+        "output_tokens": 1097,
+        "prompt_tokens": 1580,
+        "run_id": "neural-20261222T024546Z-c5e08e",
         "skip_24h": 0,
-        "started_at": "2026-12-21T02:45:11Z",
+        "started_at": "2026-12-22T02:45:46Z",
         "status": "OK",
         "steps": [
           {
             "detail": "online=generativelanguage.googleapis.com:443 proxy_fb=False",
-            "duration_ms": 22,
+            "duration_ms": 20,
             "model_used": "",
             "seq": 1,
             "status": "OK",
@@ -989,8 +989,8 @@
             "total_tokens": 0
           },
           {
-            "detail": "topic=hf:2612.28290",
-            "duration_ms": 978,
+            "detail": "topic=hf:2612.25872",
+            "duration_ms": 837,
             "model_used": "",
             "seq": 2,
             "status": "OK",
@@ -999,16 +999,16 @@
           },
           {
             "detail": "",
-            "duration_ms": 3169,
+            "duration_ms": 8764,
             "model_used": "gemini-3.5-flash-lite",
             "seq": 3,
             "status": "OK",
             "step_name": "llm_generate",
-            "total_tokens": 2649
+            "total_tokens": 2677
           },
           {
             "detail": "0 issues",
-            "duration_ms": 187,
+            "duration_ms": 188,
             "model_used": "",
             "seq": 4,
             "status": "OK",
@@ -1016,8 +1016,8 @@
             "total_tokens": 0
           },
           {
-            "detail": "files=38",
-            "duration_ms": 2635,
+            "detail": "files=40",
+            "duration_ms": 2885,
             "model_used": "",
             "seq": 5,
             "status": "OK",
@@ -1025,8 +1025,8 @@
             "total_tokens": 0
           },
           {
-            "detail": "committed=True pushed=True files=36",
-            "duration_ms": 6353,
+            "detail": "committed=True pushed=True files=38",
+            "duration_ms": 6572,
             "model_used": "",
             "seq": 6,
             "status": "OK",
@@ -1034,8 +1034,8 @@
             "total_tokens": 0
           }
         ],
-        "target_date": "2026-12-21",
-        "total_tokens": 2649
+        "target_date": "2026-12-22",
+        "total_tokens": 2677
       },
       "paper-sky": {
         "contour": "paper-sky",
@@ -1243,23 +1243,23 @@
       },
       "soklv": {
         "contour": "soklv",
-        "duration_ms": 4991,
+        "duration_ms": 4895,
         "error_24h": 0,
-        "finished_at": "2026-12-22T01:25:35Z",
+        "finished_at": "2026-12-22T01:45:44Z",
         "llm_calls": 0,
         "model_used": "rebuild-only",
         "note": "thread=soklv:2026-12-21:ch109",
-        "ok_24h": 14,
+        "ok_24h": 15,
         "output_tokens": 0,
         "prompt_tokens": 0,
-        "run_id": "soklv-20261222T012530Z-ebf695",
+        "run_id": "soklv-20261222T014539Z-e31dad",
         "skip_24h": 0,
-        "started_at": "2026-12-22T01:25:30Z",
+        "started_at": "2026-12-22T01:45:39Z",
         "status": "OK",
         "steps": [
           {
             "detail": "online=github.com:443 proxy_fb=False",
-            "duration_ms": 41,
+            "duration_ms": 44,
             "model_used": "",
             "seq": 1,
             "status": "OK",
@@ -1268,7 +1268,7 @@
           },
           {
             "detail": "be850=ch109",
-            "duration_ms": 2006,
+            "duration_ms": 1884,
             "model_used": "",
             "seq": 2,
             "status": "OK",
@@ -1286,7 +1286,7 @@
           },
           {
             "detail": "0 issues",
-            "duration_ms": 36,
+            "duration_ms": 37,
             "model_used": "",
             "seq": 4,
             "status": "OK",
@@ -1304,7 +1304,7 @@
           },
           {
             "detail": "committed=True pushed=True files=12",
-            "duration_ms": 2787,
+            "duration_ms": 2808,
             "model_used": "",
             "seq": 6,
             "status": "OK",
@@ -1509,7 +1509,7 @@
         "llm_calls": 0,
         "model_used": "",
         "note": "mode=rss be850_vol2=490 eli5_queued=30",
-        "ok_24h": 4,
+        "ok_24h": 3,
         "output_tokens": 0,
         "prompt_tokens": 0,
         "run_id": "youtube-sync-20261221T231132Z-d52fa4",
@@ -1541,7 +1541,7 @@
       }
     },
     "llm_calls_24h": 36,
-    "tokens_24h": 154238
+    "tokens_24h": 154266
   },
   "schema_version": 1,
   "self_control": {
@@ -1713,14 +1713,14 @@
       "url": "https://lv.sok.lv/"
     },
     "neural": {
-      "date": "2026-12-21",
-      "db_episodes_deployed": 13,
-      "detail": "13 AI briefings (2026-12-21)",
-      "excerpt": "A 35B-parameter search agent trains on self-generated queries and asynchronous RL to master long-horizon web tasks.",
-      "items_live": 13,
+      "date": "2026-12-22",
+      "db_episodes_deployed": 14,
+      "detail": "14 AI briefings (2026-12-22)",
+      "excerpt": "Weight-space programming repairs output formats rather than replacing reinforcement learning for reasoning content.",
+      "items_live": 14,
       "label": "Neural",
-      "latest_url": "https://neural.sok.lv/episodes/2026-12-21/",
-      "title": "Self-Improving Search Agents via Policy-Guided Task Synthesis",
+      "latest_url": "https://neural.sok.lv/episodes/2026-12-22/",
+      "title": "Can Weight-Space Programming Replace GRPO for LLM Post-Training?",
       "url": "https://neural.sok.lv/"
     },
     "papersky": {
@@ -1785,12 +1785,12 @@
     }
   },
   "snapshot_date": "2026-12-22",
-  "snapshot_utc": "2026-12-22T01:45:41Z",
+  "snapshot_utc": "2026-12-22T02:46:08Z",
   "target_date": "2026-12-21",
   "telemetry_llm_tokens": 0,
   "topology": "1 hub (www) + 9 canonical subdomains = 10 sites",
-  "total_engine_deploys": 132,
-  "total_published_items": 517,
+  "total_engine_deploys": 133,
+  "total_published_items": 518,
   "trade": {
     "btc_price": 44984.9,
     "cash_usd": 1000.0,
