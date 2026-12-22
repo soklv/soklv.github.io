@@ -29,7 +29,7 @@
         "kind": "domain",
         "today": "2026-12-22",
         "tomorrow": "Next 850-word chapter + Vol.II Short",
-        "was": "prior=OK (2026-12-21)",
+        "was": "prior=OK (2026-12-22)",
         "will_be": "Next 850-word chapter + Vol.II Short",
         "yesterday": "2026-12-21"
       },
@@ -330,7 +330,7 @@
     "lab_decisive_target": 12,
     "lab_hit": 94,
     "lab_miss": 62,
-    "lab_next_window_summary": "4H in 2.8h (1 slot)",
+    "lab_next_window_summary": "4H in 2.2h (1 slot)",
     "lab_noise": 68,
     "lab_pending": 157,
     "lab_status": "ADJUSTED",
@@ -696,23 +696,23 @@
       },
       "be850-legacy": {
         "contour": "be850-legacy",
-        "duration_ms": 3813,
+        "duration_ms": 3825,
         "error_24h": 0,
-        "finished_at": "2026-12-21T20:25:29Z",
+        "finished_at": "2026-12-22T01:25:30Z",
         "llm_calls": 0,
         "model_used": "0-tok deterministic",
-        "note": "processed=2 errors=0 done=72/82",
-        "ok_24h": 4,
+        "note": "processed=2 errors=0 done=74/82",
+        "ok_24h": 5,
         "output_tokens": 0,
         "prompt_tokens": 0,
-        "run_id": "be850-legacy-20261221T202525Z-664bdf",
+        "run_id": "be850-legacy-20261222T012526Z-1f12a0",
         "skip_24h": 0,
-        "started_at": "2026-12-21T20:25:25Z",
+        "started_at": "2026-12-22T01:25:26Z",
         "status": "OK",
         "steps": [
           {
-            "detail": "seeded=0, pending_batch=2, done=70/82",
-            "duration_ms": 277,
+            "detail": "seeded=0, pending_batch=2, done=72/82",
+            "duration_ms": 278,
             "model_used": "",
             "seq": 1,
             "status": "OK",
@@ -721,7 +721,7 @@
           },
           {
             "detail": "aligned=2, changed=2, errors=0",
-            "duration_ms": 4,
+            "duration_ms": 5,
             "model_used": "",
             "seq": 2,
             "status": "OK",
@@ -730,7 +730,7 @@
           },
           {
             "detail": "verified=2, errors=0",
-            "duration_ms": 502,
+            "duration_ms": 503,
             "model_used": "",
             "seq": 3,
             "status": "OK",
@@ -739,7 +739,7 @@
           },
           {
             "detail": "committed=True pushed=True files=2",
-            "duration_ms": 2967,
+            "duration_ms": 2978,
             "model_used": "",
             "seq": 4,
             "status": "OK",
@@ -747,7 +747,7 @@
             "total_tokens": 0
           }
         ],
-        "target_date": "2026-12-21",
+        "target_date": "2026-12-22",
         "total_tokens": 0
       },
       "boot-reconcile": {
@@ -1243,23 +1243,23 @@
       },
       "soklv": {
         "contour": "soklv",
-        "duration_ms": 5792,
+        "duration_ms": 5067,
         "error_24h": 0,
-        "finished_at": "2026-12-22T00:27:47Z",
+        "finished_at": "2026-12-22T00:46:12Z",
         "llm_calls": 0,
         "model_used": "rebuild-only",
         "note": "thread=soklv:2026-12-21:ch109",
-        "ok_24h": 12,
+        "ok_24h": 13,
         "output_tokens": 0,
         "prompt_tokens": 0,
-        "run_id": "soklv-20261222T002741Z-da6d98",
+        "run_id": "soklv-20261222T004607Z-2e0bb0",
         "skip_24h": 0,
-        "started_at": "2026-12-22T00:27:41Z",
+        "started_at": "2026-12-22T00:46:07Z",
         "status": "OK",
         "steps": [
           {
             "detail": "online=github.com:443 proxy_fb=False",
-            "duration_ms": 41,
+            "duration_ms": 42,
             "model_used": "",
             "seq": 1,
             "status": "OK",
@@ -1268,7 +1268,7 @@
           },
           {
             "detail": "be850=ch109",
-            "duration_ms": 1959,
+            "duration_ms": 1887,
             "model_used": "",
             "seq": 2,
             "status": "OK",
@@ -1304,7 +1304,7 @@
           },
           {
             "detail": "committed=True pushed=True files=12",
-            "duration_ms": 3638,
+            "duration_ms": 2986,
             "model_used": "",
             "seq": 6,
             "status": "OK",
@@ -1785,7 +1785,7 @@
     }
   },
   "snapshot_date": "2026-12-22",
-  "snapshot_utc": "2026-12-22T00:46:09Z",
+  "snapshot_utc": "2026-12-22T01:25:32Z",
   "target_date": "2026-12-21",
   "telemetry_llm_tokens": 0,
   "topology": "1 hub (www) + 9 canonical subdomains = 10 sites",
