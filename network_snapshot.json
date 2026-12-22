@@ -97,13 +97,13 @@
         "aio_state": "ACTIVE",
         "contour": "arcana",
         "fresh": true,
-        "is": "OK · 12 deployed",
+        "is": "OK · 13 deployed",
         "kind": "domain",
-        "today": "2026-12-21",
+        "today": "2026-12-22",
         "tomorrow": "Daily 3-card Tarot bridge synced to Moon",
-        "was": "prior=OK (2026-12-20)",
+        "was": "prior=OK (2026-12-21)",
         "will_be": "Daily 3-card Tarot bridge synced to Moon",
-        "yesterday": "2026-12-20"
+        "yesterday": "2026-12-21"
       },
       {
         "aio_state": "ACTIVE",
@@ -330,7 +330,7 @@
     "lab_decisive_target": 12,
     "lab_hit": 94,
     "lab_miss": 62,
-    "lab_next_window_summary": "4H in 0.8h (1 slot)",
+    "lab_next_window_summary": "4H ready now (6 pending)",
     "lab_noise": 68,
     "lab_pending": 157,
     "lab_status": "ADJUSTED",
@@ -483,23 +483,23 @@
       },
       "arcana": {
         "contour": "arcana",
-        "duration_ms": 15606,
+        "duration_ms": 15506,
         "error_24h": 0,
-        "finished_at": "2026-12-21T03:45:38Z",
+        "finished_at": "2026-12-22T03:45:52Z",
         "llm_calls": 1,
         "model_used": "gemini-3.5-flash-lite",
-        "note": "thread=arcana:00-70-65",
+        "note": "thread=arcana:20-45-06",
         "ok_24h": 1,
-        "output_tokens": 820,
-        "prompt_tokens": 1935,
-        "run_id": "arcana-20261221T034523Z-38373a",
+        "output_tokens": 895,
+        "prompt_tokens": 1920,
+        "run_id": "arcana-20261222T034537Z-f822b2",
         "skip_24h": 0,
-        "started_at": "2026-12-21T03:45:23Z",
+        "started_at": "2026-12-22T03:45:37Z",
         "status": "OK",
         "steps": [
           {
             "detail": "online=generativelanguage.googleapis.com:443 proxy_fb=False",
-            "duration_ms": 33,
+            "duration_ms": 21,
             "model_used": "",
             "seq": 1,
             "status": "OK",
@@ -507,8 +507,8 @@
             "total_tokens": 0
           },
           {
-            "detail": "draw=00-70-65",
-            "duration_ms": 12,
+            "detail": "draw=20-45-06",
+            "duration_ms": 11,
             "model_used": "",
             "seq": 2,
             "status": "OK",
@@ -517,16 +517,16 @@
           },
           {
             "detail": "",
-            "duration_ms": 5404,
+            "duration_ms": 3431,
             "model_used": "gemini-3.5-flash-lite",
             "seq": 3,
             "status": "OK",
             "step_name": "llm_generate",
-            "total_tokens": 2755
+            "total_tokens": 2815
           },
           {
             "detail": "0 issues",
-            "duration_ms": 262,
+            "duration_ms": 268,
             "model_used": "",
             "seq": 4,
             "status": "OK",
@@ -534,8 +534,8 @@
             "total_tokens": 0
           },
           {
-            "detail": "files=35",
-            "duration_ms": 3291,
+            "detail": "files=37",
+            "duration_ms": 3641,
             "model_used": "",
             "seq": 5,
             "status": "OK",
@@ -543,8 +543,8 @@
             "total_tokens": 0
           },
           {
-            "detail": "committed=True pushed=True files=33",
-            "duration_ms": 6546,
+            "detail": "committed=True pushed=True files=35",
+            "duration_ms": 8082,
             "model_used": "",
             "seq": 6,
             "status": "OK",
@@ -552,8 +552,8 @@
             "total_tokens": 0
           }
         ],
-        "target_date": "2026-12-21",
-        "total_tokens": 2755
+        "target_date": "2026-12-22",
+        "total_tokens": 2815
       },
       "backup-daily": {
         "contour": "backup-daily",
@@ -823,7 +823,7 @@
         "llm_calls": 1,
         "model_used": "gemini-3.5-flash-lite",
         "note": "thread=science:2LgZWYXDW70:science-stopped-guessing-scientific-revolution-5",
-        "ok_24h": 5,
+        "ok_24h": 4,
         "output_tokens": 785,
         "prompt_tokens": 1202,
         "run_id": "eli5-20261221T233140Z-647d9f",
@@ -1243,18 +1243,18 @@
       },
       "soklv": {
         "contour": "soklv",
-        "duration_ms": 4895,
+        "duration_ms": 4953,
         "error_24h": 0,
-        "finished_at": "2026-12-22T01:45:44Z",
+        "finished_at": "2026-12-22T02:46:11Z",
         "llm_calls": 0,
         "model_used": "rebuild-only",
         "note": "thread=soklv:2026-12-21:ch109",
-        "ok_24h": 15,
+        "ok_24h": 16,
         "output_tokens": 0,
         "prompt_tokens": 0,
-        "run_id": "soklv-20261222T014539Z-e31dad",
+        "run_id": "soklv-20261222T024606Z-133563",
         "skip_24h": 0,
-        "started_at": "2026-12-22T01:45:39Z",
+        "started_at": "2026-12-22T02:46:06Z",
         "status": "OK",
         "steps": [
           {
@@ -1268,7 +1268,7 @@
           },
           {
             "detail": "be850=ch109",
-            "duration_ms": 1884,
+            "duration_ms": 1932,
             "model_used": "",
             "seq": 2,
             "status": "OK",
@@ -1286,7 +1286,7 @@
           },
           {
             "detail": "0 issues",
-            "duration_ms": 37,
+            "duration_ms": 36,
             "model_used": "",
             "seq": 4,
             "status": "OK",
@@ -1295,7 +1295,7 @@
           },
           {
             "detail": "files=19",
-            "duration_ms": 70,
+            "duration_ms": 66,
             "model_used": "",
             "seq": 5,
             "status": "OK",
@@ -1304,7 +1304,7 @@
           },
           {
             "detail": "committed=True pushed=True files=12",
-            "duration_ms": 2808,
+            "duration_ms": 2824,
             "model_used": "",
             "seq": 6,
             "status": "OK",
@@ -1540,8 +1540,8 @@
         "total_tokens": 0
       }
     },
-    "llm_calls_24h": 36,
-    "tokens_24h": 154266
+    "llm_calls_24h": 35,
+    "tokens_24h": 152381
   },
   "schema_version": 1,
   "self_control": {
@@ -1657,17 +1657,17 @@
   },
   "sites": {
     "arcana": {
-      "cards": "Was: #00 The Fool (Upright), Is: #70 Seven of Pentacles (Upright), Will Be: #65 Two of Pentacles (Upright)",
-      "date": "2026-12-21",
-      "db_episodes_deployed": 12,
-      "detail": "12 3-card spreads (00-70-65)",
-      "draw_code": "00-70-65",
-      "excerpt": "Step cleanly into unconditioned curiosity, evaluate your root systems, and balance tangible trade-offs.",
-      "items_live": 12,
+      "cards": "Was: #20 Judgement (Upright), Is: #45 Ten of Cups (Upright), Will Be: #06 The Lovers (Upright)",
+      "date": "2026-12-22",
+      "db_episodes_deployed": 13,
+      "detail": "13 3-card spreads (20-45-06)",
+      "draw_code": "20-45-06",
+      "excerpt": "Awakening to your true vocation leads straight into a cup full of relational ease and decisive alignment today.",
+      "items_live": 13,
       "label": "Arcana",
-      "latest_url": "https://arcana.sok.lv/episodes/2026-12-21/",
-      "moon": "🌔 waxing gibbous · 88%",
-      "title": "The Calculus of Grounding: From Zero-Point Leap to Tangible Balance",
+      "latest_url": "https://arcana.sok.lv/episodes/2026-12-22/",
+      "moon": "🌔 waxing gibbous · 94%",
+      "title": "The Velocity of Vocation: From Awakening to Alignment",
       "url": "https://arcana.sok.lv/"
     },
     "be850": {
@@ -1785,12 +1785,12 @@
     }
   },
   "snapshot_date": "2026-12-22",
-  "snapshot_utc": "2026-12-22T02:46:08Z",
+  "snapshot_utc": "2026-12-22T03:45:55Z",
   "target_date": "2026-12-21",
   "telemetry_llm_tokens": 0,
   "topology": "1 hub (www) + 9 canonical subdomains = 10 sites",
-  "total_engine_deploys": 133,
-  "total_published_items": 518,
+  "total_engine_deploys": 134,
+  "total_published_items": 519,
   "trade": {
     "btc_price": 44984.9,
     "cash_usd": 1000.0,
