@@ -137,7 +137,7 @@
         "kind": "domain",
         "today": "2026-12-21",
         "tomorrow": "Daily 10-domain hub & /live/ digest",
-        "was": "prior=OK (2026-12-21)",
+        "was": "prior=OK (2026-12-22)",
         "will_be": "Daily 10-domain hub & /live/ digest",
         "yesterday": "2026-12-20"
       },
@@ -263,12 +263,12 @@
         "status": "OK"
       },
       "status": "OK",
-      "target_date": "2026-12-21",
+      "target_date": "2026-12-22",
       "warnings": [],
       "warnings_count": 0
     },
     "stale_domains": [],
-    "target_date": "2026-12-21"
+    "target_date": "2026-12-22"
   },
   "api_cost_usd": 0.0,
   "guardrails": {
@@ -330,7 +330,7 @@
     "lab_decisive_target": 12,
     "lab_hit": 116,
     "lab_miss": 67,
-    "lab_next_window_summary": "4H in 3.0h (1 slot)",
+    "lab_next_window_summary": "4H in 2.9h (1 slot)",
     "lab_noise": 77,
     "lab_pending": 175,
     "lab_status": "ADJUSTED",
@@ -441,7 +441,7 @@
         "status": "OK"
       },
       "status": "OK",
-      "target_date": "2026-12-21",
+      "target_date": "2026-12-22",
       "warnings": [],
       "warnings_count": 0
     },
@@ -454,23 +454,23 @@
     "contours": {
       "analytics-sync": {
         "contour": "analytics-sync",
-        "duration_ms": 5109,
+        "duration_ms": 4254,
         "error_24h": 0,
-        "finished_at": "2026-12-22T11:27:04Z",
+        "finished_at": "2026-12-22T12:34:47Z",
         "llm_calls": 0,
         "model_used": "",
-        "note": "mirror=fe18759aeb35",
-        "ok_24h": 6,
+        "note": "mirror=9d8f4ba056eb",
+        "ok_24h": 7,
         "output_tokens": 0,
         "prompt_tokens": 0,
-        "run_id": "analytics-sync-20261222T112659Z-f1fd62",
+        "run_id": "analytics-sync-20261222T123443Z-664874",
         "skip_24h": 0,
-        "started_at": "2026-12-22T11:26:59Z",
+        "started_at": "2026-12-22T12:34:43Z",
         "status": "OK",
         "steps": [
           {
-            "detail": "sha=fe18759aeb35 ready=0 git=committed_and_pushed",
-            "duration_ms": 5034,
+            "detail": "sha=9d8f4ba056eb ready=0 git=committed_and_pushed",
+            "duration_ms": 4177,
             "model_used": "",
             "seq": 1,
             "status": "OK",
@@ -734,19 +734,19 @@
       },
       "boot-reconcile": {
         "contour": "boot-reconcile",
-        "duration_ms": 3078,
+        "duration_ms": 1242,
         "error_24h": 1,
-        "finished_at": "2026-12-22T10:57:34Z",
+        "finished_at": "2026-12-22T12:33:31Z",
         "llm_calls": 0,
         "model_used": "",
-        "note": "net=ONLINE dbs=11/11 git_pushed=1 locks_rm=0 ep_actions=0 trade=FRESH degraded=1",
-        "ok_24h": 1,
+        "note": "net=ONLINE dbs=11/11 git_pushed=0 locks_rm=0 ep_actions=0 trade=FRESH",
+        "ok_24h": 2,
         "output_tokens": 0,
         "prompt_tokens": 0,
-        "run_id": "boot-reconcile-20261222T105731Z-9d2cd3",
+        "run_id": "boot-reconcile-20261222T123330Z-0f22e0",
         "skip_24h": 0,
-        "started_at": "2026-12-22T10:57:31Z",
-        "status": "DEGRADED",
+        "started_at": "2026-12-22T12:33:30Z",
+        "status": "OK",
         "steps": [
           {
             "detail": "",
@@ -759,7 +759,7 @@
           },
           {
             "detail": "",
-            "duration_ms": 401,
+            "duration_ms": 406,
             "model_used": "",
             "seq": 2,
             "status": "OK",
@@ -768,7 +768,7 @@
           },
           {
             "detail": "",
-            "duration_ms": 2204,
+            "duration_ms": 367,
             "model_used": "",
             "seq": 3,
             "status": "OK",
@@ -776,11 +776,11 @@
             "total_tokens": 0
           },
           {
-            "detail": "degraded=1",
-            "duration_ms": 445,
+            "detail": "",
+            "duration_ms": 442,
             "model_used": "",
             "seq": 4,
-            "status": "WARN",
+            "status": "OK",
             "step_name": "phase_d_episodes_and_sok_trade",
             "total_tokens": 0
           },
@@ -1225,23 +1225,23 @@
       },
       "soklv": {
         "contour": "soklv",
-        "duration_ms": 5060,
+        "duration_ms": 5240,
         "error_24h": 0,
-        "finished_at": "2026-12-22T11:25:37Z",
+        "finished_at": "2026-12-22T12:33:27Z",
         "llm_calls": 0,
         "model_used": "rebuild-only",
         "note": "thread=soklv:2026-12-21:ch109",
-        "ok_24h": 22,
+        "ok_24h": 23,
         "output_tokens": 0,
         "prompt_tokens": 0,
-        "run_id": "soklv-20261222T112532Z-47fef4",
+        "run_id": "soklv-20261222T123322Z-f625a8",
         "skip_24h": 0,
-        "started_at": "2026-12-22T11:25:32Z",
+        "started_at": "2026-12-22T12:33:22Z",
         "status": "OK",
         "steps": [
           {
             "detail": "online=github.com:443 proxy_fb=False",
-            "duration_ms": 90,
+            "duration_ms": 56,
             "model_used": "",
             "seq": 1,
             "status": "OK",
@@ -1250,7 +1250,7 @@
           },
           {
             "detail": "be850=ch109",
-            "duration_ms": 1908,
+            "duration_ms": 1931,
             "model_used": "",
             "seq": 2,
             "status": "OK",
@@ -1259,7 +1259,7 @@
           },
           {
             "detail": "reused 2026-12-21.md",
-            "duration_ms": 0,
+            "duration_ms": 2,
             "model_used": "rebuild-only",
             "seq": 3,
             "status": "SKIP",
@@ -1268,7 +1268,7 @@
           },
           {
             "detail": "0 issues",
-            "duration_ms": 37,
+            "duration_ms": 36,
             "model_used": "",
             "seq": 4,
             "status": "OK",
@@ -1277,7 +1277,7 @@
           },
           {
             "detail": "files=19",
-            "duration_ms": 64,
+            "duration_ms": 66,
             "model_used": "",
             "seq": 5,
             "status": "OK",
@@ -1286,7 +1286,7 @@
           },
           {
             "detail": "committed=True pushed=True files=12",
-            "duration_ms": 2911,
+            "duration_ms": 3098,
             "model_used": "",
             "seq": 6,
             "status": "OK",
@@ -1633,7 +1633,7 @@
       "status": "OK"
     },
     "status": "OK",
-    "target_date": "2026-12-21",
+    "target_date": "2026-12-22",
     "warnings": [],
     "warnings_count": 0
   },
@@ -1732,9 +1732,9 @@
       "date": "2026-12-22",
       "db_editions": 15,
       "db_episodes_deployed": 15,
-      "detail": "15 hub editions (1 hub + 9 canonical subdomains)",
+      "detail": "16 hub editions (1 hub + 9 canonical subdomains)",
       "excerpt": "Single JSON snapshot hub across 1 hub (www) + 9 canonical subdomains = 10 sites.",
-      "items_live": 15,
+      "items_live": 16,
       "label": "sok.lv Hub",
       "latest_url": "https://www.sok.lv/",
       "title": "sok.lv — Open Knowledge Network Hub",
@@ -1767,12 +1767,12 @@
     }
   },
   "snapshot_date": "2026-12-22",
-  "snapshot_utc": "2026-12-22T12:33:24Z",
-  "target_date": "2026-12-21",
+  "snapshot_utc": "2026-12-22T12:45:20Z",
+  "target_date": "2026-12-22",
   "telemetry_llm_tokens": 0,
   "topology": "1 hub (www) + 9 canonical subdomains = 10 sites",
   "total_engine_deploys": 138,
-  "total_published_items": 524,
+  "total_published_items": 525,
   "trade": {
     "btc_price": 45232.2,
     "cash_usd": 1000.0,
