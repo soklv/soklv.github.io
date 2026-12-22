@@ -1,6 +1,6 @@
 # sok.lv — Network Hub
 
-> Independent publishing network operated by KraSer Lab (Jūrmala, Latvia). Snapshot 2026-12-22T10:01:02Z.
+> Independent publishing network operated by KraSer Lab (Jūrmala, Latvia). Snapshot 2026-12-22T11:25:00Z.
 > 1 hub (www) + 9 canonical subdomains = 10 sites: eight topical subdomains across three Trust Zones (Languages, Science & ELI5, Daily Signals) plus Story (9th canonical subdomain, FSABC Chronicle).
 > Strict subdomain-only canon: horoscope & ephemeris live strictly on https://skychapter.sok.lv/; markets & simulated paper trading live strictly on https://papersky.sok.lv/.
 > Non-affiliation notice: sok.lv / KraSer Lab is independent and unaffiliated with SOK SIA / sokla.lv.
@@ -11,7 +11,7 @@
 - [ELI5](https://eli5.sok.lv/): 272 explainer articles with videos — latest: Why United States Culture Is Like One Giant Potluck Dinner (https://eli5.sok.lv/u-s-culture-giant-potluck-dinner/)
 - [Neural](https://neural.sok.lv/): 14 Profi-ELI5 daily AI briefings — latest (2026-12-22): Can Weight-Space Programming Replace GRPO for LLM Post-Training?
 - [Arcana](https://arcana.sok.lv/): 13 daily 3-card Tarot spreads — latest (2026-12-22): The Velocity of Vocation: From Awakening to Alignment
-- [LV Story](https://lv.sok.lv/): Chapter 13 (A1) — living Latvian course anchored on BE850: Nodaļa 13: Dzīvā latviešu valoda — Ceļš uz priekšu — Chapter 13: The Road Forward (https://lv.sok.lv/chapters/chapter-13/)
+- [LV Story](https://lv.sok.lv/): Chapter 13 (A1) — living Latvian course anchored on BE850: Nodaļa 13: Ceļš uz priekšu — Chapter 13: The Road Forward (https://lv.sok.lv/chapters/chapter-13/)
 - [Story (Minimal Budget, Ten Sites)](https://story.sok.lv/): Chapter 10/24 (Act 2) — 9th canonical subdomain, FSABC chronicle & KDP spine: Surviving Free-Tier RPD Caps With Two-Tier Model Routing (https://story.sok.lv/chapters/chapter-10/)
 - [Sky Chapter](https://skychapter.sok.lv/): 30 canonical daily computed-ephemeris horoscope chapters — latest (2026-12-23): Sky Chapter · The Architect’s Full Breath
 - [Vita](https://vita.sok.lv/): 22 evidence-led micronutrient notes — latest (2026-12-22): Biotin (Vitamin B7) — The metabolic cofactor bridging sugar synthesis and cellular energy
