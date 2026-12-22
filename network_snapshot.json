@@ -49,13 +49,13 @@
         "aio_state": "ACTIVE",
         "contour": "skychapter",
         "fresh": true,
-        "is": "OK · 18 deployed",
+        "is": "OK · 19 deployed",
         "kind": "domain",
-        "today": "2026-12-22",
+        "today": "2026-12-23",
         "tomorrow": "Kiribati UTC+14 daily ephemeris edition",
-        "was": "prior=OK (2026-12-21)",
+        "was": "prior=OK (2026-12-22)",
         "will_be": "Kiribati UTC+14 daily ephemeris edition",
-        "yesterday": "2026-12-21"
+        "yesterday": "2026-12-22"
       },
       {
         "aio_state": "ACTIVE",
@@ -330,7 +330,7 @@
     "lab_decisive_target": 12,
     "lab_hit": 109,
     "lab_miss": 65,
-    "lab_next_window_summary": "4H in 2.0h (1 slot)",
+    "lab_next_window_summary": "4H in 1.6h (1 slot)",
     "lab_noise": 74,
     "lab_pending": 169,
     "lab_status": "ADJUSTED",
@@ -1113,23 +1113,23 @@
       },
       "skychapter": {
         "contour": "skychapter",
-        "duration_ms": 17986,
+        "duration_ms": 23923,
         "error_24h": 0,
-        "finished_at": "2026-12-21T10:00:49Z",
-        "llm_calls": 1,
+        "finished_at": "2026-12-22T10:00:59Z",
+        "llm_calls": 2,
         "model_used": "gemini-3.1-flash-lite",
-        "note": "thread=Transitioning from theoretical blueprints to active, high-speed execution, now shifting toward the necessity of structural maintenance.",
+        "note": "thread=Moving from the high-speed theoretical prototyping of the last few days into a period of critical structural review and necessary maintenance.",
         "ok_24h": 1,
-        "output_tokens": 2804,
-        "prompt_tokens": 4117,
-        "run_id": "skychapter-20261221T100031Z-01b5bc",
+        "output_tokens": 5235,
+        "prompt_tokens": 8355,
+        "run_id": "skychapter-20261222T100035Z-f3924b",
         "skip_24h": 0,
-        "started_at": "2026-12-21T10:00:31Z",
+        "started_at": "2026-12-22T10:00:35Z",
         "status": "OK",
         "steps": [
           {
             "detail": "online=generativelanguage.googleapis.com:443 proxy_fb=False",
-            "duration_ms": 20,
+            "duration_ms": 66,
             "model_used": "",
             "seq": 1,
             "status": "OK",
@@ -1137,8 +1137,8 @@
             "total_tokens": 0
           },
           {
-            "detail": "moon=🌔 waxing gibbous · 94%",
-            "duration_ms": 14,
+            "detail": "moon=🌕 full moon · 98%",
+            "duration_ms": 16,
             "model_used": "",
             "seq": 2,
             "status": "OK",
@@ -1147,12 +1147,12 @@
           },
           {
             "detail": "",
-            "duration_ms": 12456,
+            "duration_ms": 18746,
             "model_used": "gemini-3.1-flash-lite",
             "seq": 3,
             "status": "OK",
             "step_name": "llm_generate",
-            "total_tokens": 6921
+            "total_tokens": 13590
           },
           {
             "detail": "0 issues",
@@ -1165,7 +1165,7 @@
           },
           {
             "detail": "files=20",
-            "duration_ms": 1378,
+            "duration_ms": 1313,
             "model_used": "",
             "seq": 5,
             "status": "OK",
@@ -1174,7 +1174,7 @@
           },
           {
             "detail": "committed=True pushed=True files=20",
-            "duration_ms": 4065,
+            "duration_ms": 3732,
             "model_used": "",
             "seq": 6,
             "status": "OK",
@@ -1182,8 +1182,8 @@
             "total_tokens": 0
           }
         ],
-        "target_date": "2026-12-22",
-        "total_tokens": 6921
+        "target_date": "2026-12-23",
+        "total_tokens": 13590
       },
       "sok-trade-4h": {
         "contour": "sok-trade-4h",
@@ -1243,23 +1243,23 @@
       },
       "soklv": {
         "contour": "soklv",
-        "duration_ms": 5229,
+        "duration_ms": 5215,
         "error_24h": 0,
-        "finished_at": "2026-12-22T06:25:36Z",
+        "finished_at": "2026-12-22T09:32:21Z",
         "llm_calls": 0,
         "model_used": "rebuild-only",
         "note": "thread=soklv:2026-12-21:ch109",
-        "ok_24h": 20,
+        "ok_24h": 21,
         "output_tokens": 0,
         "prompt_tokens": 0,
-        "run_id": "soklv-20261222T062531Z-0de91a",
+        "run_id": "soklv-20261222T093215Z-63bbde",
         "skip_24h": 0,
-        "started_at": "2026-12-22T06:25:31Z",
+        "started_at": "2026-12-22T09:32:15Z",
         "status": "OK",
         "steps": [
           {
             "detail": "online=github.com:443 proxy_fb=False",
-            "duration_ms": 42,
+            "duration_ms": 46,
             "model_used": "",
             "seq": 1,
             "status": "OK",
@@ -1268,7 +1268,7 @@
           },
           {
             "detail": "be850=ch109",
-            "duration_ms": 2051,
+            "duration_ms": 1926,
             "model_used": "",
             "seq": 2,
             "status": "OK",
@@ -1286,7 +1286,7 @@
           },
           {
             "detail": "0 issues",
-            "duration_ms": 35,
+            "duration_ms": 36,
             "model_used": "",
             "seq": 4,
             "status": "OK",
@@ -1295,7 +1295,7 @@
           },
           {
             "detail": "files=19",
-            "duration_ms": 62,
+            "duration_ms": 67,
             "model_used": "",
             "seq": 5,
             "status": "OK",
@@ -1304,7 +1304,7 @@
           },
           {
             "detail": "committed=True pushed=True files=12",
-            "duration_ms": 2989,
+            "duration_ms": 3090,
             "model_used": "",
             "seq": 6,
             "status": "OK",
@@ -1522,8 +1522,8 @@
         "total_tokens": 0
       }
     },
-    "llm_calls_24h": 37,
-    "tokens_24h": 150427
+    "llm_calls_24h": 38,
+    "tokens_24h": 157096
   },
   "schema_version": 1,
   "self_control": {
@@ -1717,15 +1717,15 @@
       "url": "https://papersky.sok.lv/"
     },
     "skychapter": {
-      "date": "2026-12-22",
-      "db_episodes_deployed": 18,
-      "detail": "29 daily chapters",
-      "excerpt": "Yesterday’s geometry of grounding was merely the blueprint; today, the air catches fire as the Moon moves into Gemini, turning static plans into kinetic motion.",
-      "items_live": 29,
+      "date": "2026-12-23",
+      "db_episodes_deployed": 19,
+      "detail": "30 daily chapters",
+      "excerpt": "The frantic sprint of the last forty-eight hours hits the wall of a Full Moon, forcing us to stop and look at the foundation we’ve actually laid.",
+      "items_live": 30,
       "label": "Sky Chapter",
-      "latest_url": "https://skychapter.sok.lv/archive/2026-12-22/",
-      "moon": "🌔 waxing gibbous · 94%",
-      "title": "Sky Chapter · The Velocity of Vocation",
+      "latest_url": "https://skychapter.sok.lv/archive/2026-12-23/",
+      "moon": "🌕 full moon · 98%",
+      "title": "Sky Chapter · The Architect’s Full Breath",
       "url": "https://skychapter.sok.lv/"
     },
     "soklv": {
@@ -1767,12 +1767,12 @@
     }
   },
   "snapshot_date": "2026-12-22",
-  "snapshot_utc": "2026-12-22T09:32:17Z",
+  "snapshot_utc": "2026-12-22T10:01:02Z",
   "target_date": "2026-12-21",
   "telemetry_llm_tokens": 0,
   "topology": "1 hub (www) + 9 canonical subdomains = 10 sites",
-  "total_engine_deploys": 136,
-  "total_published_items": 522,
+  "total_engine_deploys": 137,
+  "total_published_items": 523,
   "trade": {
     "btc_price": 44840.5,
     "cash_usd": 1000.0,
