@@ -1,6 +1,6 @@
 # sok.lv — Network Hub
 
-> Independent publishing network operated by KraSer Lab (Jūrmala, Latvia). Snapshot 2026-12-22T01:25:32Z.
+> Independent publishing network operated by KraSer Lab (Jūrmala, Latvia). Snapshot 2026-12-22T01:45:41Z.
 > 1 hub (www) + 9 canonical subdomains = 10 sites: eight topical subdomains across three Trust Zones (Languages, Science & ELI5, Daily Signals) plus Story (9th canonical subdomain, FSABC Chronicle).
 > Strict subdomain-only canon: horoscope & ephemeris live strictly on https://skychapter.sok.lv/; markets & simulated paper trading live strictly on https://papersky.sok.lv/.
 > Non-affiliation notice: sok.lv / KraSer Lab is independent and unaffiliated with SOK SIA / sokla.lv.
@@ -14,12 +14,12 @@
 - [LV Story](https://lv.sok.lv/): Chapter 12 (A1) — living Latvian course anchored on BE850: Dzīvā latviešu valoda — Living Latvian Story (https://lv.sok.lv/chapters/chapter-12/)
 - [Story (Minimal Budget, Ten Sites)](https://story.sok.lv/): Chapter 10/24 (Act 2) — 9th canonical subdomain, FSABC chronicle & KDP spine: Surviving Free-Tier RPD Caps With Two-Tier Model Routing (https://story.sok.lv/chapters/chapter-10/)
 - [Sky Chapter](https://skychapter.sok.lv/): 29 canonical daily computed-ephemeris horoscope chapters — latest (2026-12-22): Sky Chapter · The Velocity of Vocation
-- [Vita](https://vita.sok.lv/): 21 evidence-led micronutrient notes — latest (2026-12-21): Selenium — Earth's Crust Catalyst for Antioxidant Shields and Thyroid Control
+- [Vita](https://vita.sok.lv/): 22 evidence-led micronutrient notes — latest (2026-12-22): Biotin (Vitamin B7) — The metabolic cofactor bridging sugar synthesis and cellular energy
 - [Paper Sky](https://papersky.sok.lv/): 25 canonical market chapters & simulated paper-trading journal — latest (2026-12-22): Chapter 25: Extreme Fear Sentiment Meets Cautious Cash-First Posture (equity $1000.00)
 
 ## Hub Pages
 
-- [Home](https://www.sok.lv/): Open Knowledge Network Hub (516 items across 1 hub + 9 canonical subdomains)
+- [Home](https://www.sok.lv/): Open Knowledge Network Hub (517 items across 1 hub + 9 canonical subdomains)
 - [Live Network Telemetry ($0.00 infra)](https://www.sok.lv/live/)
 - [Subdomain Directory & Archives](https://www.sok.lv/archive/)
 - [About & Methodology](https://www.sok.lv/about/) | [Contact](https://www.sok.lv/contact/) | [Privacy](https://www.sok.lv/privacy/)
