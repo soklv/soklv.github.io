@@ -25,7 +25,7 @@
         "aio_state": "ACTIVE",
         "contour": "be850",
         "fresh": true,
-        "is": "OK · 109/850 tracked (10 engine)",
+        "is": "ERROR · 109/850 tracked (10 engine)",
         "kind": "domain",
         "today": "2026-12-22",
         "tomorrow": "Next 850-word chapter + Vol.II Short",
@@ -125,7 +125,7 @@
         "kind": "domain",
         "today": "2026-12-21",
         "tomorrow": "Next chapter in 24-chapter FSABC chronicle",
-        "was": "prior=OK (2026-12-20)",
+        "was": "prior=OK (2026-12-21)",
         "will_be": "Next chapter in 24-chapter FSABC chronicle",
         "yesterday": "2026-12-20"
       },
@@ -275,7 +275,7 @@
     "backup_verifier_active": 1,
     "broken_prod_deploys": 0,
     "eli5_quarantined_videos": 185,
-    "failed_sok_units": 0,
+    "failed_sok_units": 1,
     "latest_backup_file": "sok-db-2026-12-21.tar.zst",
     "risk_engine_active": 1,
     "site_validators_active": 10,
@@ -304,7 +304,7 @@
     },
     "domains_fresh": 10,
     "domains_total": 10,
-    "failed_sok_units": 0,
+    "failed_sok_units": 1,
     "horizon_scores": {
       "24h": {
         "hit": 43,
@@ -330,7 +330,7 @@
     "lab_decisive_target": 12,
     "lab_hit": 102,
     "lab_miss": 64,
-    "lab_next_window_summary": "4H in 2.8h (1 slot)",
+    "lab_next_window_summary": "4H in 1.8h (1 slot)",
     "lab_noise": 70,
     "lab_pending": 163,
     "lab_status": "ADJUSTED",
@@ -622,23 +622,23 @@
       },
       "be850": {
         "contour": "be850",
-        "duration_ms": 63479,
-        "error_24h": 0,
-        "finished_at": "2026-12-22T00:27:41Z",
-        "llm_calls": 1,
-        "model_used": "gemini-4-hydrogen",
-        "note": "thread=be850:ch109:amusement",
+        "duration_ms": 193534,
+        "error_24h": 1,
+        "finished_at": "2026-12-22T05:29:52Z",
+        "llm_calls": 6,
+        "model_used": "gemini-3.5-flash-lite",
+        "note": "Validation gate failed before staging/deploy (no files or staged DB rows written): SPIRAL OOV words beyond #110 (12 occurrences): space, hand, earth, man, without, food, part, beginning, world, sun, dark, light",
         "ok_24h": 5,
-        "output_tokens": 1686,
-        "prompt_tokens": 2771,
-        "run_id": "be850-20261222T002637Z-c53ce7",
+        "output_tokens": 5478,
+        "prompt_tokens": 18664,
+        "run_id": "be850-20261222T052638Z-f1efd4",
         "skip_24h": 0,
-        "started_at": "2026-12-22T00:26:37Z",
-        "status": "OK",
+        "started_at": "2026-12-22T05:26:38Z",
+        "status": "ERROR",
         "steps": [
           {
             "detail": "online=generativelanguage.googleapis.com:443 proxy_fb=False",
-            "duration_ms": 28,
+            "duration_ms": 20,
             "model_used": "",
             "seq": 1,
             "status": "OK",
@@ -646,8 +646,8 @@
             "total_tokens": 0
           },
           {
-            "detail": "ch=109:amusement",
-            "duration_ms": 188,
+            "detail": "ch=110:animal",
+            "duration_ms": 168,
             "model_used": "",
             "seq": 2,
             "status": "OK",
@@ -656,43 +656,25 @@
           },
           {
             "detail": "",
-            "duration_ms": 58467,
-            "model_used": "gemini-4-hydrogen",
+            "duration_ms": 193295,
+            "model_used": "gemini-3.5-flash-lite",
             "seq": 3,
             "status": "OK",
             "step_name": "llm_generate",
-            "total_tokens": 18078
+            "total_tokens": 24142
           },
           {
-            "detail": "0 issues",
-            "duration_ms": 1,
+            "detail": "SPIRAL OOV words beyond #110 (12 occurrences): space, hand, earth, man, without, food, part, beginning, world, sun, dark, light",
+            "duration_ms": 0,
             "model_used": "",
             "seq": 4,
-            "status": "OK",
+            "status": "WARN",
             "step_name": "validate_seo_gate",
-            "total_tokens": 0
-          },
-          {
-            "detail": "files=3",
-            "duration_ms": 1115,
-            "model_used": "",
-            "seq": 5,
-            "status": "OK",
-            "step_name": "build_artifacts",
-            "total_tokens": 0
-          },
-          {
-            "detail": "committed=True pushed=True files=3",
-            "duration_ms": 3628,
-            "model_used": "",
-            "seq": 6,
-            "status": "OK",
-            "step_name": "git_publish",
             "total_tokens": 0
           }
         ],
         "target_date": "2026-12-22",
-        "total_tokens": 18078
+        "total_tokens": 24142
       },
       "be850-legacy": {
         "contour": "be850-legacy",
@@ -702,7 +684,7 @@
         "llm_calls": 0,
         "model_used": "0-tok deterministic",
         "note": "processed=2 errors=0 done=74/82",
-        "ok_24h": 5,
+        "ok_24h": 4,
         "output_tokens": 0,
         "prompt_tokens": 0,
         "run_id": "be850-legacy-20261222T012526Z-1f12a0",
@@ -1243,18 +1225,18 @@
       },
       "soklv": {
         "contour": "soklv",
-        "duration_ms": 5137,
+        "duration_ms": 4834,
         "error_24h": 0,
-        "finished_at": "2026-12-22T04:32:19Z",
+        "finished_at": "2026-12-22T04:48:46Z",
         "llm_calls": 0,
         "model_used": "rebuild-only",
         "note": "thread=soklv:2026-12-21:ch109",
-        "ok_24h": 18,
+        "ok_24h": 19,
         "output_tokens": 0,
         "prompt_tokens": 0,
-        "run_id": "soklv-20261222T043214Z-b8f45f",
+        "run_id": "soklv-20261222T044841Z-5cbb43",
         "skip_24h": 0,
-        "started_at": "2026-12-22T04:32:14Z",
+        "started_at": "2026-12-22T04:48:41Z",
         "status": "OK",
         "steps": [
           {
@@ -1268,7 +1250,7 @@
           },
           {
             "detail": "be850=ch109",
-            "duration_ms": 1971,
+            "duration_ms": 1901,
             "model_used": "",
             "seq": 2,
             "status": "OK",
@@ -1286,7 +1268,7 @@
           },
           {
             "detail": "0 issues",
-            "duration_ms": 36,
+            "duration_ms": 35,
             "model_used": "",
             "seq": 4,
             "status": "OK",
@@ -1295,7 +1277,7 @@
           },
           {
             "detail": "files=19",
-            "duration_ms": 73,
+            "duration_ms": 66,
             "model_used": "",
             "seq": 5,
             "status": "OK",
@@ -1304,7 +1286,7 @@
           },
           {
             "detail": "committed=True pushed=True files=12",
-            "duration_ms": 2964,
+            "duration_ms": 2740,
             "model_used": "",
             "seq": 6,
             "status": "OK",
@@ -1317,23 +1299,23 @@
       },
       "story": {
         "contour": "story",
-        "duration_ms": 75167,
+        "duration_ms": 10375,
         "error_24h": 0,
-        "finished_at": "2026-12-21T06:46:18Z",
-        "llm_calls": 1,
-        "model_used": "gemini-3.8-flash",
+        "finished_at": "2026-12-22T05:45:34Z",
+        "llm_calls": 0,
+        "model_used": "rebuild-only",
         "note": "thread=story:ch10:act2",
-        "ok_24h": 2,
-        "output_tokens": 1356,
-        "prompt_tokens": 2240,
-        "run_id": "story-20261221T064503Z-ad3e96",
+        "ok_24h": 3,
+        "output_tokens": 0,
+        "prompt_tokens": 0,
+        "run_id": "story-20261222T054524Z-dbb959",
         "skip_24h": 0,
-        "started_at": "2026-12-21T06:45:03Z",
+        "started_at": "2026-12-22T05:45:24Z",
         "status": "OK",
         "steps": [
           {
-            "detail": "online=generativelanguage.googleapis.com:443 proxy_fb=False",
-            "duration_ms": 27,
+            "detail": "online=github.com:443 proxy_fb=False",
+            "duration_ms": 55,
             "model_used": "",
             "seq": 1,
             "status": "OK",
@@ -1341,26 +1323,26 @@
             "total_tokens": 0
           },
           {
-            "detail": "ch=10:act2",
-            "duration_ms": 134,
+            "detail": "reused chapter-10.md",
+            "duration_ms": 133,
             "model_used": "",
             "seq": 2,
-            "status": "OK",
+            "status": "SKIP",
             "step_name": "fetch_ephemeris",
             "total_tokens": 0
           },
           {
-            "detail": "",
-            "duration_ms": 65976,
-            "model_used": "gemini-3.8-flash",
+            "detail": "reused chapter-10.md",
+            "duration_ms": 0,
+            "model_used": "rebuild-only",
             "seq": 3,
-            "status": "OK",
+            "status": "SKIP",
             "step_name": "llm_generate",
-            "total_tokens": 3596
+            "total_tokens": 0
           },
           {
             "detail": "0 issues",
-            "duration_ms": 186,
+            "duration_ms": 201,
             "model_used": "",
             "seq": 4,
             "status": "OK",
@@ -1369,7 +1351,7 @@
           },
           {
             "detail": "files=32",
-            "duration_ms": 2970,
+            "duration_ms": 3050,
             "model_used": "",
             "seq": 5,
             "status": "OK",
@@ -1378,7 +1360,7 @@
           },
           {
             "detail": "committed=True pushed=True files=30",
-            "duration_ms": 5824,
+            "duration_ms": 6883,
             "model_used": "",
             "seq": 6,
             "status": "OK",
@@ -1387,7 +1369,7 @@
           }
         ],
         "target_date": "2026-12-21",
-        "total_tokens": 3596
+        "total_tokens": 0
       },
       "vita": {
         "contour": "vita",
@@ -1540,8 +1522,8 @@
         "total_tokens": 0
       }
     },
-    "llm_calls_24h": 30,
-    "tokens_24h": 125344
+    "llm_calls_24h": 36,
+    "tokens_24h": 149486
   },
   "schema_version": 1,
   "self_control": {
@@ -1785,7 +1767,7 @@
     }
   },
   "snapshot_date": "2026-12-22",
-  "snapshot_utc": "2026-12-22T04:48:43Z",
+  "snapshot_utc": "2026-12-22T05:45:37Z",
   "target_date": "2026-12-21",
   "telemetry_llm_tokens": 0,
   "topology": "1 hub (www) + 9 canonical subdomains = 10 sites",
