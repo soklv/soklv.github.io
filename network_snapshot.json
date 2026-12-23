@@ -25,11 +25,11 @@
         "aio_state": "ACTIVE",
         "contour": "be850",
         "fresh": true,
-        "is": "ERROR · 111/850 tracked (10 engine)",
+        "is": "SKIP · 111/850 tracked (10 engine)",
         "kind": "domain",
         "today": "2026-12-22",
         "tomorrow": "Next 850-word chapter + Vol.II Short",
-        "was": "prior=OK (2026-12-22)",
+        "was": "prior=ERROR (2026-12-23)",
         "will_be": "Next 850-word chapter + Vol.II Short",
         "yesterday": "2026-12-21"
       },
@@ -85,13 +85,13 @@
         "aio_state": "ACTIVE",
         "contour": "neural",
         "fresh": true,
-        "is": "OK · 14 deployed",
+        "is": "OK · 15 deployed",
         "kind": "domain",
-        "today": "2026-12-22",
+        "today": "2026-12-23",
         "tomorrow": "Daily HF/arXiv Profi-ELI5 briefing",
         "was": "prior=OK (2026-12-22)",
         "will_be": "Daily HF/arXiv Profi-ELI5 briefing",
-        "yesterday": "2026-12-21"
+        "yesterday": "2026-12-22"
       },
       {
         "aio_state": "ACTIVE",
@@ -330,7 +330,7 @@
     "lab_decisive_target": 12,
     "lab_hit": 134,
     "lab_miss": 72,
-    "lab_next_window_summary": "4H in 1.8h (1 slot)",
+    "lab_next_window_summary": "4H in 0.8h (1 slot)",
     "lab_noise": 90,
     "lab_pending": 193,
     "lab_status": "ADJUSTED",
@@ -678,58 +678,31 @@
       },
       "be850-legacy": {
         "contour": "be850-legacy",
-        "duration_ms": 3678,
+        "duration_ms": 372,
         "error_24h": 0,
-        "finished_at": "2026-12-22T21:25:33Z",
+        "finished_at": "2026-12-23T02:25:31Z",
         "llm_calls": 0,
         "model_used": "0-tok deterministic",
-        "note": "processed=2 errors=0 done=82/82",
+        "note": "NOOP: all 82/82 legacy chapters aligned",
         "ok_24h": 4,
         "output_tokens": 0,
         "prompt_tokens": 0,
-        "run_id": "be850-legacy-20261222T212529Z-c309ae",
-        "skip_24h": 0,
-        "started_at": "2026-12-22T21:25:29Z",
-        "status": "OK",
+        "run_id": "be850-legacy-20261223T022530Z-849f27",
+        "skip_24h": 1,
+        "started_at": "2026-12-23T02:25:30Z",
+        "status": "SKIP",
         "steps": [
           {
-            "detail": "seeded=0, pending_batch=2, done=80/82",
-            "duration_ms": 278,
+            "detail": "seeded=0, pending_batch=0, done=82/82",
+            "duration_ms": 276,
             "model_used": "",
             "seq": 1,
             "status": "OK",
             "step_name": "seed_and_pick_batch",
             "total_tokens": 0
-          },
-          {
-            "detail": "aligned=2, changed=2, errors=0",
-            "duration_ms": 4,
-            "model_used": "",
-            "seq": 2,
-            "status": "OK",
-            "step_name": "align_legacy_chapters",
-            "total_tokens": 0
-          },
-          {
-            "detail": "verified=2, errors=0",
-            "duration_ms": 518,
-            "model_used": "",
-            "seq": 3,
-            "status": "OK",
-            "step_name": "build_and_audit",
-            "total_tokens": 0
-          },
-          {
-            "detail": "committed=True pushed=True files=2",
-            "duration_ms": 2816,
-            "model_used": "",
-            "seq": 4,
-            "status": "OK",
-            "step_name": "deploy_prod",
-            "total_tokens": 0
           }
         ],
-        "target_date": "2026-12-22",
+        "target_date": "2026-12-23",
         "total_tokens": 0
       },
       "boot-reconcile": {
@@ -947,23 +920,23 @@
       },
       "neural": {
         "contour": "neural",
-        "duration_ms": 9177,
+        "duration_ms": 17905,
         "error_24h": 0,
-        "finished_at": "2026-12-22T11:24:45Z",
-        "llm_calls": 0,
-        "model_used": "rebuild-only",
-        "note": "thread=neural:hf:2612.25872",
+        "finished_at": "2026-12-23T02:46:36Z",
+        "llm_calls": 1,
+        "model_used": "gemini-3.5-flash-lite",
+        "note": "thread=neural:hf:2612.35527",
         "ok_24h": 2,
-        "output_tokens": 0,
-        "prompt_tokens": 0,
-        "run_id": "neural-20261222T112436Z-fae066",
+        "output_tokens": 1154,
+        "prompt_tokens": 1833,
+        "run_id": "neural-20261223T024618Z-d75f92",
         "skip_24h": 0,
-        "started_at": "2026-12-22T11:24:36Z",
+        "started_at": "2026-12-23T02:46:18Z",
         "status": "OK",
         "steps": [
           {
-            "detail": "online=github.com:443 proxy_fb=False",
-            "duration_ms": 45,
+            "detail": "online=generativelanguage.googleapis.com:443 proxy_fb=False",
+            "duration_ms": 22,
             "model_used": "",
             "seq": 1,
             "status": "OK",
@@ -971,26 +944,26 @@
             "total_tokens": 0
           },
           {
-            "detail": "reused 2026-12-22.md",
-            "duration_ms": 30,
+            "detail": "topic=hf:2612.35527",
+            "duration_ms": 906,
             "model_used": "",
             "seq": 2,
-            "status": "SKIP",
+            "status": "OK",
             "step_name": "fetch_ephemeris",
             "total_tokens": 0
           },
           {
-            "detail": "reused 2026-12-22.md",
-            "duration_ms": 0,
-            "model_used": "rebuild-only",
+            "detail": "",
+            "duration_ms": 6701,
+            "model_used": "gemini-3.5-flash-lite",
             "seq": 3,
-            "status": "SKIP",
+            "status": "OK",
             "step_name": "llm_generate",
-            "total_tokens": 0
+            "total_tokens": 2987
           },
           {
             "detail": "0 issues",
-            "duration_ms": 196,
+            "duration_ms": 194,
             "model_used": "",
             "seq": 4,
             "status": "OK",
@@ -998,8 +971,8 @@
             "total_tokens": 0
           },
           {
-            "detail": "files=40",
-            "duration_ms": 2939,
+            "detail": "files=42",
+            "duration_ms": 3108,
             "model_used": "",
             "seq": 5,
             "status": "OK",
@@ -1007,8 +980,8 @@
             "total_tokens": 0
           },
           {
-            "detail": "committed=True pushed=True files=38",
-            "duration_ms": 5915,
+            "detail": "committed=True pushed=True files=40",
+            "duration_ms": 6924,
             "model_used": "",
             "seq": 6,
             "status": "OK",
@@ -1016,8 +989,8 @@
             "total_tokens": 0
           }
         ],
-        "target_date": "2026-12-22",
-        "total_tokens": 0
+        "target_date": "2026-12-23",
+        "total_tokens": 2987
       },
       "paper-sky": {
         "contour": "paper-sky",
@@ -1225,23 +1198,23 @@
       },
       "soklv": {
         "contour": "soklv",
-        "duration_ms": 5060,
+        "duration_ms": 5098,
         "error_24h": 0,
-        "finished_at": "2026-12-23T00:45:45Z",
+        "finished_at": "2026-12-23T01:46:37Z",
         "llm_calls": 0,
         "model_used": "rebuild-only",
         "note": "thread=soklv:2026-12-22:ch111",
         "ok_24h": 18,
         "output_tokens": 0,
         "prompt_tokens": 0,
-        "run_id": "soklv-20261223T004540Z-b2270d",
+        "run_id": "soklv-20261223T014631Z-15ba6f",
         "skip_24h": 0,
-        "started_at": "2026-12-23T00:45:40Z",
+        "started_at": "2026-12-23T01:46:31Z",
         "status": "OK",
         "steps": [
           {
             "detail": "online=github.com:443 proxy_fb=False",
-            "duration_ms": 44,
+            "duration_ms": 41,
             "model_used": "",
             "seq": 1,
             "status": "OK",
@@ -1250,7 +1223,7 @@
           },
           {
             "detail": "be850=ch111",
-            "duration_ms": 1855,
+            "duration_ms": 1869,
             "model_used": "",
             "seq": 2,
             "status": "OK",
@@ -1268,7 +1241,7 @@
           },
           {
             "detail": "0 issues",
-            "duration_ms": 34,
+            "duration_ms": 36,
             "model_used": "",
             "seq": 4,
             "status": "OK",
@@ -1277,7 +1250,7 @@
           },
           {
             "detail": "files=19",
-            "duration_ms": 61,
+            "duration_ms": 63,
             "model_used": "",
             "seq": 5,
             "status": "OK",
@@ -1286,7 +1259,7 @@
           },
           {
             "detail": "committed=True pushed=True files=12",
-            "duration_ms": 3017,
+            "duration_ms": 3035,
             "model_used": "",
             "seq": 6,
             "status": "OK",
@@ -1523,7 +1496,7 @@
       }
     },
     "llm_calls_24h": 48,
-    "tokens_24h": 220439
+    "tokens_24h": 220749
   },
   "schema_version": 1,
   "self_control": {
@@ -1695,14 +1668,14 @@
       "url": "https://lv.sok.lv/"
     },
     "neural": {
-      "date": "2026-12-22",
-      "db_episodes_deployed": 14,
-      "detail": "14 AI briefings (2026-12-22)",
-      "excerpt": "Weight-space programming repairs output formats rather than replacing reinforcement learning for reasoning content.",
-      "items_live": 14,
+      "date": "2026-12-23",
+      "db_episodes_deployed": 15,
+      "detail": "15 AI briefings (2026-12-23)",
+      "excerpt": "StrideKV eliminates KV retrieval bottlenecks in batched long-context decoding by decoupling updates.",
+      "items_live": 15,
       "label": "Neural",
-      "latest_url": "https://neural.sok.lv/episodes/2026-12-22/",
-      "title": "Can Weight-Space Programming Replace GRPO for LLM Post-Training?",
+      "latest_url": "https://neural.sok.lv/episodes/2026-12-23/",
+      "title": "StrideKV: Accelerating Batched Long-Context LLM Decoding via Periodic Reuse",
       "url": "https://neural.sok.lv/"
     },
     "papersky": {
@@ -1767,12 +1740,12 @@
     }
   },
   "snapshot_date": "2026-12-23",
-  "snapshot_utc": "2026-12-23T01:46:33Z",
+  "snapshot_utc": "2026-12-23T02:46:38Z",
   "target_date": "2026-12-22",
   "telemetry_llm_tokens": 0,
   "topology": "1 hub (www) + 9 canonical subdomains = 10 sites",
-  "total_engine_deploys": 142,
-  "total_published_items": 530,
+  "total_engine_deploys": 143,
+  "total_published_items": 531,
   "trade": {
     "btc_price": 47845.6,
     "cash_usd": 1000.0,
