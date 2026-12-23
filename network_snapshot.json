@@ -37,11 +37,11 @@
         "aio_state": "ACTIVE",
         "contour": "eli5",
         "fresh": true,
-        "is": "OK · 12 deployed, 27 queued",
+        "is": "SKIP · 12 deployed, 27 queued",
         "kind": "domain",
         "today": "2026-12-23",
         "tomorrow": "Next queued YouTube topic explainer",
-        "was": "prior=SKIP (2026-12-22)",
+        "was": "prior=OK (2026-12-23)",
         "will_be": "Next queued YouTube topic explainer",
         "yesterday": "2026-12-22"
       },
@@ -121,13 +121,13 @@
         "aio_state": "ACTIVE",
         "contour": "story",
         "fresh": true,
-        "is": "OK · 11/24 chapters (9 engine)",
+        "is": "OK · 12/24 chapters (10 engine)",
         "kind": "domain",
-        "today": "2026-12-22",
+        "today": "2026-12-23",
         "tomorrow": "Next chapter in 24-chapter FSABC chronicle",
-        "was": "prior=OK (2026-12-21)",
+        "was": "prior=OK (2026-12-22)",
         "will_be": "Next chapter in 24-chapter FSABC chronicle",
-        "yesterday": "2026-12-21"
+        "yesterday": "2026-12-22"
       },
       {
         "aio_state": "ACTIVE",
@@ -137,7 +137,7 @@
         "kind": "domain",
         "today": "2026-12-22",
         "tomorrow": "Daily 10-domain hub & /live/ digest",
-        "was": "prior=OK (2026-12-23)",
+        "was": "prior=OK (2026-12-22)",
         "will_be": "Daily 10-domain hub & /live/ digest",
         "yesterday": "2026-12-21"
       },
@@ -330,7 +330,7 @@
     "lab_decisive_target": 12,
     "lab_hit": 141,
     "lab_miss": 75,
-    "lab_next_window_summary": "4H in 2.8h (1 slot)",
+    "lab_next_window_summary": "4H in 1.8h (1 slot)",
     "lab_noise": 92,
     "lab_pending": 199,
     "lab_status": "ADJUSTED",
@@ -623,7 +623,7 @@
       "be850": {
         "contour": "be850",
         "duration_ms": 70770,
-        "error_24h": 4,
+        "error_24h": 3,
         "finished_at": "2026-12-23T01:27:53Z",
         "llm_calls": 6,
         "model_used": "gemini-3.1-flash-lite",
@@ -772,23 +772,23 @@
       },
       "eli5": {
         "contour": "eli5",
-        "duration_ms": 38082,
+        "duration_ms": 24421,
         "error_24h": 0,
-        "finished_at": "2026-12-23T00:32:22Z",
-        "llm_calls": 1,
-        "model_used": "gemini-3.5-flash-lite",
-        "note": "thread=science:awDvc7-6CHg:humans-solved-universe-history-science",
+        "finished_at": "2026-12-23T05:32:10Z",
+        "llm_calls": 0,
+        "model_used": "",
+        "note": "No ELI5 queue candidate passed Gate-3 verification: eA8Xruf9dBw:duplicate_wiki_topic:molotov-ribbentrop-pact-explained; s313pyFOp_E:duplicate_wiki_topic:yalta-split-of-europe; -dpKgh1DOOA:duplicate_wiki_topic:3-ancient-ingredients-inside-every-european; DpoQf2nFmgQ:duplicate_wiki_topic:from-freezing-stone-age-camps-bronze; _n8Sm_QqKhM:duplicate_wiki_topic:europe-went-from-empty-beaches-eu",
         "ok_24h": 2,
-        "output_tokens": 897,
-        "prompt_tokens": 1043,
-        "run_id": "eli5-20261223T003144Z-c314ee",
-        "skip_24h": 2,
-        "started_at": "2026-12-23T00:31:44Z",
-        "status": "OK",
+        "output_tokens": 0,
+        "prompt_tokens": 0,
+        "run_id": "eli5-20261223T053145Z-3b31be",
+        "skip_24h": 3,
+        "started_at": "2026-12-23T05:31:45Z",
+        "status": "SKIP",
         "steps": [
           {
             "detail": "online=generativelanguage.googleapis.com:443 proxy_fb=False",
-            "duration_ms": 18,
+            "duration_ms": 38,
             "model_used": "",
             "seq": 1,
             "status": "OK",
@@ -796,53 +796,17 @@
             "total_tokens": 0
           },
           {
-            "detail": "video=awDvc7-6CHg",
-            "duration_ms": 28335,
+            "detail": "No ELI5 queue candidate passed Gate-3 verification: eA8Xruf9dBw:duplicate_wiki_topic:molotov-ribbentrop-pact-explained; s313pyFOp_E:duplicate_wiki_topic:yalta-split-of-europe; -dpKgh1DOOA:duplicate_wiki_topic:3-ancient-ingredients-inside-every-european; DpoQf2nFmgQ:duplicate_wiki_topic:from-freezing",
+            "duration_ms": 24334,
             "model_used": "",
             "seq": 2,
-            "status": "OK",
+            "status": "ERROR",
             "step_name": "fetch_ephemeris",
-            "total_tokens": 0
-          },
-          {
-            "detail": "",
-            "duration_ms": 6616,
-            "model_used": "gemini-3.5-flash-lite",
-            "seq": 3,
-            "status": "OK",
-            "step_name": "llm_generate",
-            "total_tokens": 1940
-          },
-          {
-            "detail": "0 issues",
-            "duration_ms": 189,
-            "model_used": "",
-            "seq": 4,
-            "status": "OK",
-            "step_name": "validate_seo_gate",
-            "total_tokens": 0
-          },
-          {
-            "detail": "files=6",
-            "duration_ms": 238,
-            "model_used": "",
-            "seq": 5,
-            "status": "OK",
-            "step_name": "build_artifacts",
-            "total_tokens": 0
-          },
-          {
-            "detail": "committed=True pushed=True files=6",
-            "duration_ms": 2550,
-            "model_used": "",
-            "seq": 6,
-            "status": "OK",
-            "step_name": "git_publish",
             "total_tokens": 0
           }
         ],
         "target_date": "2026-12-23",
-        "total_tokens": 1940
+        "total_tokens": 0
       },
       "lv": {
         "contour": "lv",
@@ -1198,23 +1162,23 @@
       },
       "soklv": {
         "contour": "soklv",
-        "duration_ms": 5146,
+        "duration_ms": 5021,
         "error_24h": 0,
-        "finished_at": "2026-12-23T03:46:39Z",
+        "finished_at": "2026-12-23T04:46:33Z",
         "llm_calls": 0,
         "model_used": "rebuild-only",
         "note": "thread=soklv:2026-12-22:ch111",
-        "ok_24h": 18,
+        "ok_24h": 17,
         "output_tokens": 0,
         "prompt_tokens": 0,
-        "run_id": "soklv-20261223T034634Z-1ec11d",
+        "run_id": "soklv-20261223T044628Z-5ae1cb",
         "skip_24h": 0,
-        "started_at": "2026-12-23T03:46:34Z",
+        "started_at": "2026-12-23T04:46:28Z",
         "status": "OK",
         "steps": [
           {
             "detail": "online=github.com:443 proxy_fb=False",
-            "duration_ms": 41,
+            "duration_ms": 40,
             "model_used": "",
             "seq": 1,
             "status": "OK",
@@ -1223,7 +1187,7 @@
           },
           {
             "detail": "be850=ch111",
-            "duration_ms": 1859,
+            "duration_ms": 1931,
             "model_used": "",
             "seq": 2,
             "status": "OK",
@@ -1232,7 +1196,7 @@
           },
           {
             "detail": "reused 2026-12-22.md",
-            "duration_ms": 1,
+            "duration_ms": 0,
             "model_used": "rebuild-only",
             "seq": 3,
             "status": "SKIP",
@@ -1241,7 +1205,7 @@
           },
           {
             "detail": "0 issues",
-            "duration_ms": 35,
+            "duration_ms": 37,
             "model_used": "",
             "seq": 4,
             "status": "OK",
@@ -1250,7 +1214,7 @@
           },
           {
             "detail": "files=19",
-            "duration_ms": 64,
+            "duration_ms": 68,
             "model_used": "",
             "seq": 5,
             "status": "OK",
@@ -1259,7 +1223,7 @@
           },
           {
             "detail": "committed=True pushed=True files=12",
-            "duration_ms": 3095,
+            "duration_ms": 2894,
             "model_used": "",
             "seq": 6,
             "status": "OK",
@@ -1272,23 +1236,23 @@
       },
       "story": {
         "contour": "story",
-        "duration_ms": 46400,
+        "duration_ms": 104035,
         "error_24h": 1,
-        "finished_at": "2026-12-22T12:28:14Z",
+        "finished_at": "2026-12-23T05:47:02Z",
         "llm_calls": 1,
         "model_used": "gemini-3.5-flash-lite",
-        "note": "thread=story:ch11:act2",
+        "note": "thread=story:ch12:act2",
         "ok_24h": 3,
-        "output_tokens": 1168,
-        "prompt_tokens": 2257,
-        "run_id": "story-20261222T122727Z-d67f05",
+        "output_tokens": 1060,
+        "prompt_tokens": 2281,
+        "run_id": "story-20261223T054518Z-c70968",
         "skip_24h": 0,
-        "started_at": "2026-12-22T12:27:27Z",
+        "started_at": "2026-12-23T05:45:18Z",
         "status": "OK",
         "steps": [
           {
             "detail": "online=generativelanguage.googleapis.com:443 proxy_fb=False",
-            "duration_ms": 39,
+            "duration_ms": 34,
             "model_used": "",
             "seq": 1,
             "status": "OK",
@@ -1296,8 +1260,8 @@
             "total_tokens": 0
           },
           {
-            "detail": "ch=11:act2",
-            "duration_ms": 115,
+            "detail": "ch=12:act2",
+            "duration_ms": 135,
             "model_used": "",
             "seq": 2,
             "status": "OK",
@@ -1306,16 +1270,16 @@
           },
           {
             "detail": "",
-            "duration_ms": 36121,
+            "duration_ms": 92506,
             "model_used": "gemini-3.5-flash-lite",
             "seq": 3,
             "status": "OK",
             "step_name": "llm_generate",
-            "total_tokens": 3425
+            "total_tokens": 3341
           },
           {
             "detail": "0 issues",
-            "duration_ms": 185,
+            "duration_ms": 188,
             "model_used": "",
             "seq": 4,
             "status": "OK",
@@ -1323,8 +1287,8 @@
             "total_tokens": 0
           },
           {
-            "detail": "files=34",
-            "duration_ms": 3374,
+            "detail": "files=36",
+            "duration_ms": 3764,
             "model_used": "",
             "seq": 5,
             "status": "OK",
@@ -1332,8 +1296,8 @@
             "total_tokens": 0
           },
           {
-            "detail": "committed=True pushed=True files=32",
-            "duration_ms": 6517,
+            "detail": "committed=True pushed=True files=34",
+            "duration_ms": 7356,
             "model_used": "",
             "seq": 6,
             "status": "OK",
@@ -1341,8 +1305,8 @@
             "total_tokens": 0
           }
         ],
-        "target_date": "2026-12-22",
-        "total_tokens": 3425
+        "target_date": "2026-12-23",
+        "total_tokens": 3341
       },
       "vita": {
         "contour": "vita",
@@ -1495,8 +1459,8 @@
         "total_tokens": 0
       }
     },
-    "llm_calls_24h": 47,
-    "tokens_24h": 215244
+    "llm_calls_24h": 42,
+    "tokens_24h": 194443
   },
   "schema_version": 1,
   "self_control": {
@@ -1715,15 +1679,15 @@
     },
     "story": {
       "act": 2,
-      "date": "2026-12-22",
-      "db_episodes_deployed": 9,
-      "detail": "Ch 11/24 KDP spine (Act 2)",
-      "excerpt": "Eliminating cron drift and Git credential leaks by pairing systemd timer concurrency locks with runtime environment injection.",
-      "items_live": 11,
+      "date": "2026-12-23",
+      "db_episodes_deployed": 10,
+      "detail": "Ch 12/24 KDP spine (Act 2)",
+      "excerpt": "Implementing NOOP OFFLINE preflight guards, dead proxy cleanup, DuckDB WAL checkpointing, and boot reconcilers for zero-budget resilience.",
+      "items_live": 12,
       "label": "Story (FSABC Chronicle)",
-      "latest_url": "https://story.sok.lv/chapters/chapter-11/",
-      "milestone_tag": "ACT-II-SYSTEMD",
-      "title": "Sixteen Timers Without Collisions or Secrets in .git/config",
+      "latest_url": "https://story.sok.lv/chapters/chapter-12/",
+      "milestone_tag": "ACT-II-SELF-HEALING",
+      "title": "Graceful Degradation When Wi-Fi Drops or Power Cuts Mid-Build",
       "url": "https://story.sok.lv/"
     },
     "vita": {
@@ -1740,12 +1704,12 @@
     }
   },
   "snapshot_date": "2026-12-23",
-  "snapshot_utc": "2026-12-23T04:46:30Z",
+  "snapshot_utc": "2026-12-23T05:47:04Z",
   "target_date": "2026-12-22",
   "telemetry_llm_tokens": 0,
   "topology": "1 hub (www) + 9 canonical subdomains = 10 sites",
-  "total_engine_deploys": 145,
-  "total_published_items": 533,
+  "total_engine_deploys": 146,
+  "total_published_items": 534,
   "trade": {
     "btc_price": 47004.2,
     "cash_usd": 1000.0,
