@@ -133,13 +133,13 @@
         "aio_state": "ACTIVE",
         "contour": "soklv",
         "fresh": true,
-        "is": "OK · 16 deployed",
+        "is": "OK · 17 deployed",
         "kind": "domain",
-        "today": "2026-12-22",
+        "today": "2026-12-23",
         "tomorrow": "Daily 10-domain hub & /live/ digest",
         "was": "prior=OK (2026-12-23)",
         "will_be": "Daily 10-domain hub & /live/ digest",
-        "yesterday": "2026-12-21"
+        "yesterday": "2026-12-22"
       },
       {
         "aio_state": "ACTIVE",
@@ -276,7 +276,7 @@
     "broken_prod_deploys": 0,
     "eli5_quarantined_videos": 185,
     "failed_sok_units": 1,
-    "latest_backup_file": "sok-db-2026-12-22.tar.zst",
+    "latest_backup_file": "sok-db-2026-12-23.tar.zst",
     "risk_engine_active": 1,
     "site_validators_active": 10,
     "timers_active_expected": 18
@@ -330,7 +330,7 @@
     "lab_decisive_target": 12,
     "lab_hit": 154,
     "lab_miss": 79,
-    "lab_next_window_summary": "4H in 2.8h (1 slot)",
+    "lab_next_window_summary": "4H ready now (6 pending)",
     "lab_noise": 99,
     "lab_pending": 211,
     "lab_status": "ADJUSTED",
@@ -460,7 +460,7 @@
         "llm_calls": 0,
         "model_used": "",
         "note": "mirror=594e41291433",
-        "ok_24h": 4,
+        "ok_24h": 3,
         "output_tokens": 0,
         "prompt_tokens": 0,
         "run_id": "analytics-sync-20261223T121106Z-ffe707",
@@ -557,23 +557,23 @@
       },
       "backup-daily": {
         "contour": "backup-daily",
-        "duration_ms": 7546,
+        "duration_ms": 8451,
         "error_24h": 0,
-        "finished_at": "2026-12-22T13:06:25Z",
+        "finished_at": "2026-12-23T13:05:26Z",
         "llm_calls": 0,
         "model_used": "",
-        "note": "archive=sok-db-2026-12-22.tar.zst drive=quota_blocked_sa_0gb",
+        "note": "archive=sok-db-2026-12-23.tar.zst drive=quota_blocked_sa_0gb",
         "ok_24h": 1,
         "output_tokens": 0,
         "prompt_tokens": 0,
-        "run_id": "backup-daily-20261222T130618Z-3830d1",
+        "run_id": "backup-daily-20261223T130518Z-02cd1b",
         "skip_24h": 0,
-        "started_at": "2026-12-22T13:06:18Z",
+        "started_at": "2026-12-23T13:05:18Z",
         "status": "OK",
         "steps": [
           {
             "detail": "dbs=11",
-            "duration_ms": 1126,
+            "duration_ms": 1171,
             "model_used": "",
             "seq": 1,
             "status": "OK",
@@ -581,8 +581,8 @@
             "total_tokens": 0
           },
           {
-            "detail": "sok-db-2026-12-22.tar.zst:1076751B",
-            "duration_ms": 165,
+            "detail": "sok-db-2026-12-23.tar.zst:1104974B",
+            "duration_ms": 169,
             "model_used": "",
             "seq": 2,
             "status": "OK",
@@ -590,8 +590,8 @@
             "total_tokens": 0
           },
           {
-            "detail": "13867 rows",
-            "duration_ms": 526,
+            "detail": "14415 rows",
+            "duration_ms": 548,
             "model_used": "",
             "seq": 3,
             "status": "OK",
@@ -600,7 +600,7 @@
           },
           {
             "detail": "quota_blocked_sa_0gb",
-            "duration_ms": 1047,
+            "duration_ms": 1009,
             "model_used": "",
             "seq": 4,
             "status": "OK",
@@ -608,8 +608,8 @@
             "total_tokens": 0
           },
           {
-            "detail": "cdf877f6835a",
-            "duration_ms": 2431,
+            "detail": "e4f80fe95624",
+            "duration_ms": 2693,
             "model_used": "",
             "seq": 5,
             "status": "OK",
@@ -617,7 +617,7 @@
             "total_tokens": 0
           }
         ],
-        "target_date": "2026-12-22",
+        "target_date": "2026-12-23",
         "total_tokens": 0
       },
       "be850": {
@@ -628,7 +628,7 @@
         "llm_calls": 6,
         "model_used": "gemini-3.5-flash-lite",
         "note": "Validation gate failed before staging/deploy (no files or staged DB rows written): SPIRAL OOV words beyond #113 (2 occurrences): side, wanted",
-        "ok_24h": 3,
+        "ok_24h": 2,
         "output_tokens": 5352,
         "prompt_tokens": 21912,
         "run_id": "be850-20261223T112644Z-adbb39",
@@ -707,23 +707,23 @@
       },
       "boot-reconcile": {
         "contour": "boot-reconcile",
-        "duration_ms": 1385,
+        "duration_ms": 1330,
         "error_24h": 0,
-        "finished_at": "2026-12-23T06:45:05Z",
+        "finished_at": "2026-12-23T13:30:05Z",
         "llm_calls": 0,
         "model_used": "",
         "note": "net=ONLINE dbs=11/11 git_pushed=0 locks_rm=0 ep_actions=0 trade=FRESH",
         "ok_24h": 2,
         "output_tokens": 0,
         "prompt_tokens": 0,
-        "run_id": "boot-reconcile-20261223T064504Z-4eaefa",
+        "run_id": "boot-reconcile-20261223T133004Z-22ed4b",
         "skip_24h": 0,
-        "started_at": "2026-12-23T06:45:04Z",
+        "started_at": "2026-12-23T13:30:04Z",
         "status": "OK",
         "steps": [
           {
             "detail": "",
-            "duration_ms": 39,
+            "duration_ms": 41,
             "model_used": "",
             "seq": 1,
             "status": "OK",
@@ -732,7 +732,7 @@
           },
           {
             "detail": "",
-            "duration_ms": 451,
+            "duration_ms": 406,
             "model_used": "",
             "seq": 2,
             "status": "OK",
@@ -741,7 +741,7 @@
           },
           {
             "detail": "",
-            "duration_ms": 473,
+            "duration_ms": 406,
             "model_used": "",
             "seq": 3,
             "status": "OK",
@@ -750,7 +750,7 @@
           },
           {
             "detail": "",
-            "duration_ms": 420,
+            "duration_ms": 474,
             "model_used": "",
             "seq": 4,
             "status": "OK",
@@ -772,23 +772,23 @@
       },
       "eli5": {
         "contour": "eli5",
-        "duration_ms": 26621,
+        "duration_ms": 35870,
         "error_24h": 0,
-        "finished_at": "2026-12-23T10:32:13Z",
+        "finished_at": "2026-12-23T15:32:23Z",
         "llm_calls": 0,
         "model_used": "",
         "note": "No ELI5 queue candidate passed Gate-3 verification: eA8Xruf9dBw:duplicate_wiki_topic:molotov-ribbentrop-pact-explained; s313pyFOp_E:duplicate_wiki_topic:yalta-split-of-europe; -dpKgh1DOOA:duplicate_wiki_topic:3-ancient-ingredients-inside-every-european; DpoQf2nFmgQ:duplicate_wiki_topic:from-freezing-stone-age-camps-bronze; _n8Sm_QqKhM:duplicate_wiki_topic:europe-went-from-empty-beaches-eu",
         "ok_24h": 1,
         "output_tokens": 0,
         "prompt_tokens": 0,
-        "run_id": "eli5-20261223T103146Z-6e4e59",
+        "run_id": "eli5-20261223T153147Z-2afa49",
         "skip_24h": 4,
-        "started_at": "2026-12-23T10:31:46Z",
+        "started_at": "2026-12-23T15:31:47Z",
         "status": "SKIP",
         "steps": [
           {
             "detail": "online=generativelanguage.googleapis.com:443 proxy_fb=False",
-            "duration_ms": 38,
+            "duration_ms": 25,
             "model_used": "",
             "seq": 1,
             "status": "OK",
@@ -797,7 +797,7 @@
           },
           {
             "detail": "No ELI5 queue candidate passed Gate-3 verification: eA8Xruf9dBw:duplicate_wiki_topic:molotov-ribbentrop-pact-explained; s313pyFOp_E:duplicate_wiki_topic:yalta-split-of-europe; -dpKgh1DOOA:duplicate_wiki_topic:3-ancient-ingredients-inside-every-european; DpoQf2nFmgQ:duplicate_wiki_topic:from-freezing",
-            "duration_ms": 26534,
+            "duration_ms": 35717,
             "model_used": "",
             "seq": 2,
             "status": "ERROR",
@@ -1162,23 +1162,23 @@
       },
       "soklv": {
         "contour": "soklv",
-        "duration_ms": 5090,
+        "duration_ms": 12204,
         "error_24h": 0,
-        "finished_at": "2026-12-23T10:01:43Z",
-        "llm_calls": 0,
-        "model_used": "rebuild-only",
-        "note": "thread=soklv:2026-12-22:ch112",
+        "finished_at": "2026-12-23T12:46:30Z",
+        "llm_calls": 2,
+        "model_used": "gemini-3.5-flash-lite",
+        "note": "thread=soklv:2026-12-23:ch112",
         "ok_24h": 13,
-        "output_tokens": 0,
-        "prompt_tokens": 0,
-        "run_id": "soklv-20261223T100138Z-814c79",
+        "output_tokens": 1751,
+        "prompt_tokens": 3396,
+        "run_id": "soklv-20261223T124618Z-75d39e",
         "skip_24h": 0,
-        "started_at": "2026-12-23T10:01:38Z",
+        "started_at": "2026-12-23T12:46:18Z",
         "status": "OK",
         "steps": [
           {
-            "detail": "online=github.com:443 proxy_fb=False",
-            "duration_ms": 41,
+            "detail": "online=generativelanguage.googleapis.com:443 proxy_fb=False",
+            "duration_ms": 42,
             "model_used": "",
             "seq": 1,
             "status": "OK",
@@ -1187,7 +1187,7 @@
           },
           {
             "detail": "be850=ch112",
-            "duration_ms": 1911,
+            "duration_ms": 1891,
             "model_used": "",
             "seq": 2,
             "status": "OK",
@@ -1195,17 +1195,17 @@
             "total_tokens": 0
           },
           {
-            "detail": "reused 2026-12-22.md",
-            "duration_ms": 0,
-            "model_used": "rebuild-only",
+            "detail": "",
+            "duration_ms": 6808,
+            "model_used": "gemini-3.5-flash-lite",
             "seq": 3,
-            "status": "SKIP",
+            "status": "OK",
             "step_name": "llm_generate",
-            "total_tokens": 0
+            "total_tokens": 5147
           },
           {
             "detail": "0 issues",
-            "duration_ms": 36,
+            "duration_ms": 33,
             "model_used": "",
             "seq": 4,
             "status": "OK",
@@ -1214,7 +1214,7 @@
           },
           {
             "detail": "files=19",
-            "duration_ms": 66,
+            "duration_ms": 72,
             "model_used": "",
             "seq": 5,
             "status": "OK",
@@ -1223,7 +1223,7 @@
           },
           {
             "detail": "committed=True pushed=True files=12",
-            "duration_ms": 2985,
+            "duration_ms": 3307,
             "model_used": "",
             "seq": 6,
             "status": "OK",
@@ -1231,8 +1231,8 @@
             "total_tokens": 0
           }
         ],
-        "target_date": "2026-12-22",
-        "total_tokens": 0
+        "target_date": "2026-12-23",
+        "total_tokens": 5147
       },
       "story": {
         "contour": "story",
@@ -1428,7 +1428,7 @@
         "llm_calls": 0,
         "model_used": "",
         "note": "mode=rss be850_vol2=499 eli5_queued=27",
-        "ok_24h": 4,
+        "ok_24h": 3,
         "output_tokens": 0,
         "prompt_tokens": 0,
         "run_id": "youtube-sync-20261223T101137Z-de6199",
@@ -1459,8 +1459,8 @@
         "total_tokens": 0
       }
     },
-    "llm_calls_24h": 31,
-    "tokens_24h": 139955
+    "llm_calls_24h": 32,
+    "tokens_24h": 132308
   },
   "schema_version": 1,
   "self_control": {
@@ -1643,6 +1643,7 @@
       "url": "https://neural.sok.lv/"
     },
     "papersky": {
+      "chapter_snapshot": "08:30 UTC",
       "date": "2026-12-23",
       "db_episodes_deployed": 18,
       "detail": "26 market chapters",
@@ -1667,8 +1668,8 @@
     },
     "soklv": {
       "date": "2026-12-23",
-      "db_editions": 16,
-      "db_episodes_deployed": 16,
+      "db_editions": 17,
+      "db_episodes_deployed": 17,
       "detail": "17 hub editions (1 hub + 9 canonical subdomains)",
       "excerpt": "Single JSON snapshot hub across 1 hub (www) + 9 canonical subdomains = 10 sites.",
       "items_live": 17,
@@ -1704,11 +1705,11 @@
     }
   },
   "snapshot_date": "2026-12-23",
-  "snapshot_utc": "2026-12-23T12:46:20Z",
+  "snapshot_utc": "2026-12-23T16:02:18Z",
   "target_date": "2026-12-23",
   "telemetry_llm_tokens": 0,
   "topology": "1 hub (www) + 9 canonical subdomains = 10 sites",
-  "total_engine_deploys": 148,
+  "total_engine_deploys": 149,
   "total_published_items": 537,
   "trade": {
     "btc_price": 47187.8,
