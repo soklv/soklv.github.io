@@ -25,7 +25,7 @@
         "aio_state": "ACTIVE",
         "contour": "be850",
         "fresh": true,
-        "is": "OK · 111/850 tracked (10 engine)",
+        "is": "ERROR · 111/850 tracked (10 engine)",
         "kind": "domain",
         "today": "2026-12-22",
         "tomorrow": "Next 850-word chapter + Vol.II Short",
@@ -61,13 +61,13 @@
         "aio_state": "ACTIVE",
         "contour": "vita",
         "fresh": true,
-        "is": "OK · 22 notes (17 engine)",
+        "is": "OK · 23 notes (18 engine)",
         "kind": "domain",
-        "today": "2026-12-22",
+        "today": "2026-12-23",
         "tomorrow": "Weekly NIH ODS / EFSA micronutrient brief",
-        "was": "prior=OK (2026-12-21)",
+        "was": "prior=OK (2026-12-22)",
         "will_be": "Weekly NIH ODS / EFSA micronutrient brief",
-        "yesterday": "2026-12-21"
+        "yesterday": "2026-12-22"
       },
       {
         "aio_state": "ACTIVE",
@@ -275,7 +275,7 @@
     "backup_verifier_active": 1,
     "broken_prod_deploys": 0,
     "eli5_quarantined_videos": 185,
-    "failed_sok_units": 0,
+    "failed_sok_units": 1,
     "latest_backup_file": "sok-db-2026-12-22.tar.zst",
     "risk_engine_active": 1,
     "site_validators_active": 10,
@@ -304,7 +304,7 @@
     },
     "domains_fresh": 10,
     "domains_total": 10,
-    "failed_sok_units": 0,
+    "failed_sok_units": 1,
     "horizon_scores": {
       "24h": {
         "hit": 59,
@@ -330,7 +330,7 @@
     "lab_decisive_target": 12,
     "lab_hit": 134,
     "lab_miss": 72,
-    "lab_next_window_summary": "4H in 2.8h (1 slot)",
+    "lab_next_window_summary": "4H in 1.8h (1 slot)",
     "lab_noise": 90,
     "lab_pending": 193,
     "lab_status": "ADJUSTED",
@@ -622,23 +622,23 @@
       },
       "be850": {
         "contour": "be850",
-        "duration_ms": 49910,
-        "error_24h": 3,
-        "finished_at": "2026-12-22T20:27:31Z",
-        "llm_calls": 1,
-        "model_used": "gemini-4-hydrogen",
-        "note": "thread=be850:ch111:answer",
+        "duration_ms": 70770,
+        "error_24h": 4,
+        "finished_at": "2026-12-23T01:27:53Z",
+        "llm_calls": 6,
+        "model_used": "gemini-3.1-flash-lite",
+        "note": "Validation gate failed before staging/deploy (no files or staged DB rows written): SPIRAL OOV words beyond #112 (2 occurrences): stop, simple",
         "ok_24h": 4,
-        "output_tokens": 1570,
-        "prompt_tokens": 2797,
-        "run_id": "be850-20261222T202641Z-988992",
+        "output_tokens": 5909,
+        "prompt_tokens": 19933,
+        "run_id": "be850-20261223T012642Z-63565e",
         "skip_24h": 0,
-        "started_at": "2026-12-22T20:26:41Z",
-        "status": "OK",
+        "started_at": "2026-12-23T01:26:42Z",
+        "status": "ERROR",
         "steps": [
           {
             "detail": "online=generativelanguage.googleapis.com:443 proxy_fb=False",
-            "duration_ms": 2085,
+            "duration_ms": 32,
             "model_used": "",
             "seq": 1,
             "status": "OK",
@@ -646,8 +646,8 @@
             "total_tokens": 0
           },
           {
-            "detail": "ch=111:answer",
-            "duration_ms": 206,
+            "detail": "ch=112:apparatus",
+            "duration_ms": 196,
             "model_used": "",
             "seq": 2,
             "status": "OK",
@@ -656,43 +656,25 @@
           },
           {
             "detail": "",
-            "duration_ms": 42989,
-            "model_used": "gemini-4-hydrogen",
+            "duration_ms": 70443,
+            "model_used": "gemini-3.1-flash-lite",
             "seq": 3,
             "status": "OK",
             "step_name": "llm_generate",
-            "total_tokens": 14702
+            "total_tokens": 25842
           },
           {
-            "detail": "0 issues",
+            "detail": "SPIRAL OOV words beyond #112 (2 occurrences): stop, simple",
             "duration_ms": 0,
             "model_used": "",
             "seq": 4,
-            "status": "OK",
+            "status": "WARN",
             "step_name": "validate_seo_gate",
-            "total_tokens": 0
-          },
-          {
-            "detail": "files=3",
-            "duration_ms": 1196,
-            "model_used": "",
-            "seq": 5,
-            "status": "OK",
-            "step_name": "build_artifacts",
-            "total_tokens": 0
-          },
-          {
-            "detail": "committed=True pushed=True files=5",
-            "duration_ms": 3381,
-            "model_used": "",
-            "seq": 6,
-            "status": "OK",
-            "step_name": "git_publish",
             "total_tokens": 0
           }
         ],
-        "target_date": "2026-12-22",
-        "total_tokens": 14702
+        "target_date": "2026-12-23",
+        "total_tokens": 25842
       },
       "be850-legacy": {
         "contour": "be850-legacy",
@@ -702,7 +684,7 @@
         "llm_calls": 0,
         "model_used": "0-tok deterministic",
         "note": "processed=2 errors=0 done=82/82",
-        "ok_24h": 5,
+        "ok_24h": 4,
         "output_tokens": 0,
         "prompt_tokens": 0,
         "run_id": "be850-legacy-20261222T212529Z-c309ae",
@@ -1045,7 +1027,7 @@
         "llm_calls": 2,
         "model_used": "gemini-3.5-flash-lite",
         "note": "thread=Chapter 26 | WAIT | BTC $47845.6",
-        "ok_24h": 3,
+        "ok_24h": 2,
         "output_tokens": 5433,
         "prompt_tokens": 9829,
         "run_id": "paper-sky-20261223T004518Z-d734cb",
@@ -1243,23 +1225,23 @@
       },
       "soklv": {
         "contour": "soklv",
-        "duration_ms": 6229,
+        "duration_ms": 5060,
         "error_24h": 0,
-        "finished_at": "2026-12-23T00:32:29Z",
+        "finished_at": "2026-12-23T00:45:45Z",
         "llm_calls": 0,
         "model_used": "rebuild-only",
         "note": "thread=soklv:2026-12-22:ch111",
-        "ok_24h": 20,
+        "ok_24h": 18,
         "output_tokens": 0,
         "prompt_tokens": 0,
-        "run_id": "soklv-20261223T003223Z-af929c",
+        "run_id": "soklv-20261223T004540Z-b2270d",
         "skip_24h": 0,
-        "started_at": "2026-12-23T00:32:23Z",
+        "started_at": "2026-12-23T00:45:40Z",
         "status": "OK",
         "steps": [
           {
             "detail": "online=github.com:443 proxy_fb=False",
-            "duration_ms": 45,
+            "duration_ms": 44,
             "model_used": "",
             "seq": 1,
             "status": "OK",
@@ -1268,7 +1250,7 @@
           },
           {
             "detail": "be850=ch111",
-            "duration_ms": 1860,
+            "duration_ms": 1855,
             "model_used": "",
             "seq": 2,
             "status": "OK",
@@ -1286,7 +1268,7 @@
           },
           {
             "detail": "0 issues",
-            "duration_ms": 35,
+            "duration_ms": 34,
             "model_used": "",
             "seq": 4,
             "status": "OK",
@@ -1295,7 +1277,7 @@
           },
           {
             "detail": "files=19",
-            "duration_ms": 62,
+            "duration_ms": 61,
             "model_used": "",
             "seq": 5,
             "status": "OK",
@@ -1304,7 +1286,7 @@
           },
           {
             "detail": "committed=True pushed=True files=12",
-            "duration_ms": 4177,
+            "duration_ms": 3017,
             "model_used": "",
             "seq": 6,
             "status": "OK",
@@ -1391,23 +1373,23 @@
       },
       "vita": {
         "contour": "vita",
-        "duration_ms": 26716,
+        "duration_ms": 13130,
         "error_24h": 0,
-        "finished_at": "2026-12-22T01:45:39Z",
-        "llm_calls": 2,
+        "finished_at": "2026-12-23T01:46:31Z",
+        "llm_calls": 1,
         "model_used": "gemini-3.5-flash-lite",
-        "note": "thread=vitamin:biotin",
+        "note": "thread=mineral:chloride",
         "ok_24h": 1,
-        "output_tokens": 3009,
-        "prompt_tokens": 3540,
-        "run_id": "vita-20261222T014512Z-4b4477",
+        "output_tokens": 1448,
+        "prompt_tokens": 1688,
+        "run_id": "vita-20261223T014618Z-17f4d3",
         "skip_24h": 0,
-        "started_at": "2026-12-22T01:45:12Z",
+        "started_at": "2026-12-23T01:46:18Z",
         "status": "OK",
         "steps": [
           {
             "detail": "online=generativelanguage.googleapis.com:443 proxy_fb=False",
-            "duration_ms": 33,
+            "duration_ms": 40,
             "model_used": "",
             "seq": 1,
             "status": "OK",
@@ -1415,8 +1397,8 @@
             "total_tokens": 0
           },
           {
-            "detail": "topic=biotin",
-            "duration_ms": 1963,
+            "detail": "topic=chloride",
+            "duration_ms": 1380,
             "model_used": "",
             "seq": 2,
             "status": "OK",
@@ -1425,16 +1407,16 @@
           },
           {
             "detail": "",
-            "duration_ms": 20192,
+            "duration_ms": 7916,
             "model_used": "gemini-3.5-flash-lite",
             "seq": 3,
             "status": "OK",
             "step_name": "llm_generate",
-            "total_tokens": 6549
+            "total_tokens": 3136
           },
           {
             "detail": "0 issues",
-            "duration_ms": 73,
+            "duration_ms": 52,
             "model_used": "",
             "seq": 4,
             "status": "OK",
@@ -1443,7 +1425,7 @@
           },
           {
             "detail": "files=6",
-            "duration_ms": 374,
+            "duration_ms": 421,
             "model_used": "",
             "seq": 5,
             "status": "OK",
@@ -1452,7 +1434,7 @@
           },
           {
             "detail": "committed=True pushed=True files=6",
-            "duration_ms": 4030,
+            "duration_ms": 3272,
             "model_used": "",
             "seq": 6,
             "status": "OK",
@@ -1460,8 +1442,8 @@
             "total_tokens": 0
           }
         ],
-        "target_date": "2026-12-22",
-        "total_tokens": 6549
+        "target_date": "2026-12-23",
+        "total_tokens": 3136
       },
       "weekly-optimizer": {
         "contour": "weekly-optimizer",
@@ -1540,8 +1522,8 @@
         "total_tokens": 0
       }
     },
-    "llm_calls_24h": 45,
-    "tokens_24h": 212616
+    "llm_calls_24h": 48,
+    "tokens_24h": 220439
   },
   "schema_version": 1,
   "self_control": {
@@ -1772,25 +1754,25 @@
       "url": "https://story.sok.lv/"
     },
     "vita": {
-      "date": "2026-12-22",
-      "db_episodes_deployed": 17,
-      "detail": "22 notes (22 topics rotated)",
-      "excerpt": "Think of biotin not as a magical cosmetic accessory, but as molecular double-sided tape that lets human enzymes grab carbon dioxide and stitch together our body's fundamental…",
-      "items_live": 22,
+      "date": "2026-12-23",
+      "db_episodes_deployed": 18,
+      "detail": "23 notes (23 topics rotated)",
+      "excerpt": "Without chloride, your body's cellular ocean would lose its chemical tension and your stomach could never forge its vital digestive acid.",
+      "items_live": 23,
       "label": "Vita",
       "latest_url": "https://vita.sok.lv/",
-      "title": "Biotin (Vitamin B7) — The metabolic cofactor bridging sugar synthesis and cellular energy",
-      "topics_tracked": 22,
+      "title": "Chloride — The extracellular counter-ion of fluid balance and gastric acid",
+      "topics_tracked": 23,
       "url": "https://vita.sok.lv/"
     }
   },
   "snapshot_date": "2026-12-23",
-  "snapshot_utc": "2026-12-23T00:45:42Z",
+  "snapshot_utc": "2026-12-23T01:46:33Z",
   "target_date": "2026-12-22",
   "telemetry_llm_tokens": 0,
   "topology": "1 hub (www) + 9 canonical subdomains = 10 sites",
-  "total_engine_deploys": 141,
-  "total_published_items": 529,
+  "total_engine_deploys": 142,
+  "total_published_items": 530,
   "trade": {
     "btc_price": 47845.6,
     "cash_usd": 1000.0,
