@@ -15,7 +15,7 @@
       ],
       "youtube_catalog_rows": {
         "api_v3": 0,
-        "yt_dlp": 2790
+        "yt_dlp": 2802
       },
       "youtube_note": "YouTube Data API v3 403 quotaExceeded is expected on unbilled project quota; keyless yt-dlp fallback is active.",
       "youtube_sync_fallback": "EXPECTED_YTDLP_FALLBACK"
@@ -25,13 +25,13 @@
         "aio_state": "ACTIVE",
         "contour": "be850",
         "fresh": true,
-        "is": "SKIP · 111/850 tracked (10 engine)",
+        "is": "OK · 112/850 tracked (11 engine)",
         "kind": "domain",
-        "today": "2026-12-22",
+        "today": "2026-12-23",
         "tomorrow": "Next 850-word chapter + Vol.II Short",
-        "was": "prior=ERROR (2026-12-23)",
+        "was": "prior=SKIP (2026-12-23)",
         "will_be": "Next 850-word chapter + Vol.II Short",
-        "yesterday": "2026-12-21"
+        "yesterday": "2026-12-22"
       },
       {
         "aio_state": "ACTIVE",
@@ -275,7 +275,7 @@
     "backup_verifier_active": 1,
     "broken_prod_deploys": 0,
     "eli5_quarantined_videos": 185,
-    "failed_sok_units": 1,
+    "failed_sok_units": 0,
     "latest_backup_file": "sok-db-2026-12-22.tar.zst",
     "risk_engine_active": 1,
     "site_validators_active": 10,
@@ -297,14 +297,14 @@
       ],
       "youtube_catalog_rows": {
         "api_v3": 0,
-        "yt_dlp": 2790
+        "yt_dlp": 2802
       },
       "youtube_note": "YouTube Data API v3 403 quotaExceeded is expected on unbilled project quota; keyless yt-dlp fallback is active.",
       "youtube_sync_fallback": "EXPECTED_YTDLP_FALLBACK"
     },
     "domains_fresh": 10,
     "domains_total": 10,
-    "failed_sok_units": 1,
+    "failed_sok_units": 0,
     "horizon_scores": {
       "24h": {
         "hit": 62,
@@ -330,7 +330,7 @@
     "lab_decisive_target": 12,
     "lab_hit": 141,
     "lab_miss": 75,
-    "lab_next_window_summary": "4H in 1.8h (1 slot)",
+    "lab_next_window_summary": "4H in 1.1h (1 slot)",
     "lab_noise": 92,
     "lab_pending": 199,
     "lab_status": "ADJUSTED",
@@ -454,31 +454,85 @@
     "contours": {
       "analytics-sync": {
         "contour": "analytics-sync",
-        "duration_ms": 4603,
+        "duration_ms": 143758,
         "error_24h": 0,
-        "finished_at": "2026-12-22T18:04:46Z",
+        "finished_at": "2026-12-23T06:18:42Z",
         "llm_calls": 0,
         "model_used": "",
-        "note": "mirror=4aa4c71a2c14",
+        "note": "yt=2802 ga4=OK_LIVE gsc=OK_LIVE mirror=OK",
         "ok_24h": 7,
         "output_tokens": 0,
         "prompt_tokens": 0,
-        "run_id": "analytics-sync-20261222T180442Z-11dc79",
+        "run_id": "analytics-sync-20261223T061618Z-76054b",
         "skip_24h": 0,
-        "started_at": "2026-12-22T18:04:42Z",
+        "started_at": "2026-12-23T06:16:18Z",
         "status": "OK",
         "steps": [
           {
-            "detail": "sha=4aa4c71a2c14 ready=0 git=committed_and_pushed",
-            "duration_ms": 4504,
+            "detail": "EXPECTED_YTDLP_FALLBACK_403_QUOTA: 2802 videos",
+            "duration_ms": 117983,
             "model_used": "",
             "seq": 1,
+            "status": "OK",
+            "step_name": "sync_youtube_catalog",
+            "total_tokens": 0
+          },
+          {
+            "detail": "OK_LIVE",
+            "duration_ms": 2805,
+            "model_used": "",
+            "seq": 2,
+            "status": "OK",
+            "step_name": "sync_ga4",
+            "total_tokens": 0
+          },
+          {
+            "detail": "OK_LIVE",
+            "duration_ms": 1422,
+            "model_used": "",
+            "seq": 3,
+            "status": "OK",
+            "step_name": "sync_gsc",
+            "total_tokens": 0
+          },
+          {
+            "detail": "GH:OK_SYNCED_0|SHEET:OK_SHEET_SYNCED_0 (0 rows)",
+            "duration_ms": 3288,
+            "model_used": "",
+            "seq": 4,
+            "status": "OK",
+            "step_name": "sync_lv_feedback",
+            "total_tokens": 0
+          },
+          {
+            "detail": "yt=2803 an=150",
+            "duration_ms": 13968,
+            "model_used": "",
+            "seq": 5,
+            "status": "OK",
+            "step_name": "push_google_sheets",
+            "total_tokens": 0
+          },
+          {
+            "detail": "NOOP_EMPTY (flushed=0)",
+            "duration_ms": 3,
+            "model_used": "",
+            "seq": 6,
+            "status": "OK",
+            "step_name": "flush_sheet_spool",
+            "total_tokens": 0
+          },
+          {
+            "detail": "sha=9efd008090db ready=0 git=committed_and_pushed",
+            "duration_ms": 4205,
+            "model_used": "",
+            "seq": 7,
             "status": "OK",
             "step_name": "registry_mirror",
             "total_tokens": 0
           }
         ],
-        "target_date": "2026-12-22",
+        "target_date": "2026-12-23",
         "total_tokens": 0
       },
       "arcana": {
@@ -622,23 +676,23 @@
       },
       "be850": {
         "contour": "be850",
-        "duration_ms": 70770,
+        "duration_ms": 99120,
         "error_24h": 3,
-        "finished_at": "2026-12-23T01:27:53Z",
-        "llm_calls": 6,
-        "model_used": "gemini-3.1-flash-lite",
-        "note": "Validation gate failed before staging/deploy (no files or staged DB rows written): SPIRAL OOV words beyond #112 (2 occurrences): stop, simple",
-        "ok_24h": 4,
-        "output_tokens": 5909,
-        "prompt_tokens": 19933,
-        "run_id": "be850-20261223T012642Z-63565e",
+        "finished_at": "2026-12-23T06:28:22Z",
+        "llm_calls": 2,
+        "model_used": "gemini-3.5-flash-lite",
+        "note": "thread=be850:ch112:apparatus",
+        "ok_24h": 5,
+        "output_tokens": 1984,
+        "prompt_tokens": 8990,
+        "run_id": "be850-20261223T062643Z-594d98",
         "skip_24h": 0,
-        "started_at": "2026-12-23T01:26:42Z",
-        "status": "ERROR",
+        "started_at": "2026-12-23T06:26:43Z",
+        "status": "OK",
         "steps": [
           {
             "detail": "online=generativelanguage.googleapis.com:443 proxy_fb=False",
-            "duration_ms": 32,
+            "duration_ms": 40,
             "model_used": "",
             "seq": 1,
             "status": "OK",
@@ -647,7 +701,7 @@
           },
           {
             "detail": "ch=112:apparatus",
-            "duration_ms": 196,
+            "duration_ms": 176,
             "model_used": "",
             "seq": 2,
             "status": "OK",
@@ -656,25 +710,43 @@
           },
           {
             "detail": "",
-            "duration_ms": 70443,
-            "model_used": "gemini-3.1-flash-lite",
+            "duration_ms": 93445,
+            "model_used": "gemini-3.5-flash-lite",
             "seq": 3,
             "status": "OK",
             "step_name": "llm_generate",
-            "total_tokens": 25842
+            "total_tokens": 10974
           },
           {
-            "detail": "SPIRAL OOV words beyond #112 (2 occurrences): stop, simple",
+            "detail": "0 issues",
             "duration_ms": 0,
             "model_used": "",
             "seq": 4,
-            "status": "WARN",
+            "status": "OK",
             "step_name": "validate_seo_gate",
+            "total_tokens": 0
+          },
+          {
+            "detail": "files=3",
+            "duration_ms": 1171,
+            "model_used": "",
+            "seq": 5,
+            "status": "OK",
+            "step_name": "build_artifacts",
+            "total_tokens": 0
+          },
+          {
+            "detail": "committed=True pushed=True files=5",
+            "duration_ms": 4239,
+            "model_used": "",
+            "seq": 6,
+            "status": "OK",
+            "step_name": "git_publish",
             "total_tokens": 0
           }
         ],
         "target_date": "2026-12-23",
-        "total_tokens": 25842
+        "total_tokens": 10974
       },
       "be850-legacy": {
         "contour": "be850-legacy",
@@ -684,7 +756,7 @@
         "llm_calls": 0,
         "model_used": "0-tok deterministic",
         "note": "NOOP: all 82/82 legacy chapters aligned",
-        "ok_24h": 4,
+        "ok_24h": 3,
         "output_tokens": 0,
         "prompt_tokens": 0,
         "run_id": "be850-legacy-20261223T022530Z-849f27",
@@ -1162,23 +1234,23 @@
       },
       "soklv": {
         "contour": "soklv",
-        "duration_ms": 5021,
+        "duration_ms": 4889,
         "error_24h": 0,
-        "finished_at": "2026-12-23T04:46:33Z",
+        "finished_at": "2026-12-23T05:47:07Z",
         "llm_calls": 0,
         "model_used": "rebuild-only",
         "note": "thread=soklv:2026-12-22:ch111",
         "ok_24h": 17,
         "output_tokens": 0,
         "prompt_tokens": 0,
-        "run_id": "soklv-20261223T044628Z-5ae1cb",
+        "run_id": "soklv-20261223T054702Z-45a692",
         "skip_24h": 0,
-        "started_at": "2026-12-23T04:46:28Z",
+        "started_at": "2026-12-23T05:47:02Z",
         "status": "OK",
         "steps": [
           {
             "detail": "online=github.com:443 proxy_fb=False",
-            "duration_ms": 40,
+            "duration_ms": 43,
             "model_used": "",
             "seq": 1,
             "status": "OK",
@@ -1187,7 +1259,7 @@
           },
           {
             "detail": "be850=ch111",
-            "duration_ms": 1931,
+            "duration_ms": 1884,
             "model_used": "",
             "seq": 2,
             "status": "OK",
@@ -1205,7 +1277,7 @@
           },
           {
             "detail": "0 issues",
-            "duration_ms": 37,
+            "duration_ms": 35,
             "model_used": "",
             "seq": 4,
             "status": "OK",
@@ -1214,7 +1286,7 @@
           },
           {
             "detail": "files=19",
-            "duration_ms": 68,
+            "duration_ms": 66,
             "model_used": "",
             "seq": 5,
             "status": "OK",
@@ -1223,7 +1295,7 @@
           },
           {
             "detail": "committed=True pushed=True files=12",
-            "duration_ms": 2894,
+            "duration_ms": 2807,
             "model_used": "",
             "seq": 6,
             "status": "OK",
@@ -1423,7 +1495,7 @@
       "youtube-sync": {
         "contour": "youtube-sync",
         "duration_ms": 989,
-        "error_24h": 1,
+        "error_24h": 0,
         "finished_at": "2026-12-23T03:11:37Z",
         "llm_calls": 0,
         "model_used": "",
@@ -1459,8 +1531,8 @@
         "total_tokens": 0
       }
     },
-    "llm_calls_24h": 42,
-    "tokens_24h": 194443
+    "llm_calls_24h": 44,
+    "tokens_24h": 205417
   },
   "schema_version": 1,
   "self_control": {
@@ -1590,19 +1662,19 @@
       "url": "https://arcana.sok.lv/"
     },
     "be850": {
-      "date": "2026-12-22",
-      "db_episodes_deployed": 10,
-      "detail": "Ch 111/850 (answer) + 499 Vol.II",
-      "excerpt": "When you go forward from the keep of the account, the adjustment, and the animal, you may come to see how one answer is made and how it is given between one and one other. One say…",
-      "items_live": 111,
+      "date": "2026-12-23",
+      "db_episodes_deployed": 11,
+      "detail": "Ch 112/850 (apparatus) + 499 Vol.II",
+      "excerpt": "the go of me came to a keep where every apparatus was put down in the account, though no apparatus was ever kept for the all who were there. the see of me saw a little through the…",
+      "items_live": 112,
       "label": "Book850",
-      "latest_url": "https://be850.sok.lv/answer/",
-      "progress_pct": 13.06,
+      "latest_url": "https://be850.sok.lv/apparatus/",
+      "progress_pct": 13.18,
       "target_total": 850,
-      "title": "Answer",
+      "title": "Apparatus",
       "url": "https://be850.sok.lv/",
       "volume2_items": 499,
-      "word": "answer"
+      "word": "apparatus"
     },
     "eli5": {
       "date": "2026-12-23",
@@ -1704,12 +1776,12 @@
     }
   },
   "snapshot_date": "2026-12-23",
-  "snapshot_utc": "2026-12-23T05:47:04Z",
+  "snapshot_utc": "2026-12-23T06:28:25Z",
   "target_date": "2026-12-22",
   "telemetry_llm_tokens": 0,
   "topology": "1 hub (www) + 9 canonical subdomains = 10 sites",
-  "total_engine_deploys": 146,
-  "total_published_items": 534,
+  "total_engine_deploys": 147,
+  "total_published_items": 535,
   "trade": {
     "btc_price": 47004.2,
     "cash_usd": 1000.0,
