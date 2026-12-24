@@ -25,11 +25,11 @@
         "aio_state": "ACTIVE",
         "contour": "be850",
         "fresh": true,
-        "is": "OK · 114/850 tracked (12 engine)",
+        "is": "OK · 115/850 tracked (12 engine)",
         "kind": "domain",
         "today": "2026-12-24",
         "tomorrow": "Next 850-word chapter + Vol.II Short",
-        "was": "prior=SKIP (2026-12-24)",
+        "was": "prior=OK (2026-12-24)",
         "will_be": "Next 850-word chapter + Vol.II Short",
         "yesterday": "2026-12-23"
       },
@@ -275,7 +275,7 @@
     "backup_verifier_active": 1,
     "broken_prod_deploys": 0,
     "eli5_quarantined_videos": 185,
-    "failed_sok_units": 1,
+    "failed_sok_units": 0,
     "latest_backup_file": "sok-db-2026-12-24.tar.zst",
     "risk_engine_active": 1,
     "site_validators_active": 10,
@@ -304,7 +304,7 @@
     },
     "domains_fresh": 10,
     "domains_total": 10,
-    "failed_sok_units": 1,
+    "failed_sok_units": 0,
     "horizon_scores": {
       "24h": {
         "hit": 80,
@@ -330,7 +330,7 @@
     "lab_decisive_target": 12,
     "lab_hit": 183,
     "lab_miss": 96,
-    "lab_next_window_summary": "4H in 3.0h (1 slot)",
+    "lab_next_window_summary": "4H in 2.1h (1 slot)",
     "lab_noise": 137,
     "lab_pending": 253,
     "lab_status": "ADJUSTED",
@@ -622,23 +622,23 @@
       },
       "be850": {
         "contour": "be850",
-        "duration_ms": 4384,
+        "duration_ms": 21858,
         "error_24h": 3,
-        "finished_at": "2026-12-24T15:11:33Z",
-        "llm_calls": 0,
-        "model_used": "rebuild-only",
-        "note": "thread=be850:ch114:argument",
-        "ok_24h": 2,
-        "output_tokens": 0,
-        "prompt_tokens": 0,
-        "run_id": "be850-20261224T151129Z-170760",
+        "finished_at": "2026-12-24T17:27:12Z",
+        "llm_calls": 1,
+        "model_used": "gemini-4-hydrogen",
+        "note": "thread=be850:ch115:art",
+        "ok_24h": 3,
+        "output_tokens": 853,
+        "prompt_tokens": 3938,
+        "run_id": "be850-20261224T172650Z-4d8577",
         "skip_24h": 0,
-        "started_at": "2026-12-24T15:11:29Z",
+        "started_at": "2026-12-24T17:26:50Z",
         "status": "OK",
         "steps": [
           {
-            "detail": "online=github.com:443 proxy_fb=False",
-            "duration_ms": 42,
+            "detail": "online=generativelanguage.googleapis.com:443 proxy_fb=False",
+            "duration_ms": 19,
             "model_used": "",
             "seq": 1,
             "status": "OK",
@@ -646,22 +646,22 @@
             "total_tokens": 0
           },
           {
-            "detail": "reused chapter-114.md",
-            "duration_ms": 7,
+            "detail": "ch=115:art",
+            "duration_ms": 174,
             "model_used": "",
             "seq": 2,
-            "status": "SKIP",
+            "status": "OK",
             "step_name": "fetch_ephemeris",
             "total_tokens": 0
           },
           {
-            "detail": "reused chapter-114.md",
-            "duration_ms": 0,
-            "model_used": "rebuild-only",
+            "detail": "",
+            "duration_ms": 16948,
+            "model_used": "gemini-4-hydrogen",
             "seq": 3,
-            "status": "SKIP",
+            "status": "OK",
             "step_name": "llm_generate",
-            "total_tokens": 0
+            "total_tokens": 8665
           },
           {
             "detail": "0 issues",
@@ -673,8 +673,8 @@
             "total_tokens": 0
           },
           {
-            "detail": "files=2",
-            "duration_ms": 522,
+            "detail": "files=3",
+            "duration_ms": 1020,
             "model_used": "",
             "seq": 5,
             "status": "OK",
@@ -682,8 +682,8 @@
             "total_tokens": 0
           },
           {
-            "detail": "committed=True pushed=True files=4",
-            "duration_ms": 3761,
+            "detail": "committed=True pushed=True files=5",
+            "duration_ms": 3644,
             "model_used": "",
             "seq": 6,
             "status": "OK",
@@ -692,7 +692,7 @@
           }
         ],
         "target_date": "2026-12-24",
-        "total_tokens": 0
+        "total_tokens": 8665
       },
       "be850-legacy": {
         "contour": "be850-legacy",
@@ -706,7 +706,7 @@
         "output_tokens": 0,
         "prompt_tokens": 0,
         "run_id": "be850-legacy-20261224T132537Z-48e95c",
-        "skip_24h": 5,
+        "skip_24h": 4,
         "started_at": "2026-12-24T13:25:37Z",
         "status": "SKIP",
         "steps": [
@@ -1216,23 +1216,23 @@
       },
       "soklv": {
         "contour": "soklv",
-        "duration_ms": 4830,
+        "duration_ms": 5939,
         "error_24h": 0,
-        "finished_at": "2026-12-24T15:33:53Z",
+        "finished_at": "2026-12-24T16:32:39Z",
         "llm_calls": 0,
         "model_used": "rebuild-only",
         "note": "thread=soklv:2026-12-24:ch114",
-        "ok_24h": 11,
+        "ok_24h": 12,
         "output_tokens": 0,
         "prompt_tokens": 0,
-        "run_id": "soklv-20261224T153349Z-4f9d70",
+        "run_id": "soklv-20261224T163233Z-90022e",
         "skip_24h": 0,
-        "started_at": "2026-12-24T15:33:49Z",
+        "started_at": "2026-12-24T16:32:33Z",
         "status": "OK",
         "steps": [
           {
             "detail": "online=github.com:443 proxy_fb=False",
-            "duration_ms": 43,
+            "duration_ms": 42,
             "model_used": "",
             "seq": 1,
             "status": "OK",
@@ -1241,7 +1241,7 @@
           },
           {
             "detail": "be850=ch114",
-            "duration_ms": 1855,
+            "duration_ms": 1884,
             "model_used": "",
             "seq": 2,
             "status": "OK",
@@ -1250,7 +1250,7 @@
           },
           {
             "detail": "reused 2026-12-24.md",
-            "duration_ms": 0,
+            "duration_ms": 1,
             "model_used": "rebuild-only",
             "seq": 3,
             "status": "SKIP",
@@ -1259,7 +1259,7 @@
           },
           {
             "detail": "0 issues",
-            "duration_ms": 48,
+            "duration_ms": 47,
             "model_used": "",
             "seq": 4,
             "status": "OK",
@@ -1268,7 +1268,7 @@
           },
           {
             "detail": "files=25",
-            "duration_ms": 77,
+            "duration_ms": 74,
             "model_used": "",
             "seq": 5,
             "status": "OK",
@@ -1277,7 +1277,7 @@
           },
           {
             "detail": "committed=True pushed=True files=18",
-            "duration_ms": 2755,
+            "duration_ms": 3838,
             "model_used": "",
             "seq": 6,
             "status": "OK",
@@ -1482,7 +1482,7 @@
         "llm_calls": 0,
         "model_used": "",
         "note": "mode=rss be850_vol2=518 eli5_queued=30",
-        "ok_24h": 3,
+        "ok_24h": 2,
         "output_tokens": 0,
         "prompt_tokens": 0,
         "run_id": "youtube-sync-20261224T141141Z-71c32a",
@@ -1513,8 +1513,8 @@
         "total_tokens": 0
       }
     },
-    "llm_calls_24h": 33,
-    "tokens_24h": 135041
+    "llm_calls_24h": 34,
+    "tokens_24h": 143706
   },
   "schema_version": 1,
   "self_control": {
@@ -1646,17 +1646,17 @@
     "be850": {
       "date": "2026-12-24",
       "db_episodes_deployed": 12,
-      "detail": "Ch 114/850 (argument) + 518 Vol.II",
-      "excerpt": "the go of me came to a keep where every argument was put down in the account, though no argument was ever kept for the all who were there. the see of me saw a little through the…",
-      "items_live": 114,
+      "detail": "Ch 115/850 (art) + 518 Vol.II",
+      "excerpt": "the go of me came to a keep where every art was put down in the account, though no art was ever kept for the all who were there. the see of me saw a little through the far, though…",
+      "items_live": 115,
       "label": "Book850",
-      "latest_url": "https://be850.sok.lv/argument/",
-      "progress_pct": 13.41,
+      "latest_url": "https://be850.sok.lv/art/",
+      "progress_pct": 13.53,
       "target_total": 850,
-      "title": "Argument",
+      "title": "Art",
       "url": "https://be850.sok.lv/",
       "volume2_items": 518,
-      "word": "argument"
+      "word": "art"
     },
     "eli5": {
       "date": "2026-12-24",
@@ -1759,12 +1759,12 @@
     }
   },
   "snapshot_date": "2026-12-24",
-  "snapshot_utc": "2026-12-24T16:32:35Z",
+  "snapshot_utc": "2026-12-24T17:27:14Z",
   "target_date": "2026-12-24",
   "telemetry_llm_tokens": 0,
   "topology": "1 hub (www) + 9 canonical subdomains = 10 sites",
   "total_engine_deploys": 159,
-  "total_published_items": 548,
+  "total_published_items": 549,
   "trade": {
     "btc_price": 49385.1,
     "cash_usd": 1000.0,
