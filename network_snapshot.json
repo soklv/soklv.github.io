@@ -121,13 +121,13 @@
         "aio_state": "ACTIVE",
         "contour": "story",
         "fresh": true,
-        "is": "OK · 12/24 chapters (10 engine)",
+        "is": "OK · 13/24 chapters (11 engine)",
         "kind": "domain",
-        "today": "2026-12-23",
+        "today": "2026-12-24",
         "tomorrow": "Next chapter in 24-chapter FSABC chronicle",
-        "was": "prior=OK (2026-12-22)",
+        "was": "prior=OK (2026-12-23)",
         "will_be": "Next chapter in 24-chapter FSABC chronicle",
-        "yesterday": "2026-12-22"
+        "yesterday": "2026-12-23"
       },
       {
         "aio_state": "ACTIVE",
@@ -330,7 +330,7 @@
     "lab_decisive_target": 12,
     "lab_hit": 174,
     "lab_miss": 86,
-    "lab_next_window_summary": "4H in 2.8h (1 slot)",
+    "lab_next_window_summary": "4H in 1.8h (1 slot)",
     "lab_noise": 120,
     "lab_pending": 235,
     "lab_status": "ADJUSTED",
@@ -800,7 +800,7 @@
         "output_tokens": 0,
         "prompt_tokens": 0,
         "run_id": "eli5-20261224T013149Z-b159c9",
-        "skip_24h": 5,
+        "skip_24h": 4,
         "started_at": "2026-12-24T01:31:49Z",
         "status": "SKIP",
         "steps": [
@@ -1180,23 +1180,23 @@
       },
       "soklv": {
         "contour": "soklv",
-        "duration_ms": 5080,
+        "duration_ms": 4751,
         "error_24h": 0,
-        "finished_at": "2026-12-24T03:45:39Z",
+        "finished_at": "2026-12-24T04:47:47Z",
         "llm_calls": 0,
         "model_used": "rebuild-only",
         "note": "thread=soklv:2026-12-23:ch114",
         "ok_24h": 11,
         "output_tokens": 0,
         "prompt_tokens": 0,
-        "run_id": "soklv-20261224T034534Z-7aca3b",
+        "run_id": "soklv-20261224T044743Z-63bf73",
         "skip_24h": 0,
-        "started_at": "2026-12-24T03:45:34Z",
+        "started_at": "2026-12-24T04:47:43Z",
         "status": "OK",
         "steps": [
           {
             "detail": "online=github.com:443 proxy_fb=False",
-            "duration_ms": 40,
+            "duration_ms": 42,
             "model_used": "",
             "seq": 1,
             "status": "OK",
@@ -1205,7 +1205,7 @@
           },
           {
             "detail": "be850=ch114",
-            "duration_ms": 1924,
+            "duration_ms": 1931,
             "model_used": "",
             "seq": 2,
             "status": "OK",
@@ -1214,7 +1214,7 @@
           },
           {
             "detail": "reused 2026-12-23.md",
-            "duration_ms": 1,
+            "duration_ms": 0,
             "model_used": "rebuild-only",
             "seq": 3,
             "status": "SKIP",
@@ -1232,7 +1232,7 @@
           },
           {
             "detail": "files=19",
-            "duration_ms": 63,
+            "duration_ms": 62,
             "model_used": "",
             "seq": 5,
             "status": "OK",
@@ -1241,7 +1241,7 @@
           },
           {
             "detail": "committed=True pushed=True files=12",
-            "duration_ms": 2961,
+            "duration_ms": 2627,
             "model_used": "",
             "seq": 6,
             "status": "OK",
@@ -1254,23 +1254,23 @@
       },
       "story": {
         "contour": "story",
-        "duration_ms": 104035,
+        "duration_ms": 45677,
         "error_24h": 0,
-        "finished_at": "2026-12-23T05:47:02Z",
+        "finished_at": "2026-12-24T05:47:04Z",
         "llm_calls": 1,
-        "model_used": "gemini-3.5-flash-lite",
-        "note": "thread=story:ch12:act2",
+        "model_used": "gemini-4-hydrogen",
+        "note": "thread=story:ch13:act3",
         "ok_24h": 1,
-        "output_tokens": 1060,
-        "prompt_tokens": 2281,
-        "run_id": "story-20261223T054518Z-c70968",
+        "output_tokens": 1947,
+        "prompt_tokens": 2252,
+        "run_id": "story-20261224T054618Z-0b961a",
         "skip_24h": 0,
-        "started_at": "2026-12-23T05:45:18Z",
+        "started_at": "2026-12-24T05:46:18Z",
         "status": "OK",
         "steps": [
           {
             "detail": "online=generativelanguage.googleapis.com:443 proxy_fb=False",
-            "duration_ms": 34,
+            "duration_ms": 19,
             "model_used": "",
             "seq": 1,
             "status": "OK",
@@ -1278,8 +1278,8 @@
             "total_tokens": 0
           },
           {
-            "detail": "ch=12:act2",
-            "duration_ms": 135,
+            "detail": "ch=13:act3",
+            "duration_ms": 139,
             "model_used": "",
             "seq": 2,
             "status": "OK",
@@ -1288,16 +1288,16 @@
           },
           {
             "detail": "",
-            "duration_ms": 92506,
-            "model_used": "gemini-3.5-flash-lite",
+            "duration_ms": 32826,
+            "model_used": "gemini-4-hydrogen",
             "seq": 3,
             "status": "OK",
             "step_name": "llm_generate",
-            "total_tokens": 3341
+            "total_tokens": 10911
           },
           {
             "detail": "0 issues",
-            "duration_ms": 188,
+            "duration_ms": 196,
             "model_used": "",
             "seq": 4,
             "status": "OK",
@@ -1305,8 +1305,8 @@
             "total_tokens": 0
           },
           {
-            "detail": "files=36",
-            "duration_ms": 3764,
+            "detail": "files=38",
+            "duration_ms": 4221,
             "model_used": "",
             "seq": 5,
             "status": "OK",
@@ -1314,8 +1314,8 @@
             "total_tokens": 0
           },
           {
-            "detail": "committed=True pushed=True files=34",
-            "duration_ms": 7356,
+            "detail": "committed=True pushed=True files=36",
+            "duration_ms": 8205,
             "model_used": "",
             "seq": 6,
             "status": "OK",
@@ -1323,8 +1323,8 @@
             "total_tokens": 0
           }
         ],
-        "target_date": "2026-12-23",
-        "total_tokens": 3341
+        "target_date": "2026-12-24",
+        "total_tokens": 10911
       },
       "vita": {
         "contour": "vita",
@@ -1478,7 +1478,7 @@
       }
     },
     "llm_calls_24h": 35,
-    "tokens_24h": 148065
+    "tokens_24h": 155635
   },
   "schema_version": 1,
   "self_control": {
@@ -1697,16 +1697,16 @@
       "url": "https://www.sok.lv/"
     },
     "story": {
-      "act": 2,
-      "date": "2026-12-23",
-      "db_episodes_deployed": 10,
-      "detail": "Ch 12/24 KDP spine (Act 2)",
-      "excerpt": "Implementing NOOP OFFLINE preflight guards, dead proxy cleanup, DuckDB WAL checkpointing, and boot reconcilers for zero-budget resilience.",
-      "items_live": 12,
+      "act": 3,
+      "date": "2026-12-24",
+      "db_episodes_deployed": 11,
+      "detail": "Ch 13/24 KDP spine (Act 3)",
+      "excerpt": "Ten specialized .sok.lv subdomains adopt a shared Obsidian and Sky visual system with lazy video facades, SVG tarot spreads, and Consent Mode v2.",
+      "items_live": 13,
       "label": "Story (FSABC Chronicle)",
-      "latest_url": "https://story.sok.lv/chapters/chapter-12/",
-      "milestone_tag": "ACT-II-SELF-HEALING",
-      "title": "Graceful Degradation When Wi-Fi Drops or Power Cuts Mid-Build",
+      "latest_url": "https://story.sok.lv/chapters/chapter-13/",
+      "milestone_tag": "ACT-III-DARK-UI",
+      "title": "One Visual Grammar Across Ten Specialized Subdomains",
       "url": "https://story.sok.lv/"
     },
     "vita": {
@@ -1723,12 +1723,12 @@
     }
   },
   "snapshot_date": "2026-12-24",
-  "snapshot_utc": "2026-12-24T04:47:45Z",
+  "snapshot_utc": "2026-12-24T05:47:06Z",
   "target_date": "2026-12-23",
   "telemetry_llm_tokens": 0,
   "topology": "1 hub (www) + 9 canonical subdomains = 10 sites",
-  "total_engine_deploys": 155,
-  "total_published_items": 544,
+  "total_engine_deploys": 156,
+  "total_published_items": 545,
   "trade": {
     "btc_price": 47143.4,
     "cash_usd": 1000.0,

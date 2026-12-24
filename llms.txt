@@ -1,6 +1,6 @@
 # sok.lv — Network Hub
 
-> Independent publishing network operated by KraSer Lab (Jūrmala, Latvia). Snapshot 2026-12-24T04:47:45Z.
+> Independent publishing network operated by KraSer Lab (Jūrmala, Latvia). Snapshot 2026-12-24T05:47:06Z.
 > 1 hub (www) + 9 canonical subdomains = 10 sites: eight topical subdomains across three Trust Zones (Languages, Science & ELI5, Daily Signals) plus Story (9th canonical subdomain, FSABC Chronicle).
 > Strict subdomain-only canon: horoscope & ephemeris live strictly on https://skychapter.sok.lv/; markets & simulated paper trading live strictly on https://papersky.sok.lv/.
 > Non-affiliation notice: sok.lv / KraSer Lab is independent and unaffiliated with SOK SIA / sokla.lv.
@@ -12,14 +12,14 @@
 - [Neural](https://neural.sok.lv/): 16 Profi-ELI5 daily AI briefings — latest (2026-12-24): One Calibration, Many Requests: Amortized Black-Box Multimodal Jailbreaking
 - [Arcana](https://arcana.sok.lv/): 15 daily 3-card Tarot spreads — latest (2026-12-24): The Workshop Floor: From Cleared Air to Tangible Foundations
 - [LV Story](https://lv.sok.lv/): Chapter 15 (A1) — living Latvian course anchored on BE850: Nodaļa 15: Dzīvā latviešu valoda — Chapter 15: Living Latvian Story (https://lv.sok.lv/chapters/chapter-15/)
-- [Story (Minimal Budget, Ten Sites)](https://story.sok.lv/): Chapter 12/24 (Act 2) — 9th canonical subdomain, FSABC chronicle & KDP spine: Graceful Degradation When Wi-Fi Drops or Power Cuts Mid-Build (https://story.sok.lv/chapters/chapter-12/)
+- [Story (Minimal Budget, Ten Sites)](https://story.sok.lv/): Chapter 13/24 (Act 3) — 9th canonical subdomain, FSABC chronicle & KDP spine: One Visual Grammar Across Ten Specialized Subdomains (https://story.sok.lv/chapters/chapter-13/)
 - [Sky Chapter](https://skychapter.sok.lv/): 31 canonical daily computed-ephemeris horoscope chapters — latest (2026-12-24): Sky Chapter · The Full Beam of Equilibrium
 - [Vita](https://vita.sok.lv/): 24 evidence-led micronutrient notes — latest (2026-12-24): Choline — The cellular architect of membranes and chemical messengers
 - [Paper Sky](https://papersky.sok.lv/): 27 canonical market chapters & simulated paper-trading journal — latest (2026-12-24): Chapter 27: Macro Tightening Meets Technical Equilibrium in Simulated Paper Book (equity $1000.00)
 
 ## Hub Pages
 
-- [Home](https://www.sok.lv/): Open Knowledge Network Hub (544 items across 1 hub + 9 canonical subdomains)
+- [Home](https://www.sok.lv/): Open Knowledge Network Hub (545 items across 1 hub + 9 canonical subdomains)
 - [Live Network Telemetry ($0.00 infra)](https://www.sok.lv/live/)
 - [Subdomain Directory & Archives](https://www.sok.lv/archive/)
 - [About & Methodology](https://www.sok.lv/about/) | [Contact](https://www.sok.lv/contact/) | [Privacy](https://www.sok.lv/privacy/)
