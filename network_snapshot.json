@@ -330,7 +330,7 @@
     "lab_decisive_target": 12,
     "lab_hit": 181,
     "lab_miss": 92,
-    "lab_next_window_summary": "4H in 0.4h (1 slot)",
+    "lab_next_window_summary": "4H in 0.0h (1 slot)",
     "lab_noise": 131,
     "lab_pending": 247,
     "lab_status": "ADJUSTED",
@@ -454,23 +454,23 @@
     "contours": {
       "analytics-sync": {
         "contour": "analytics-sync",
-        "duration_ms": 4163,
+        "duration_ms": 5823,
         "error_24h": 0,
-        "finished_at": "2026-12-24T10:41:39Z",
+        "finished_at": "2026-12-24T15:14:22Z",
         "llm_calls": 0,
         "model_used": "",
-        "note": "mirror=2db595440b11",
-        "ok_24h": 8,
+        "note": "mirror=d5a6e9b1b9fe",
+        "ok_24h": 9,
         "output_tokens": 0,
         "prompt_tokens": 0,
-        "run_id": "analytics-sync-20261224T104135Z-6df639",
+        "run_id": "analytics-sync-20261224T151416Z-be9a49",
         "skip_24h": 0,
-        "started_at": "2026-12-24T10:41:35Z",
+        "started_at": "2026-12-24T15:14:16Z",
         "status": "OK",
         "steps": [
           {
-            "detail": "sha=2db595440b11 ready=0 git=committed_and_pushed",
-            "duration_ms": 4089,
+            "detail": "sha=d5a6e9b1b9fe ready=0 git=committed_and_pushed",
+            "duration_ms": 5749,
             "model_used": "",
             "seq": 1,
             "status": "OK",
@@ -483,23 +483,23 @@
       },
       "arcana": {
         "contour": "arcana",
-        "duration_ms": 12256,
+        "duration_ms": 11828,
         "error_24h": 0,
-        "finished_at": "2026-12-24T15:12:14Z",
+        "finished_at": "2026-12-24T15:33:22Z",
         "llm_calls": 0,
         "model_used": "rebuild-only",
         "note": "thread=arcana:52-66-70",
-        "ok_24h": 2,
+        "ok_24h": 3,
         "output_tokens": 0,
         "prompt_tokens": 0,
-        "run_id": "arcana-20261224T151202Z-df8cdd",
+        "run_id": "arcana-20261224T153310Z-109358",
         "skip_24h": 0,
-        "started_at": "2026-12-24T15:12:02Z",
+        "started_at": "2026-12-24T15:33:10Z",
         "status": "OK",
         "steps": [
           {
             "detail": "online=github.com:443 proxy_fb=False",
-            "duration_ms": 41,
+            "duration_ms": 42,
             "model_used": "",
             "seq": 1,
             "status": "OK",
@@ -526,7 +526,7 @@
           },
           {
             "detail": "0 issues",
-            "duration_ms": 284,
+            "duration_ms": 285,
             "model_used": "",
             "seq": 4,
             "status": "OK",
@@ -534,8 +534,8 @@
             "total_tokens": 0
           },
           {
-            "detail": "files=41",
-            "duration_ms": 4419,
+            "detail": "files=46",
+            "duration_ms": 4360,
             "model_used": "",
             "seq": 5,
             "status": "OK",
@@ -543,8 +543,8 @@
             "total_tokens": 0
           },
           {
-            "detail": "committed=True pushed=True files=39",
-            "duration_ms": 7450,
+            "detail": "committed=True pushed=True files=44",
+            "duration_ms": 7081,
             "model_used": "",
             "seq": 6,
             "status": "OK",
@@ -800,7 +800,7 @@
         "output_tokens": 0,
         "prompt_tokens": 0,
         "run_id": "eli5-20261224T151134Z-fe5b06",
-        "skip_24h": 5,
+        "skip_24h": 4,
         "started_at": "2026-12-24T15:11:34Z",
         "status": "OK",
         "steps": [
@@ -864,23 +864,23 @@
       },
       "lv": {
         "contour": "lv",
-        "duration_ms": 14339,
+        "duration_ms": 14395,
         "error_24h": 0,
-        "finished_at": "2026-12-24T15:12:29Z",
+        "finished_at": "2026-12-24T15:33:36Z",
         "llm_calls": 0,
         "model_used": "rebuild-only",
         "note": "thread=lv:ch15:A1",
-        "ok_24h": 2,
+        "ok_24h": 3,
         "output_tokens": 0,
         "prompt_tokens": 0,
-        "run_id": "lv-20261224T151215Z-6d15e8",
+        "run_id": "lv-20261224T153322Z-67a0f9",
         "skip_24h": 0,
-        "started_at": "2026-12-24T15:12:15Z",
+        "started_at": "2026-12-24T15:33:22Z",
         "status": "OK",
         "steps": [
           {
             "detail": "online=github.com:443 proxy_fb=False",
-            "duration_ms": 41,
+            "duration_ms": 45,
             "model_used": "",
             "seq": 1,
             "status": "OK",
@@ -889,7 +889,7 @@
           },
           {
             "detail": "reused chapter-15.md",
-            "duration_ms": 171,
+            "duration_ms": 192,
             "model_used": "",
             "seq": 2,
             "status": "SKIP",
@@ -907,7 +907,7 @@
           },
           {
             "detail": "0 issues",
-            "duration_ms": 203,
+            "duration_ms": 202,
             "model_used": "",
             "seq": 4,
             "status": "OK",
@@ -915,8 +915,8 @@
             "total_tokens": 0
           },
           {
-            "detail": "files=41",
-            "duration_ms": 5434,
+            "detail": "files=46",
+            "duration_ms": 5458,
             "model_used": "",
             "seq": 5,
             "status": "OK",
@@ -924,8 +924,8 @@
             "total_tokens": 0
           },
           {
-            "detail": "committed=True pushed=True files=39",
-            "duration_ms": 8436,
+            "detail": "committed=True pushed=True files=44",
+            "duration_ms": 8446,
             "model_used": "",
             "seq": 6,
             "status": "OK",
@@ -938,23 +938,23 @@
       },
       "neural": {
         "contour": "neural",
-        "duration_ms": 10514,
+        "duration_ms": 10149,
         "error_24h": 0,
-        "finished_at": "2026-12-24T15:12:02Z",
+        "finished_at": "2026-12-24T15:33:09Z",
         "llm_calls": 0,
         "model_used": "rebuild-only",
         "note": "thread=neural:hf:2612.30987",
-        "ok_24h": 2,
+        "ok_24h": 3,
         "output_tokens": 0,
         "prompt_tokens": 0,
-        "run_id": "neural-20261224T151151Z-81d4fc",
+        "run_id": "neural-20261224T153259Z-a132df",
         "skip_24h": 0,
-        "started_at": "2026-12-24T15:11:51Z",
+        "started_at": "2026-12-24T15:32:59Z",
         "status": "OK",
         "steps": [
           {
             "detail": "online=github.com:443 proxy_fb=False",
-            "duration_ms": 41,
+            "duration_ms": 42,
             "model_used": "",
             "seq": 1,
             "status": "OK",
@@ -981,7 +981,7 @@
           },
           {
             "detail": "0 issues",
-            "duration_ms": 215,
+            "duration_ms": 211,
             "model_used": "",
             "seq": 4,
             "status": "OK",
@@ -989,8 +989,8 @@
             "total_tokens": 0
           },
           {
-            "detail": "files=44",
-            "duration_ms": 3571,
+            "detail": "files=49",
+            "duration_ms": 3425,
             "model_used": "",
             "seq": 5,
             "status": "OK",
@@ -998,8 +998,8 @@
             "total_tokens": 0
           },
           {
-            "detail": "committed=True pushed=True files=42",
-            "duration_ms": 6607,
+            "detail": "committed=True pushed=True files=47",
+            "duration_ms": 6390,
             "model_used": "",
             "seq": 6,
             "status": "OK",
@@ -1216,23 +1216,23 @@
       },
       "soklv": {
         "contour": "soklv",
-        "duration_ms": 8528,
+        "duration_ms": 5091,
         "error_24h": 0,
-        "finished_at": "2026-12-24T12:46:26Z",
-        "llm_calls": 1,
-        "model_used": "gemini-3.5-flash-lite",
+        "finished_at": "2026-12-24T15:12:47Z",
+        "llm_calls": 0,
+        "model_used": "rebuild-only",
         "note": "thread=soklv:2026-12-24:ch114",
-        "ok_24h": 11,
-        "output_tokens": 835,
-        "prompt_tokens": 1644,
-        "run_id": "soklv-20261224T124618Z-e50bc5",
+        "ok_24h": 12,
+        "output_tokens": 0,
+        "prompt_tokens": 0,
+        "run_id": "soklv-20261224T151241Z-6eca79",
         "skip_24h": 0,
-        "started_at": "2026-12-24T12:46:18Z",
+        "started_at": "2026-12-24T15:12:41Z",
         "status": "OK",
         "steps": [
           {
-            "detail": "online=generativelanguage.googleapis.com:443 proxy_fb=False",
-            "duration_ms": 26,
+            "detail": "online=github.com:443 proxy_fb=False",
+            "duration_ms": 41,
             "model_used": "",
             "seq": 1,
             "status": "OK",
@@ -1241,7 +1241,7 @@
           },
           {
             "detail": "be850=ch114",
-            "duration_ms": 2103,
+            "duration_ms": 1894,
             "model_used": "",
             "seq": 2,
             "status": "OK",
@@ -1249,17 +1249,17 @@
             "total_tokens": 0
           },
           {
-            "detail": "",
-            "duration_ms": 3201,
-            "model_used": "gemini-3.5-flash-lite",
+            "detail": "reused 2026-12-24.md",
+            "duration_ms": 0,
+            "model_used": "rebuild-only",
             "seq": 3,
-            "status": "OK",
+            "status": "SKIP",
             "step_name": "llm_generate",
-            "total_tokens": 2479
+            "total_tokens": 0
           },
           {
             "detail": "0 issues",
-            "duration_ms": 36,
+            "duration_ms": 45,
             "model_used": "",
             "seq": 4,
             "status": "OK",
@@ -1267,8 +1267,8 @@
             "total_tokens": 0
           },
           {
-            "detail": "files=19",
-            "duration_ms": 68,
+            "detail": "files=20",
+            "duration_ms": 71,
             "model_used": "",
             "seq": 5,
             "status": "OK",
@@ -1276,8 +1276,8 @@
             "total_tokens": 0
           },
           {
-            "detail": "committed=True pushed=True files=12",
-            "duration_ms": 3041,
+            "detail": "committed=True pushed=True files=13",
+            "duration_ms": 2985,
             "model_used": "",
             "seq": 6,
             "status": "OK",
@@ -1286,22 +1286,22 @@
           }
         ],
         "target_date": "2026-12-24",
-        "total_tokens": 2479
+        "total_tokens": 0
       },
       "story": {
         "contour": "story",
-        "duration_ms": 11637,
+        "duration_ms": 11600,
         "error_24h": 0,
-        "finished_at": "2026-12-24T15:12:41Z",
+        "finished_at": "2026-12-24T15:33:48Z",
         "llm_calls": 0,
         "model_used": "rebuild-only",
         "note": "thread=story:ch13:act3",
-        "ok_24h": 3,
+        "ok_24h": 4,
         "output_tokens": 0,
         "prompt_tokens": 0,
-        "run_id": "story-20261224T151229Z-e5bcee",
+        "run_id": "story-20261224T153337Z-a183cf",
         "skip_24h": 0,
-        "started_at": "2026-12-24T15:12:29Z",
+        "started_at": "2026-12-24T15:33:37Z",
         "status": "OK",
         "steps": [
           {
@@ -1315,7 +1315,7 @@
           },
           {
             "detail": "reused chapter-13.md",
-            "duration_ms": 131,
+            "duration_ms": 123,
             "model_used": "",
             "seq": 2,
             "status": "SKIP",
@@ -1333,7 +1333,7 @@
           },
           {
             "detail": "0 issues",
-            "duration_ms": 212,
+            "duration_ms": 199,
             "model_used": "",
             "seq": 4,
             "status": "OK",
@@ -1341,8 +1341,8 @@
             "total_tokens": 0
           },
           {
-            "detail": "files=38",
-            "duration_ms": 4227,
+            "detail": "files=43",
+            "duration_ms": 4154,
             "model_used": "",
             "seq": 5,
             "status": "OK",
@@ -1350,8 +1350,8 @@
             "total_tokens": 0
           },
           {
-            "detail": "committed=True pushed=True files=36",
-            "duration_ms": 6968,
+            "detail": "committed=True pushed=True files=41",
+            "duration_ms": 7028,
             "model_used": "",
             "seq": 6,
             "status": "OK",
@@ -1759,7 +1759,7 @@
     }
   },
   "snapshot_date": "2026-12-24",
-  "snapshot_utc": "2026-12-24T15:12:43Z",
+  "snapshot_utc": "2026-12-24T15:33:51Z",
   "target_date": "2026-12-24",
   "telemetry_llm_tokens": 0,
   "topology": "1 hub (www) + 9 canonical subdomains = 10 sites",
