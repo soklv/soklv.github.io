@@ -25,13 +25,13 @@
         "aio_state": "ACTIVE",
         "contour": "be850",
         "fresh": true,
-        "is": "SKIP · 113/850 tracked (11 engine)",
+        "is": "OK · 114/850 tracked (12 engine)",
         "kind": "domain",
-        "today": "2026-12-23",
+        "today": "2026-12-24",
         "tomorrow": "Next 850-word chapter + Vol.II Short",
-        "was": "prior=ERROR (2026-12-23)",
+        "was": "prior=SKIP (2026-12-23)",
         "will_be": "Next 850-word chapter + Vol.II Short",
-        "yesterday": "2026-12-22"
+        "yesterday": "2026-12-23"
       },
       {
         "aio_state": "ACTIVE",
@@ -137,7 +137,7 @@
         "kind": "domain",
         "today": "2026-12-23",
         "tomorrow": "Daily 10-domain hub & /live/ digest",
-        "was": "prior=OK (2026-12-24)",
+        "was": "prior=OK (2026-12-23)",
         "will_be": "Daily 10-domain hub & /live/ digest",
         "yesterday": "2026-12-22"
       },
@@ -275,7 +275,7 @@
     "backup_verifier_active": 1,
     "broken_prod_deploys": 0,
     "eli5_quarantined_videos": 185,
-    "failed_sok_units": 1,
+    "failed_sok_units": 0,
     "latest_backup_file": "sok-db-2026-12-23.tar.zst",
     "risk_engine_active": 1,
     "site_validators_active": 10,
@@ -304,7 +304,7 @@
     },
     "domains_fresh": 10,
     "domains_total": 10,
-    "failed_sok_units": 1,
+    "failed_sok_units": 0,
     "horizon_scores": {
       "24h": {
         "hit": 73,
@@ -330,7 +330,7 @@
     "lab_decisive_target": 12,
     "lab_hit": 169,
     "lab_miss": 86,
-    "lab_next_window_summary": "4H in 1.8h (1 slot)",
+    "lab_next_window_summary": "4H in 1.1h (1 slot)",
     "lab_noise": 113,
     "lab_pending": 229,
     "lab_status": "ADJUSTED",
@@ -622,23 +622,23 @@
       },
       "be850": {
         "contour": "be850",
-        "duration_ms": 111977,
+        "duration_ms": 19522,
         "error_24h": 2,
-        "finished_at": "2026-12-23T21:28:38Z",
-        "llm_calls": 6,
-        "model_used": "gemini-3.5-flash-lite",
-        "note": "Validation gate failed before staging/deploy (no files or staged DB rows written): SPIRAL OOV words beyond #114 (1 occurrences): during",
-        "ok_24h": 2,
-        "output_tokens": 6111,
-        "prompt_tokens": 22843,
-        "run_id": "be850-20261223T212646Z-fcde14",
+        "finished_at": "2026-12-24T02:27:07Z",
+        "llm_calls": 1,
+        "model_used": "gemini-4-hydrogen",
+        "note": "thread=be850:ch114:argument",
+        "ok_24h": 3,
+        "output_tokens": 1064,
+        "prompt_tokens": 3943,
+        "run_id": "be850-20261224T022647Z-ce0be0",
         "skip_24h": 0,
-        "started_at": "2026-12-23T21:26:46Z",
-        "status": "ERROR",
+        "started_at": "2026-12-24T02:26:47Z",
+        "status": "OK",
         "steps": [
           {
             "detail": "online=generativelanguage.googleapis.com:443 proxy_fb=False",
-            "duration_ms": 28,
+            "duration_ms": 36,
             "model_used": "",
             "seq": 1,
             "status": "OK",
@@ -647,7 +647,7 @@
           },
           {
             "detail": "ch=114:argument",
-            "duration_ms": 164,
+            "duration_ms": 182,
             "model_used": "",
             "seq": 2,
             "status": "OK",
@@ -656,25 +656,43 @@
           },
           {
             "detail": "",
-            "duration_ms": 111730,
-            "model_used": "gemini-3.5-flash-lite",
+            "duration_ms": 13230,
+            "model_used": "gemini-4-hydrogen",
             "seq": 3,
             "status": "OK",
             "step_name": "llm_generate",
-            "total_tokens": 28954
+            "total_tokens": 7941
           },
           {
-            "detail": "SPIRAL OOV words beyond #114 (1 occurrences): during",
+            "detail": "0 issues",
             "duration_ms": 0,
             "model_used": "",
             "seq": 4,
-            "status": "WARN",
+            "status": "OK",
             "step_name": "validate_seo_gate",
+            "total_tokens": 0
+          },
+          {
+            "detail": "files=3",
+            "duration_ms": 1442,
+            "model_used": "",
+            "seq": 5,
+            "status": "OK",
+            "step_name": "build_artifacts",
+            "total_tokens": 0
+          },
+          {
+            "detail": "committed=True pushed=True files=5",
+            "duration_ms": 4579,
+            "model_used": "",
+            "seq": 6,
+            "status": "OK",
+            "step_name": "git_publish",
             "total_tokens": 0
           }
         ],
-        "target_date": "2026-12-23",
-        "total_tokens": 28954
+        "target_date": "2026-12-24",
+        "total_tokens": 7941
       },
       "be850-legacy": {
         "contour": "be850-legacy",
@@ -688,7 +706,7 @@
         "output_tokens": 0,
         "prompt_tokens": 0,
         "run_id": "be850-legacy-20261223T222534Z-a00e0a",
-        "skip_24h": 5,
+        "skip_24h": 4,
         "started_at": "2026-12-23T22:25:34Z",
         "status": "SKIP",
         "steps": [
@@ -1162,23 +1180,23 @@
       },
       "soklv": {
         "contour": "soklv",
-        "duration_ms": 5693,
+        "duration_ms": 5006,
         "error_24h": 0,
-        "finished_at": "2026-12-24T00:45:50Z",
+        "finished_at": "2026-12-24T01:45:36Z",
         "llm_calls": 0,
         "model_used": "rebuild-only",
         "note": "thread=soklv:2026-12-23:ch113",
         "ok_24h": 11,
         "output_tokens": 0,
         "prompt_tokens": 0,
-        "run_id": "soklv-20261224T004544Z-e783cb",
+        "run_id": "soklv-20261224T014531Z-4412fb",
         "skip_24h": 0,
-        "started_at": "2026-12-24T00:45:44Z",
+        "started_at": "2026-12-24T01:45:31Z",
         "status": "OK",
         "steps": [
           {
             "detail": "online=github.com:443 proxy_fb=False",
-            "duration_ms": 42,
+            "duration_ms": 43,
             "model_used": "",
             "seq": 1,
             "status": "OK",
@@ -1187,7 +1205,7 @@
           },
           {
             "detail": "be850=ch113",
-            "duration_ms": 1946,
+            "duration_ms": 1917,
             "model_used": "",
             "seq": 2,
             "status": "OK",
@@ -1205,7 +1223,7 @@
           },
           {
             "detail": "0 issues",
-            "duration_ms": 40,
+            "duration_ms": 38,
             "model_used": "",
             "seq": 4,
             "status": "OK",
@@ -1223,7 +1241,7 @@
           },
           {
             "detail": "committed=True pushed=True files=12",
-            "duration_ms": 3549,
+            "duration_ms": 2892,
             "model_used": "",
             "seq": 6,
             "status": "OK",
@@ -1316,7 +1334,7 @@
         "llm_calls": 1,
         "model_used": "gemini-3.5-flash-lite",
         "note": "thread=vitamin:choline",
-        "ok_24h": 2,
+        "ok_24h": 1,
         "output_tokens": 1436,
         "prompt_tokens": 1681,
         "run_id": "vita-20261224T014518Z-f2d300",
@@ -1460,7 +1478,7 @@
       }
     },
     "llm_calls_24h": 35,
-    "tokens_24h": 143713
+    "tokens_24h": 148518
   },
   "schema_version": 1,
   "self_control": {
@@ -1590,19 +1608,19 @@
       "url": "https://arcana.sok.lv/"
     },
     "be850": {
-      "date": "2026-12-23",
-      "db_episodes_deployed": 11,
-      "detail": "Ch 113/850 (approval) + 509 Vol.II",
-      "excerpt": "the go of me came to a keep where every approval was put down in the account, though no approval was ever kept for the all who were there. the see of me saw a little through the…",
-      "items_live": 113,
+      "date": "2026-12-24",
+      "db_episodes_deployed": 12,
+      "detail": "Ch 114/850 (argument) + 509 Vol.II",
+      "excerpt": "the go of me came to a keep where every argument was put down in the account, though no argument was ever kept for the all who were there. the see of me saw a little through the…",
+      "items_live": 114,
       "label": "Book850",
-      "latest_url": "https://be850.sok.lv/approval/",
-      "progress_pct": 13.29,
+      "latest_url": "https://be850.sok.lv/argument/",
+      "progress_pct": 13.41,
       "target_total": 850,
-      "title": "Approval",
+      "title": "Argument",
       "url": "https://be850.sok.lv/",
       "volume2_items": 509,
-      "word": "approval"
+      "word": "argument"
     },
     "eli5": {
       "date": "2026-12-24",
@@ -1705,12 +1723,12 @@
     }
   },
   "snapshot_date": "2026-12-24",
-  "snapshot_utc": "2026-12-24T01:45:33Z",
+  "snapshot_utc": "2026-12-24T02:27:09Z",
   "target_date": "2026-12-23",
   "telemetry_llm_tokens": 0,
   "topology": "1 hub (www) + 9 canonical subdomains = 10 sites",
-  "total_engine_deploys": 151,
-  "total_published_items": 540,
+  "total_engine_deploys": 152,
+  "total_published_items": 541,
   "trade": {
     "btc_price": 47088.3,
     "cash_usd": 1000.0,
