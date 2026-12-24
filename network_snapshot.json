@@ -85,13 +85,13 @@
         "aio_state": "ACTIVE",
         "contour": "neural",
         "fresh": true,
-        "is": "OK · 15 deployed",
+        "is": "OK · 16 deployed",
         "kind": "domain",
-        "today": "2026-12-23",
+        "today": "2026-12-24",
         "tomorrow": "Daily HF/arXiv Profi-ELI5 briefing",
-        "was": "prior=OK (2026-12-22)",
+        "was": "prior=OK (2026-12-23)",
         "will_be": "Daily HF/arXiv Profi-ELI5 briefing",
-        "yesterday": "2026-12-22"
+        "yesterday": "2026-12-23"
       },
       {
         "aio_state": "ACTIVE",
@@ -330,7 +330,7 @@
     "lab_decisive_target": 12,
     "lab_hit": 169,
     "lab_miss": 86,
-    "lab_next_window_summary": "4H in 1.1h (1 slot)",
+    "lab_next_window_summary": "4H in 0.8h (1 slot)",
     "lab_noise": 113,
     "lab_pending": 229,
     "lab_status": "ADJUSTED",
@@ -902,23 +902,23 @@
       },
       "neural": {
         "contour": "neural",
-        "duration_ms": 17905,
+        "duration_ms": 16675,
         "error_24h": 0,
-        "finished_at": "2026-12-23T02:46:36Z",
+        "finished_at": "2026-12-24T02:46:21Z",
         "llm_calls": 1,
         "model_used": "gemini-3.5-flash-lite",
-        "note": "thread=neural:hf:2612.35527",
+        "note": "thread=neural:hf:2612.30987",
         "ok_24h": 1,
-        "output_tokens": 1154,
-        "prompt_tokens": 1833,
-        "run_id": "neural-20261223T024618Z-d75f92",
+        "output_tokens": 1112,
+        "prompt_tokens": 1723,
+        "run_id": "neural-20261224T024604Z-51c828",
         "skip_24h": 0,
-        "started_at": "2026-12-23T02:46:18Z",
+        "started_at": "2026-12-24T02:46:04Z",
         "status": "OK",
         "steps": [
           {
             "detail": "online=generativelanguage.googleapis.com:443 proxy_fb=False",
-            "duration_ms": 22,
+            "duration_ms": 33,
             "model_used": "",
             "seq": 1,
             "status": "OK",
@@ -926,8 +926,8 @@
             "total_tokens": 0
           },
           {
-            "detail": "topic=hf:2612.35527",
-            "duration_ms": 906,
+            "detail": "topic=hf:2612.30987",
+            "duration_ms": 913,
             "model_used": "",
             "seq": 2,
             "status": "OK",
@@ -936,12 +936,12 @@
           },
           {
             "detail": "",
-            "duration_ms": 6701,
+            "duration_ms": 4950,
             "model_used": "gemini-3.5-flash-lite",
             "seq": 3,
             "status": "OK",
             "step_name": "llm_generate",
-            "total_tokens": 2987
+            "total_tokens": 2835
           },
           {
             "detail": "0 issues",
@@ -953,8 +953,8 @@
             "total_tokens": 0
           },
           {
-            "detail": "files=42",
-            "duration_ms": 3108,
+            "detail": "files=44",
+            "duration_ms": 3378,
             "model_used": "",
             "seq": 5,
             "status": "OK",
@@ -962,8 +962,8 @@
             "total_tokens": 0
           },
           {
-            "detail": "committed=True pushed=True files=40",
-            "duration_ms": 6924,
+            "detail": "committed=True pushed=True files=42",
+            "duration_ms": 7154,
             "model_used": "",
             "seq": 6,
             "status": "OK",
@@ -971,8 +971,8 @@
             "total_tokens": 0
           }
         ],
-        "target_date": "2026-12-23",
-        "total_tokens": 2987
+        "target_date": "2026-12-24",
+        "total_tokens": 2835
       },
       "paper-sky": {
         "contour": "paper-sky",
@@ -1180,23 +1180,23 @@
       },
       "soklv": {
         "contour": "soklv",
-        "duration_ms": 5006,
+        "duration_ms": 5319,
         "error_24h": 0,
-        "finished_at": "2026-12-24T01:45:36Z",
+        "finished_at": "2026-12-24T02:27:12Z",
         "llm_calls": 0,
         "model_used": "rebuild-only",
-        "note": "thread=soklv:2026-12-23:ch113",
-        "ok_24h": 11,
+        "note": "thread=soklv:2026-12-23:ch114",
+        "ok_24h": 12,
         "output_tokens": 0,
         "prompt_tokens": 0,
-        "run_id": "soklv-20261224T014531Z-4412fb",
+        "run_id": "soklv-20261224T022707Z-723458",
         "skip_24h": 0,
-        "started_at": "2026-12-24T01:45:31Z",
+        "started_at": "2026-12-24T02:27:07Z",
         "status": "OK",
         "steps": [
           {
             "detail": "online=github.com:443 proxy_fb=False",
-            "duration_ms": 43,
+            "duration_ms": 41,
             "model_used": "",
             "seq": 1,
             "status": "OK",
@@ -1204,8 +1204,8 @@
             "total_tokens": 0
           },
           {
-            "detail": "be850=ch113",
-            "duration_ms": 1917,
+            "detail": "be850=ch114",
+            "duration_ms": 2094,
             "model_used": "",
             "seq": 2,
             "status": "OK",
@@ -1223,7 +1223,7 @@
           },
           {
             "detail": "0 issues",
-            "duration_ms": 38,
+            "duration_ms": 40,
             "model_used": "",
             "seq": 4,
             "status": "OK",
@@ -1232,7 +1232,7 @@
           },
           {
             "detail": "files=19",
-            "duration_ms": 64,
+            "duration_ms": 63,
             "model_used": "",
             "seq": 5,
             "status": "OK",
@@ -1241,7 +1241,7 @@
           },
           {
             "detail": "committed=True pushed=True files=12",
-            "duration_ms": 2892,
+            "duration_ms": 3029,
             "model_used": "",
             "seq": 6,
             "status": "OK",
@@ -1478,7 +1478,7 @@
       }
     },
     "llm_calls_24h": 35,
-    "tokens_24h": 148518
+    "tokens_24h": 148366
   },
   "schema_version": 1,
   "self_control": {
@@ -1650,14 +1650,14 @@
       "url": "https://lv.sok.lv/"
     },
     "neural": {
-      "date": "2026-12-23",
-      "db_episodes_deployed": 15,
-      "detail": "15 AI briefings (2026-12-23)",
-      "excerpt": "StrideKV eliminates KV retrieval bottlenecks in batched long-context decoding by decoupling updates.",
-      "items_live": 15,
+      "date": "2026-12-24",
+      "db_episodes_deployed": 16,
+      "detail": "16 AI briefings (2026-12-24)",
+      "excerpt": "UniCal maps heterogeneous surrogate refusal structures into shared cross-model refusal coordinates for amortized multimodal jailbreaking.",
+      "items_live": 16,
       "label": "Neural",
-      "latest_url": "https://neural.sok.lv/episodes/2026-12-23/",
-      "title": "StrideKV: Accelerating Batched Long-Context LLM Decoding via Periodic Reuse",
+      "latest_url": "https://neural.sok.lv/episodes/2026-12-24/",
+      "title": "One Calibration, Many Requests: Amortized Black-Box Multimodal Jailbreaking",
       "url": "https://neural.sok.lv/"
     },
     "papersky": {
@@ -1723,12 +1723,12 @@
     }
   },
   "snapshot_date": "2026-12-24",
-  "snapshot_utc": "2026-12-24T02:27:09Z",
+  "snapshot_utc": "2026-12-24T02:46:23Z",
   "target_date": "2026-12-23",
   "telemetry_llm_tokens": 0,
   "topology": "1 hub (www) + 9 canonical subdomains = 10 sites",
-  "total_engine_deploys": 152,
-  "total_published_items": 541,
+  "total_engine_deploys": 153,
+  "total_published_items": 542,
   "trade": {
     "btc_price": 47088.3,
     "cash_usd": 1000.0,
