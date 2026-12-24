@@ -61,13 +61,13 @@
         "aio_state": "ACTIVE",
         "contour": "vita",
         "fresh": true,
-        "is": "OK · 23 notes (18 engine)",
+        "is": "OK · 24 notes (19 engine)",
         "kind": "domain",
-        "today": "2026-12-23",
+        "today": "2026-12-24",
         "tomorrow": "Weekly NIH ODS / EFSA micronutrient brief",
-        "was": "prior=OK (2026-12-22)",
+        "was": "prior=OK (2026-12-23)",
         "will_be": "Weekly NIH ODS / EFSA micronutrient brief",
-        "yesterday": "2026-12-22"
+        "yesterday": "2026-12-23"
       },
       {
         "aio_state": "ACTIVE",
@@ -137,7 +137,7 @@
         "kind": "domain",
         "today": "2026-12-23",
         "tomorrow": "Daily 10-domain hub & /live/ digest",
-        "was": "prior=OK (2026-12-23)",
+        "was": "prior=OK (2026-12-24)",
         "will_be": "Daily 10-domain hub & /live/ digest",
         "yesterday": "2026-12-22"
       },
@@ -330,7 +330,7 @@
     "lab_decisive_target": 12,
     "lab_hit": 169,
     "lab_miss": 86,
-    "lab_next_window_summary": "4H in 2.8h (1 slot)",
+    "lab_next_window_summary": "4H in 1.8h (1 slot)",
     "lab_noise": 113,
     "lab_pending": 229,
     "lab_status": "ADJUSTED",
@@ -623,7 +623,7 @@
       "be850": {
         "contour": "be850",
         "duration_ms": 111977,
-        "error_24h": 3,
+        "error_24h": 2,
         "finished_at": "2026-12-23T21:28:38Z",
         "llm_calls": 6,
         "model_used": "gemini-3.5-flash-lite",
@@ -772,23 +772,23 @@
       },
       "eli5": {
         "contour": "eli5",
-        "duration_ms": 28682,
+        "duration_ms": 29838,
         "error_24h": 0,
-        "finished_at": "2026-12-23T20:32:17Z",
+        "finished_at": "2026-12-24T01:32:19Z",
         "llm_calls": 0,
         "model_used": "",
         "note": "No ELI5 queue candidate passed Gate-3 verification: eA8Xruf9dBw:duplicate_wiki_topic:molotov-ribbentrop-pact-explained; s313pyFOp_E:duplicate_wiki_topic:yalta-split-of-europe; -dpKgh1DOOA:duplicate_wiki_topic:3-ancient-ingredients-inside-every-european; DpoQf2nFmgQ:duplicate_wiki_topic:from-freezing-stone-age-camps-bronze; _n8Sm_QqKhM:duplicate_wiki_topic:europe-went-from-empty-beaches-eu",
         "ok_24h": 0,
         "output_tokens": 0,
         "prompt_tokens": 0,
-        "run_id": "eli5-20261223T203148Z-7083aa",
-        "skip_24h": 4,
-        "started_at": "2026-12-23T20:31:48Z",
+        "run_id": "eli5-20261224T013149Z-b159c9",
+        "skip_24h": 5,
+        "started_at": "2026-12-24T01:31:49Z",
         "status": "SKIP",
         "steps": [
           {
             "detail": "online=generativelanguage.googleapis.com:443 proxy_fb=False",
-            "duration_ms": 29,
+            "duration_ms": 20,
             "model_used": "",
             "seq": 1,
             "status": "OK",
@@ -797,7 +797,7 @@
           },
           {
             "detail": "No ELI5 queue candidate passed Gate-3 verification: eA8Xruf9dBw:duplicate_wiki_topic:molotov-ribbentrop-pact-explained; s313pyFOp_E:duplicate_wiki_topic:yalta-split-of-europe; -dpKgh1DOOA:duplicate_wiki_topic:3-ancient-ingredients-inside-every-european; DpoQf2nFmgQ:duplicate_wiki_topic:from-freezing",
-            "duration_ms": 28603,
+            "duration_ms": 29767,
             "model_used": "",
             "seq": 2,
             "status": "ERROR",
@@ -805,7 +805,7 @@
             "total_tokens": 0
           }
         ],
-        "target_date": "2026-12-23",
+        "target_date": "2026-12-24",
         "total_tokens": 0
       },
       "lv": {
@@ -1162,23 +1162,23 @@
       },
       "soklv": {
         "contour": "soklv",
-        "duration_ms": 5456,
+        "duration_ms": 5693,
         "error_24h": 0,
-        "finished_at": "2026-12-23T16:28:16Z",
+        "finished_at": "2026-12-24T00:45:50Z",
         "llm_calls": 0,
         "model_used": "rebuild-only",
         "note": "thread=soklv:2026-12-23:ch113",
-        "ok_24h": 10,
+        "ok_24h": 11,
         "output_tokens": 0,
         "prompt_tokens": 0,
-        "run_id": "soklv-20261223T162811Z-919f8a",
+        "run_id": "soklv-20261224T004544Z-e783cb",
         "skip_24h": 0,
-        "started_at": "2026-12-23T16:28:11Z",
+        "started_at": "2026-12-24T00:45:44Z",
         "status": "OK",
         "steps": [
           {
             "detail": "online=github.com:443 proxy_fb=False",
-            "duration_ms": 44,
+            "duration_ms": 42,
             "model_used": "",
             "seq": 1,
             "status": "OK",
@@ -1187,7 +1187,7 @@
           },
           {
             "detail": "be850=ch113",
-            "duration_ms": 1892,
+            "duration_ms": 1946,
             "model_used": "",
             "seq": 2,
             "status": "OK",
@@ -1205,7 +1205,7 @@
           },
           {
             "detail": "0 issues",
-            "duration_ms": 38,
+            "duration_ms": 40,
             "model_used": "",
             "seq": 4,
             "status": "OK",
@@ -1214,7 +1214,7 @@
           },
           {
             "detail": "files=19",
-            "duration_ms": 67,
+            "duration_ms": 64,
             "model_used": "",
             "seq": 5,
             "status": "OK",
@@ -1223,7 +1223,7 @@
           },
           {
             "detail": "committed=True pushed=True files=12",
-            "duration_ms": 3364,
+            "duration_ms": 3549,
             "model_used": "",
             "seq": 6,
             "status": "OK",
@@ -1310,23 +1310,23 @@
       },
       "vita": {
         "contour": "vita",
-        "duration_ms": 13130,
+        "duration_ms": 12348,
         "error_24h": 0,
-        "finished_at": "2026-12-23T01:46:31Z",
+        "finished_at": "2026-12-24T01:45:30Z",
         "llm_calls": 1,
         "model_used": "gemini-3.5-flash-lite",
-        "note": "thread=mineral:chloride",
-        "ok_24h": 1,
-        "output_tokens": 1448,
-        "prompt_tokens": 1688,
-        "run_id": "vita-20261223T014618Z-17f4d3",
+        "note": "thread=vitamin:choline",
+        "ok_24h": 2,
+        "output_tokens": 1436,
+        "prompt_tokens": 1681,
+        "run_id": "vita-20261224T014518Z-f2d300",
         "skip_24h": 0,
-        "started_at": "2026-12-23T01:46:18Z",
+        "started_at": "2026-12-24T01:45:18Z",
         "status": "OK",
         "steps": [
           {
             "detail": "online=generativelanguage.googleapis.com:443 proxy_fb=False",
-            "duration_ms": 40,
+            "duration_ms": 20,
             "model_used": "",
             "seq": 1,
             "status": "OK",
@@ -1334,8 +1334,8 @@
             "total_tokens": 0
           },
           {
-            "detail": "topic=chloride",
-            "duration_ms": 1380,
+            "detail": "topic=choline",
+            "duration_ms": 2865,
             "model_used": "",
             "seq": 2,
             "status": "OK",
@@ -1344,16 +1344,16 @@
           },
           {
             "detail": "",
-            "duration_ms": 7916,
+            "duration_ms": 5288,
             "model_used": "gemini-3.5-flash-lite",
             "seq": 3,
             "status": "OK",
             "step_name": "llm_generate",
-            "total_tokens": 3136
+            "total_tokens": 3117
           },
           {
             "detail": "0 issues",
-            "duration_ms": 52,
+            "duration_ms": 55,
             "model_used": "",
             "seq": 4,
             "status": "OK",
@@ -1362,7 +1362,7 @@
           },
           {
             "detail": "files=6",
-            "duration_ms": 421,
+            "duration_ms": 459,
             "model_used": "",
             "seq": 5,
             "status": "OK",
@@ -1371,7 +1371,7 @@
           },
           {
             "detail": "committed=True pushed=True files=6",
-            "duration_ms": 3272,
+            "duration_ms": 3611,
             "model_used": "",
             "seq": 6,
             "status": "OK",
@@ -1379,8 +1379,8 @@
             "total_tokens": 0
           }
         ],
-        "target_date": "2026-12-23",
-        "total_tokens": 3136
+        "target_date": "2026-12-24",
+        "total_tokens": 3117
       },
       "weekly-optimizer": {
         "contour": "weekly-optimizer",
@@ -1459,8 +1459,8 @@
         "total_tokens": 0
       }
     },
-    "llm_calls_24h": 40,
-    "tokens_24h": 166438
+    "llm_calls_24h": 35,
+    "tokens_24h": 143713
   },
   "schema_version": 1,
   "self_control": {
@@ -1692,25 +1692,25 @@
       "url": "https://story.sok.lv/"
     },
     "vita": {
-      "date": "2026-12-23",
-      "db_episodes_deployed": 18,
-      "detail": "23 notes (23 topics rotated)",
-      "excerpt": "Without chloride, your body's cellular ocean would lose its chemical tension and your stomach could never forge its vital digestive acid.",
-      "items_live": 23,
+      "date": "2026-12-24",
+      "db_episodes_deployed": 19,
+      "detail": "24 notes (24 topics rotated)",
+      "excerpt": "Like a master builder supplying bricks to every construction site in a sprawling metropolis, choline provides the fundamental organic building blocks that shield our cells and…",
+      "items_live": 24,
       "label": "Vita",
       "latest_url": "https://vita.sok.lv/",
-      "title": "Chloride — The extracellular counter-ion of fluid balance and gastric acid",
-      "topics_tracked": 23,
+      "title": "Choline — The cellular architect of membranes and chemical messengers",
+      "topics_tracked": 24,
       "url": "https://vita.sok.lv/"
     }
   },
   "snapshot_date": "2026-12-24",
-  "snapshot_utc": "2026-12-24T00:45:46Z",
+  "snapshot_utc": "2026-12-24T01:45:33Z",
   "target_date": "2026-12-23",
   "telemetry_llm_tokens": 0,
   "topology": "1 hub (www) + 9 canonical subdomains = 10 sites",
-  "total_engine_deploys": 150,
-  "total_published_items": 539,
+  "total_engine_deploys": 151,
+  "total_published_items": 540,
   "trade": {
     "btc_price": 47088.3,
     "cash_usd": 1000.0,
