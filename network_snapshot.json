@@ -61,13 +61,13 @@
         "aio_state": "ACTIVE",
         "contour": "vita",
         "fresh": true,
-        "is": "OK · 24 notes (19 engine)",
+        "is": "OK · 25 notes (20 engine)",
         "kind": "domain",
-        "today": "2026-12-24",
+        "today": "2026-12-25",
         "tomorrow": "Weekly NIH ODS / EFSA micronutrient brief",
         "was": "prior=OK (2026-12-24)",
         "will_be": "Weekly NIH ODS / EFSA micronutrient brief",
-        "yesterday": "2026-12-23"
+        "yesterday": "2026-12-24"
       },
       {
         "aio_state": "ACTIVE",
@@ -330,7 +330,7 @@
     "lab_decisive_target": 12,
     "lab_hit": 194,
     "lab_miss": 102,
-    "lab_next_window_summary": "4H in 2.8h (1 slot)",
+    "lab_next_window_summary": "4H in 1.8h (1 slot)",
     "lab_noise": 144,
     "lab_pending": 265,
     "lab_status": "ADJUSTED",
@@ -782,7 +782,7 @@
         "output_tokens": 0,
         "prompt_tokens": 0,
         "run_id": "eli5-20261224T213153Z-cccc78",
-        "skip_24h": 4,
+        "skip_24h": 3,
         "started_at": "2026-12-24T21:31:53Z",
         "status": "SKIP",
         "steps": [
@@ -1162,23 +1162,23 @@
       },
       "soklv": {
         "contour": "soklv",
-        "duration_ms": 5055,
+        "duration_ms": 5059,
         "error_24h": 0,
-        "finished_at": "2026-12-24T17:27:18Z",
+        "finished_at": "2026-12-25T00:46:34Z",
         "llm_calls": 0,
         "model_used": "rebuild-only",
         "note": "thread=soklv:2026-12-24:ch115",
         "ok_24h": 12,
         "output_tokens": 0,
         "prompt_tokens": 0,
-        "run_id": "soklv-20261224T172712Z-6a0b4d",
+        "run_id": "soklv-20261225T004629Z-649e22",
         "skip_24h": 0,
-        "started_at": "2026-12-24T17:27:12Z",
+        "started_at": "2026-12-25T00:46:29Z",
         "status": "OK",
         "steps": [
           {
             "detail": "online=github.com:443 proxy_fb=False",
-            "duration_ms": 42,
+            "duration_ms": 47,
             "model_used": "",
             "seq": 1,
             "status": "OK",
@@ -1187,7 +1187,7 @@
           },
           {
             "detail": "be850=ch115",
-            "duration_ms": 1907,
+            "duration_ms": 1953,
             "model_used": "",
             "seq": 2,
             "status": "OK",
@@ -1205,7 +1205,7 @@
           },
           {
             "detail": "0 issues",
-            "duration_ms": 47,
+            "duration_ms": 48,
             "model_used": "",
             "seq": 4,
             "status": "OK",
@@ -1214,7 +1214,7 @@
           },
           {
             "detail": "files=25",
-            "duration_ms": 85,
+            "duration_ms": 78,
             "model_used": "",
             "seq": 5,
             "status": "OK",
@@ -1223,7 +1223,7 @@
           },
           {
             "detail": "committed=True pushed=True files=18",
-            "duration_ms": 2917,
+            "duration_ms": 2883,
             "model_used": "",
             "seq": 6,
             "status": "OK",
@@ -1310,23 +1310,23 @@
       },
       "vita": {
         "contour": "vita",
-        "duration_ms": 3480,
+        "duration_ms": 24612,
         "error_24h": 0,
-        "finished_at": "2026-12-24T15:11:47Z",
-        "llm_calls": 0,
-        "model_used": "rebuild-only",
-        "note": "thread=vitamin:choline",
+        "finished_at": "2026-12-25T01:45:42Z",
+        "llm_calls": 1,
+        "model_used": "gemini-3.5-flash-lite",
+        "note": "thread=mineral:chromium",
         "ok_24h": 2,
-        "output_tokens": 0,
-        "prompt_tokens": 0,
-        "run_id": "vita-20261224T151143Z-b7d000",
+        "output_tokens": 1549,
+        "prompt_tokens": 1711,
+        "run_id": "vita-20261225T014518Z-716476",
         "skip_24h": 0,
-        "started_at": "2026-12-24T15:11:43Z",
+        "started_at": "2026-12-25T01:45:18Z",
         "status": "OK",
         "steps": [
           {
-            "detail": "online=github.com:443 proxy_fb=False",
-            "duration_ms": 41,
+            "detail": "online=generativelanguage.googleapis.com:443 proxy_fb=False",
+            "duration_ms": 33,
             "model_used": "",
             "seq": 1,
             "status": "OK",
@@ -1334,22 +1334,22 @@
             "total_tokens": 0
           },
           {
-            "detail": "reused 2026-12-24-choline.md",
-            "duration_ms": 120,
+            "detail": "topic=chromium",
+            "duration_ms": 14447,
             "model_used": "",
             "seq": 2,
-            "status": "SKIP",
+            "status": "OK",
             "step_name": "fetch_ephemeris",
             "total_tokens": 0
           },
           {
-            "detail": "reused 2026-12-24-choline.md",
-            "duration_ms": 0,
-            "model_used": "rebuild-only",
+            "detail": "",
+            "duration_ms": 6141,
+            "model_used": "gemini-3.5-flash-lite",
             "seq": 3,
-            "status": "SKIP",
+            "status": "OK",
             "step_name": "llm_generate",
-            "total_tokens": 0
+            "total_tokens": 3260
           },
           {
             "detail": "0 issues",
@@ -1362,7 +1362,7 @@
           },
           {
             "detail": "files=6",
-            "duration_ms": 241,
+            "duration_ms": 246,
             "model_used": "",
             "seq": 5,
             "status": "OK",
@@ -1370,8 +1370,8 @@
             "total_tokens": 0
           },
           {
-            "detail": "committed=False pushed=True files=6",
-            "duration_ms": 2947,
+            "detail": "committed=True pushed=True files=6",
+            "duration_ms": 3619,
             "model_used": "",
             "seq": 6,
             "status": "OK",
@@ -1379,8 +1379,8 @@
             "total_tokens": 0
           }
         ],
-        "target_date": "2026-12-24",
-        "total_tokens": 0
+        "target_date": "2026-12-25",
+        "total_tokens": 3260
       },
       "weekly-optimizer": {
         "contour": "weekly-optimizer",
@@ -1460,7 +1460,7 @@
       }
     },
     "llm_calls_24h": 30,
-    "tokens_24h": 114175
+    "tokens_24h": 114318
   },
   "schema_version": 1,
   "self_control": {
@@ -1692,25 +1692,25 @@
       "url": "https://story.sok.lv/"
     },
     "vita": {
-      "date": "2026-12-24",
-      "db_episodes_deployed": 19,
-      "detail": "24 notes (24 topics rotated)",
-      "excerpt": "Like a master builder supplying bricks to every construction site in a sprawling metropolis, choline provides the fundamental organic building blocks that shield our cells and…",
-      "items_live": 24,
+      "date": "2026-12-25",
+      "db_episodes_deployed": 20,
+      "detail": "25 notes (25 topics rotated)",
+      "excerpt": "Imagine a master lock smith trying to turn a stubborn deadbolt; inside our cellular machinery, trace metallic chromium has long been hypothesized to act like graphite powder…",
+      "items_live": 25,
       "label": "Vita",
       "latest_url": "https://vita.sok.lv/",
-      "title": "Choline — The cellular architect of membranes and chemical messengers",
-      "topics_tracked": 24,
+      "title": "Chromium — The Metallic Trace Element in Insulin Signaling",
+      "topics_tracked": 25,
       "url": "https://vita.sok.lv/"
     }
   },
   "snapshot_date": "2026-12-25",
-  "snapshot_utc": "2026-12-25T00:46:31Z",
+  "snapshot_utc": "2026-12-25T01:45:45Z",
   "target_date": "2026-12-24",
   "telemetry_llm_tokens": 0,
   "topology": "1 hub (www) + 9 canonical subdomains = 10 sites",
-  "total_engine_deploys": 160,
-  "total_published_items": 550,
+  "total_engine_deploys": 161,
+  "total_published_items": 551,
   "trade": {
     "btc_price": 49160.0,
     "cash_usd": 1000.0,

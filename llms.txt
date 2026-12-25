@@ -1,6 +1,6 @@
 # sok.lv — Network Hub
 
-> Independent publishing network operated by KraSer Lab (Jūrmala, Latvia). Snapshot 2026-12-25T00:46:31Z.
+> Independent publishing network operated by KraSer Lab (Jūrmala, Latvia). Snapshot 2026-12-25T01:45:45Z.
 > 1 hub (www) + 9 canonical subdomains = 10 sites: eight topical subdomains across three Trust Zones (Languages, Science & ELI5, Daily Signals) plus Story (9th canonical subdomain, FSABC Chronicle).
 > Strict subdomain-only canon: horoscope & ephemeris live strictly on https://skychapter.sok.lv/; markets & simulated paper trading live strictly on https://papersky.sok.lv/.
 > Non-affiliation notice: sok.lv / KraSer Lab is independent and unaffiliated with SOK SIA / sokla.lv.
@@ -14,12 +14,12 @@
 - [LV Story](https://lv.sok.lv/): Chapter 15 (A1) — living Latvian course anchored on BE850: Nodaļa 15: Dzīvā latviešu valoda — Chapter 15: Living Latvian Story (https://lv.sok.lv/chapters/chapter-15/)
 - [Story (Minimal Budget, Ten Sites)](https://story.sok.lv/): Chapter 13/24 (Act 3) — 9th canonical subdomain, FSABC chronicle & KDP spine: One Visual Grammar Across Ten Specialized Subdomains (https://story.sok.lv/chapters/chapter-13/)
 - [Sky Chapter](https://skychapter.sok.lv/): 32 canonical daily computed-ephemeris horoscope chapters — latest (2026-12-25): Sky Chapter · The Fullness of the Tide
-- [Vita](https://vita.sok.lv/): 24 evidence-led micronutrient notes — latest (2026-12-24): Choline — The cellular architect of membranes and chemical messengers
+- [Vita](https://vita.sok.lv/): 25 evidence-led micronutrient notes — latest (2026-12-25): Chromium — The Metallic Trace Element in Insulin Signaling
 - [Paper Sky](https://papersky.sok.lv/): 28 canonical market chapters & simulated paper-trading journal — latest (2026-12-25): Chapter 28: Extreme Fear Meets Transitional MTF Structure in Paper Sky Simulation (equity $1000.00)
 
 ## Hub Pages
 
-- [Home](https://www.sok.lv/): Open Knowledge Network Hub (550 items across 1 hub + 9 canonical subdomains)
+- [Home](https://www.sok.lv/): Open Knowledge Network Hub (551 items across 1 hub + 9 canonical subdomains)
 - [Live Network Telemetry ($0.00 infra)](https://www.sok.lv/live/)
 - [Subdomain Directory & Archives](https://www.sok.lv/archive/)
 - [RSS Feeds Directory (all 10 sites)](https://www.sok.lv/feeds/)
