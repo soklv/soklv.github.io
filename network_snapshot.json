@@ -25,11 +25,11 @@
         "aio_state": "ACTIVE",
         "contour": "be850",
         "fresh": true,
-        "is": "OK · 117/850 tracked (13 engine)",
+        "is": "SKIP · 117/850 tracked (13 engine)",
         "kind": "domain",
         "today": "2026-12-25",
         "tomorrow": "Next 850-word chapter + Vol.II Short",
-        "was": "prior=SKIP (2026-12-25)",
+        "was": "prior=OK (2026-12-25)",
         "will_be": "Next 850-word chapter + Vol.II Short",
         "yesterday": "2026-12-24"
       },
@@ -49,13 +49,13 @@
         "aio_state": "ACTIVE",
         "contour": "skychapter",
         "fresh": true,
-        "is": "OK · 21 deployed",
+        "is": "OK · 22 deployed",
         "kind": "domain",
-        "today": "2026-12-25",
+        "today": "2026-12-26",
         "tomorrow": "Kiribati UTC+14 daily ephemeris edition",
         "was": "prior=OK (2026-12-25)",
         "will_be": "Kiribati UTC+14 daily ephemeris edition",
-        "yesterday": "2026-12-24"
+        "yesterday": "2026-12-25"
       },
       {
         "aio_state": "ACTIVE",
@@ -133,11 +133,11 @@
         "aio_state": "ACTIVE",
         "contour": "soklv",
         "fresh": true,
-        "is": "OK · 18 deployed",
+        "is": "NOOP · 18 deployed",
         "kind": "domain",
         "today": "2026-12-24",
         "tomorrow": "Daily 10-domain hub & /live/ digest",
-        "was": "prior=OK (2026-12-25)",
+        "was": "prior=OK (2026-12-24)",
         "will_be": "Daily 10-domain hub & /live/ digest",
         "yesterday": "2026-12-23"
       },
@@ -330,7 +330,7 @@
     "lab_decisive_target": 12,
     "lab_hit": 202,
     "lab_miss": 108,
-    "lab_next_window_summary": "4H in 3.1h (1 slot)",
+    "lab_next_window_summary": "4H in 1.6h (1 slot)",
     "lab_noise": 154,
     "lab_pending": 277,
     "lab_status": "ADJUSTED",
@@ -460,7 +460,7 @@
         "llm_calls": 0,
         "model_used": "",
         "note": "yt=2826 ga4=OK_LIVE gsc=OK_LIVE mirror=OK",
-        "ok_24h": 9,
+        "ok_24h": 6,
         "output_tokens": 0,
         "prompt_tokens": 0,
         "run_id": "analytics-sync-20261225T061618Z-f615db",
@@ -750,23 +750,23 @@
       },
       "be850-legacy": {
         "contour": "be850-legacy",
-        "duration_ms": 303,
+        "duration_ms": 295,
         "error_24h": 0,
-        "finished_at": "2026-12-25T04:25:40Z",
+        "finished_at": "2026-12-25T09:25:41Z",
         "llm_calls": 0,
         "model_used": "0-tok deterministic",
         "note": "NOOP: all 82/82 legacy chapters aligned",
         "ok_24h": 0,
         "output_tokens": 0,
         "prompt_tokens": 0,
-        "run_id": "be850-legacy-20261225T042540Z-0cefde",
-        "skip_24h": 4,
-        "started_at": "2026-12-25T04:25:40Z",
+        "run_id": "be850-legacy-20261225T092541Z-b0c0a5",
+        "skip_24h": 5,
+        "started_at": "2026-12-25T09:25:41Z",
         "status": "SKIP",
         "steps": [
           {
             "detail": "seeded=0, pending_batch=0, done=82/82",
-            "duration_ms": 255,
+            "duration_ms": 249,
             "model_used": "",
             "seq": 1,
             "status": "OK",
@@ -1036,7 +1036,7 @@
         "llm_calls": 1,
         "model_used": "gemini-3.5-flash-lite",
         "note": "thread=Chapter 28 | WAIT | BTC $49160.0",
-        "ok_24h": 4,
+        "ok_24h": 2,
         "output_tokens": 2138,
         "prompt_tokens": 4833,
         "run_id": "paper-sky-20261225T004618Z-d61d7e",
@@ -1104,23 +1104,23 @@
       },
       "skychapter": {
         "contour": "skychapter",
-        "duration_ms": 4261,
+        "duration_ms": 22217,
         "error_24h": 0,
-        "finished_at": "2026-12-24T15:11:43Z",
-        "llm_calls": 0,
-        "model_used": "rebuild-only",
+        "finished_at": "2026-12-25T10:01:40Z",
+        "llm_calls": 1,
+        "model_used": "gemini-3.1-flash-lite",
         "note": "thread=Transitioning from structural design and resource auditing into a raw, illuminated assessment of how our grand plans actually serve our emotional core.",
         "ok_24h": 2,
-        "output_tokens": 0,
-        "prompt_tokens": 0,
-        "run_id": "skychapter-20261224T151139Z-2253f9",
+        "output_tokens": 2810,
+        "prompt_tokens": 4143,
+        "run_id": "skychapter-20261225T100118Z-ce652e",
         "skip_24h": 0,
-        "started_at": "2026-12-24T15:11:39Z",
+        "started_at": "2026-12-25T10:01:18Z",
         "status": "OK",
         "steps": [
           {
-            "detail": "online=github.com:443 proxy_fb=False",
-            "duration_ms": 41,
+            "detail": "online=generativelanguage.googleapis.com:443 proxy_fb=False",
+            "duration_ms": 21,
             "model_used": "",
             "seq": 1,
             "status": "OK",
@@ -1128,22 +1128,22 @@
             "total_tokens": 0
           },
           {
-            "detail": "reused 2026-12-25.md",
-            "duration_ms": 9,
+            "detail": "moon=🌖 waning gibbous · 94%",
+            "duration_ms": 15,
             "model_used": "",
             "seq": 2,
-            "status": "SKIP",
+            "status": "OK",
             "step_name": "fetch_ephemeris",
             "total_tokens": 0
           },
           {
-            "detail": "reused 2026-12-25.md",
-            "duration_ms": 0,
-            "model_used": "rebuild-only",
+            "detail": "",
+            "duration_ms": 16519,
+            "model_used": "gemini-3.1-flash-lite",
             "seq": 3,
-            "status": "SKIP",
+            "status": "OK",
             "step_name": "llm_generate",
-            "total_tokens": 0
+            "total_tokens": 6953
           },
           {
             "detail": "0 issues",
@@ -1156,7 +1156,7 @@
           },
           {
             "detail": "files=20",
-            "duration_ms": 1110,
+            "duration_ms": 1194,
             "model_used": "",
             "seq": 5,
             "status": "OK",
@@ -1164,8 +1164,8 @@
             "total_tokens": 0
           },
           {
-            "detail": "committed=False pushed=True files=20",
-            "duration_ms": 3046,
+            "detail": "committed=True pushed=True files=20",
+            "duration_ms": 4418,
             "model_used": "",
             "seq": 6,
             "status": "OK",
@@ -1173,8 +1173,8 @@
             "total_tokens": 0
           }
         ],
-        "target_date": "2026-12-25",
-        "total_tokens": 0
+        "target_date": "2026-12-26",
+        "total_tokens": 6953
       },
       "sok-trade-4h": {
         "contour": "sok-trade-4h",
@@ -1234,23 +1234,23 @@
       },
       "soklv": {
         "contour": "soklv",
-        "duration_ms": 5160,
+        "duration_ms": 5102,
         "error_24h": 0,
-        "finished_at": "2026-12-25T05:46:59Z",
+        "finished_at": "2026-12-25T08:27:34Z",
         "llm_calls": 0,
         "model_used": "rebuild-only",
-        "note": "thread=soklv:2026-12-24:ch116",
-        "ok_24h": 13,
+        "note": "thread=soklv:2026-12-24:ch117",
+        "ok_24h": 14,
         "output_tokens": 0,
         "prompt_tokens": 0,
-        "run_id": "soklv-20261225T054654Z-6ca1f5",
+        "run_id": "soklv-20261225T082729Z-19a4cb",
         "skip_24h": 0,
-        "started_at": "2026-12-25T05:46:54Z",
+        "started_at": "2026-12-25T08:27:29Z",
         "status": "OK",
         "steps": [
           {
             "detail": "online=github.com:443 proxy_fb=False",
-            "duration_ms": 40,
+            "duration_ms": 41,
             "model_used": "",
             "seq": 1,
             "status": "OK",
@@ -1258,8 +1258,8 @@
             "total_tokens": 0
           },
           {
-            "detail": "be850=ch116",
-            "duration_ms": 1906,
+            "detail": "be850=ch117",
+            "duration_ms": 1911,
             "model_used": "",
             "seq": 2,
             "status": "OK",
@@ -1277,7 +1277,7 @@
           },
           {
             "detail": "0 issues",
-            "duration_ms": 48,
+            "duration_ms": 47,
             "model_used": "",
             "seq": 4,
             "status": "OK",
@@ -1286,7 +1286,7 @@
           },
           {
             "detail": "files=25",
-            "duration_ms": 78,
+            "duration_ms": 76,
             "model_used": "",
             "seq": 5,
             "status": "OK",
@@ -1295,7 +1295,7 @@
           },
           {
             "detail": "committed=True pushed=True files=18",
-            "duration_ms": 3033,
+            "duration_ms": 2973,
             "model_used": "",
             "seq": 6,
             "status": "OK",
@@ -1314,7 +1314,7 @@
         "llm_calls": 1,
         "model_used": "gemini-3.5-flash-lite",
         "note": "thread=story:ch14:act3",
-        "ok_24h": 4,
+        "ok_24h": 3,
         "output_tokens": 1023,
         "prompt_tokens": 2294,
         "run_id": "story-20261225T054514Z-f4b300",
@@ -1531,8 +1531,8 @@
         "total_tokens": 0
       }
     },
-    "llm_calls_24h": 26,
-    "tokens_24h": 90160
+    "llm_calls_24h": 25,
+    "tokens_24h": 83172
   },
   "schema_version": 1,
   "self_control": {
@@ -1727,15 +1727,15 @@
       "url": "https://papersky.sok.lv/"
     },
     "skychapter": {
-      "date": "2026-12-25",
-      "db_episodes_deployed": 21,
-      "detail": "32 daily chapters",
-      "excerpt": "The structural blueprints of yesterday have met their match in the raw, rising tide of today’s absolute emotional clarity.",
-      "items_live": 32,
+      "date": "2026-12-26",
+      "db_episodes_deployed": 22,
+      "detail": "33 daily chapters",
+      "excerpt": "The grand tide of yesterday’s revelation recedes, leaving behind not just the debris of our emotional audit, but the firm, dry ground of practical necessity.",
+      "items_live": 33,
       "label": "Sky Chapter",
-      "latest_url": "https://skychapter.sok.lv/archive/2026-12-25/",
-      "moon": "🌕 full moon · 99%",
-      "title": "Sky Chapter · The Fullness of the Tide",
+      "latest_url": "https://skychapter.sok.lv/archive/2026-12-26/",
+      "moon": "🌖 waning gibbous · 94%",
+      "title": "Sky Chapter · The Anchor in the Current",
       "url": "https://skychapter.sok.lv/"
     },
     "soklv": {
@@ -1777,12 +1777,12 @@
     }
   },
   "snapshot_date": "2026-12-25",
-  "snapshot_utc": "2026-12-25T08:27:31Z",
+  "snapshot_utc": "2026-12-25T10:01:43Z",
   "target_date": "2026-12-24",
   "telemetry_llm_tokens": 0,
   "topology": "1 hub (www) + 9 canonical subdomains = 10 sites",
-  "total_engine_deploys": 166,
-  "total_published_items": 557,
+  "total_engine_deploys": 167,
+  "total_published_items": 558,
   "trade": {
     "btc_price": 49939.0,
     "cash_usd": 1000.0,
