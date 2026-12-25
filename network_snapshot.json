@@ -25,11 +25,11 @@
         "aio_state": "ACTIVE",
         "contour": "be850",
         "fresh": true,
-        "is": "OK · 116/850 tracked (13 engine)",
+        "is": "SKIP · 116/850 tracked (13 engine)",
         "kind": "domain",
         "today": "2026-12-25",
         "tomorrow": "Next 850-word chapter + Vol.II Short",
-        "was": "prior=SKIP (2026-12-24)",
+        "was": "prior=OK (2026-12-25)",
         "will_be": "Next 850-word chapter + Vol.II Short",
         "yesterday": "2026-12-24"
       },
@@ -109,13 +109,13 @@
         "aio_state": "ACTIVE",
         "contour": "lv",
         "fresh": true,
-        "is": "OK · 15 ch deployed, 0 feedback",
+        "is": "OK · 16 ch deployed, 0 feedback",
         "kind": "domain",
-        "today": "2026-12-24",
+        "today": "2026-12-25",
         "tomorrow": "Next CEFR A1->B2 Latvian narrative chapter",
         "was": "prior=OK (2026-12-24)",
         "will_be": "Next CEFR A1->B2 Latvian narrative chapter",
-        "yesterday": "2026-12-23"
+        "yesterday": "2026-12-24"
       },
       {
         "aio_state": "ACTIVE",
@@ -133,7 +133,7 @@
         "aio_state": "ACTIVE",
         "contour": "soklv",
         "fresh": true,
-        "is": "OK · 18 deployed",
+        "is": "DEGRADED · 18 deployed",
         "kind": "domain",
         "today": "2026-12-24",
         "tomorrow": "Daily 10-domain hub & /live/ digest",
@@ -147,11 +147,11 @@
         "fresh": true,
         "is": "Core WAIT · Lab ADJUSTED (55/12 decisive)",
         "kind": "paper_desk",
-        "today": "2026-12-25T0005",
+        "today": "2026-12-25T0405",
         "tomorrow": "Next 4H slot",
-        "was": "133/147 Core reviews HIT",
+        "was": "134/148 Core reviews HIT",
         "will_be": "Next 4H slot (00/04/08/12/16/20:05 UTC)",
-        "yesterday": "2026-12-24T2005"
+        "yesterday": "2026-12-25T0005"
       }
     ],
     "domains_fresh": 10,
@@ -165,7 +165,7 @@
           "commentary"
         ],
         "mismatches": [],
-        "slot_id": "2026-12-25T0005",
+        "slot_id": "2026-12-25T0405",
         "status": "OK"
       },
       "repetition_check": {
@@ -221,37 +221,37 @@
             "combined_rationale": {
               "identical_consecutive_pairs": 0,
               "max_consecutive_opener_repeats": 1,
-              "rep_ratio": 0.2043,
+              "rep_ratio": 0.1868,
               "samples": 6,
-              "total_trigrams": 186,
+              "total_trigrams": 182,
               "unique_trigrams": 148
             },
             "expected_scenario": {
               "identical_consecutive_pairs": 0,
               "max_consecutive_opener_repeats": 1,
-              "rep_ratio": 0.0915,
+              "rep_ratio": 0.1067,
               "samples": 6,
-              "total_trigrams": 153,
-              "unique_trigrams": 139
+              "total_trigrams": 150,
+              "unique_trigrams": 134
             },
             "fundamental_thesis": {
               "identical_consecutive_pairs": 0,
               "max_consecutive_opener_repeats": 1,
-              "rep_ratio": 0.1757,
+              "rep_ratio": 0.1938,
               "samples": 6,
-              "total_trigrams": 222,
+              "total_trigrams": 227,
               "unique_trigrams": 183
             },
             "ta_thesis": {
               "identical_consecutive_pairs": 0,
               "max_consecutive_opener_repeats": 1,
-              "rep_ratio": 0.0833,
+              "rep_ratio": 0.0794,
               "samples": 6,
-              "total_trigrams": 216,
-              "unique_trigrams": 198
+              "total_trigrams": 214,
+              "unique_trigrams": 197
             }
           },
-          "mean_rep_ratio": 0.1387,
+          "mean_rep_ratio": 0.1417,
           "status": "OK"
         },
         "status": "OK"
@@ -307,32 +307,32 @@
     "failed_sok_units": 0,
     "horizon_scores": {
       "24h": {
-        "hit": 87,
-        "miss": 59,
-        "noise": 59,
+        "hit": 90,
+        "miss": 61,
+        "noise": 60,
         "pending": 30
       },
       "4h": {
-        "hit": 107,
+        "hit": 109,
         "miss": 43,
-        "noise": 85,
+        "noise": 89,
         "pending": 0
       },
       "7d": {
         "hit": 0,
         "miss": 0,
         "noise": 0,
-        "pending": 235
+        "pending": 241
       }
     },
     "lab_decisive_remaining": 0,
     "lab_decisive_scored": 55,
     "lab_decisive_target": 12,
-    "lab_hit": 194,
-    "lab_miss": 102,
-    "lab_next_window_summary": "4H ready now (6 pending)",
-    "lab_noise": 144,
-    "lab_pending": 265,
+    "lab_hit": 199,
+    "lab_miss": 104,
+    "lab_next_window_summary": "4H in 2.8h (1 slot)",
+    "lab_noise": 149,
+    "lab_pending": 271,
     "lab_status": "ADJUSTED",
     "self_control": {
       "ema_consistency": {
@@ -343,7 +343,7 @@
           "commentary"
         ],
         "mismatches": [],
-        "slot_id": "2026-12-25T0005",
+        "slot_id": "2026-12-25T0405",
         "status": "OK"
       },
       "repetition_check": {
@@ -399,37 +399,37 @@
             "combined_rationale": {
               "identical_consecutive_pairs": 0,
               "max_consecutive_opener_repeats": 1,
-              "rep_ratio": 0.2043,
+              "rep_ratio": 0.1868,
               "samples": 6,
-              "total_trigrams": 186,
+              "total_trigrams": 182,
               "unique_trigrams": 148
             },
             "expected_scenario": {
               "identical_consecutive_pairs": 0,
               "max_consecutive_opener_repeats": 1,
-              "rep_ratio": 0.0915,
+              "rep_ratio": 0.1067,
               "samples": 6,
-              "total_trigrams": 153,
-              "unique_trigrams": 139
+              "total_trigrams": 150,
+              "unique_trigrams": 134
             },
             "fundamental_thesis": {
               "identical_consecutive_pairs": 0,
               "max_consecutive_opener_repeats": 1,
-              "rep_ratio": 0.1757,
+              "rep_ratio": 0.1938,
               "samples": 6,
-              "total_trigrams": 222,
+              "total_trigrams": 227,
               "unique_trigrams": 183
             },
             "ta_thesis": {
               "identical_consecutive_pairs": 0,
               "max_consecutive_opener_repeats": 1,
-              "rep_ratio": 0.0833,
+              "rep_ratio": 0.0794,
               "samples": 6,
-              "total_trigrams": 216,
-              "unique_trigrams": 198
+              "total_trigrams": 214,
+              "unique_trigrams": 197
             }
           },
-          "mean_rep_ratio": 0.1387,
+          "mean_rep_ratio": 0.1417,
           "status": "OK"
         },
         "status": "OK"
@@ -696,23 +696,23 @@
       },
       "be850-legacy": {
         "contour": "be850-legacy",
-        "duration_ms": 299,
+        "duration_ms": 303,
         "error_24h": 0,
-        "finished_at": "2026-12-24T23:25:39Z",
+        "finished_at": "2026-12-25T04:25:40Z",
         "llm_calls": 0,
         "model_used": "0-tok deterministic",
         "note": "NOOP: all 82/82 legacy chapters aligned",
         "ok_24h": 0,
         "output_tokens": 0,
         "prompt_tokens": 0,
-        "run_id": "be850-legacy-20261224T232539Z-6c20d2",
-        "skip_24h": 4,
-        "started_at": "2026-12-24T23:25:39Z",
+        "run_id": "be850-legacy-20261225T042540Z-0cefde",
+        "skip_24h": 5,
+        "started_at": "2026-12-25T04:25:40Z",
         "status": "SKIP",
         "steps": [
           {
             "detail": "seeded=0, pending_batch=0, done=82/82",
-            "duration_ms": 253,
+            "duration_ms": 255,
             "model_used": "",
             "seq": 1,
             "status": "OK",
@@ -720,7 +720,7 @@
             "total_tokens": 0
           }
         ],
-        "target_date": "2026-12-24",
+        "target_date": "2026-12-25",
         "total_tokens": 0
       },
       "boot-reconcile": {
@@ -828,23 +828,23 @@
       },
       "lv": {
         "contour": "lv",
-        "duration_ms": 14395,
+        "duration_ms": 80303,
         "error_24h": 0,
-        "finished_at": "2026-12-24T15:33:36Z",
-        "llm_calls": 0,
-        "model_used": "rebuild-only",
-        "note": "thread=lv:ch15:A1",
+        "finished_at": "2026-12-25T04:46:38Z",
+        "llm_calls": 1,
+        "model_used": "gemini-3.1-flash-lite",
+        "note": "thread=lv:ch16:A1",
         "ok_24h": 3,
-        "output_tokens": 0,
-        "prompt_tokens": 0,
-        "run_id": "lv-20261224T153322Z-67a0f9",
+        "output_tokens": 1812,
+        "prompt_tokens": 1935,
+        "run_id": "lv-20261225T044518Z-b3211c",
         "skip_24h": 0,
-        "started_at": "2026-12-24T15:33:22Z",
+        "started_at": "2026-12-25T04:45:18Z",
         "status": "OK",
         "steps": [
           {
-            "detail": "online=github.com:443 proxy_fb=False",
-            "duration_ms": 45,
+            "detail": "online=generativelanguage.googleapis.com:443 proxy_fb=False",
+            "duration_ms": 53,
             "model_used": "",
             "seq": 1,
             "status": "OK",
@@ -852,26 +852,26 @@
             "total_tokens": 0
           },
           {
-            "detail": "reused chapter-15.md",
-            "duration_ms": 192,
+            "detail": "ch=16:A1",
+            "duration_ms": 179,
             "model_used": "",
             "seq": 2,
-            "status": "SKIP",
+            "status": "OK",
             "step_name": "fetch_ephemeris",
             "total_tokens": 0
           },
           {
-            "detail": "reused chapter-15.md",
-            "duration_ms": 0,
-            "model_used": "rebuild-only",
+            "detail": "",
+            "duration_ms": 63677,
+            "model_used": "gemini-3.1-flash-lite",
             "seq": 3,
-            "status": "SKIP",
+            "status": "OK",
             "step_name": "llm_generate",
-            "total_tokens": 0
+            "total_tokens": 3747
           },
           {
             "detail": "0 issues",
-            "duration_ms": 202,
+            "duration_ms": 195,
             "model_used": "",
             "seq": 4,
             "status": "OK",
@@ -879,8 +879,8 @@
             "total_tokens": 0
           },
           {
-            "detail": "files=46",
-            "duration_ms": 5458,
+            "detail": "files=48",
+            "duration_ms": 5914,
             "model_used": "",
             "seq": 5,
             "status": "OK",
@@ -888,8 +888,8 @@
             "total_tokens": 0
           },
           {
-            "detail": "committed=True pushed=True files=44",
-            "duration_ms": 8446,
+            "detail": "committed=True pushed=True files=46",
+            "duration_ms": 10235,
             "model_used": "",
             "seq": 6,
             "status": "OK",
@@ -897,8 +897,8 @@
             "total_tokens": 0
           }
         ],
-        "target_date": "2026-12-24",
-        "total_tokens": 0
+        "target_date": "2026-12-25",
+        "total_tokens": 3747
       },
       "neural": {
         "contour": "neural",
@@ -1124,23 +1124,23 @@
       },
       "sok-trade-4h": {
         "contour": "sok-trade-4h",
-        "duration_ms": 13026,
+        "duration_ms": 13236,
         "error_24h": 0,
-        "finished_at": "2026-12-25T00:05:31Z",
+        "finished_at": "2026-12-25T04:05:31Z",
         "llm_calls": 1,
         "model_used": "gemini-3.5-flash-lite",
-        "note": "self-trade-4h-20261225T0005 decision=WAIT",
+        "note": "self-trade-4h-20261225T0405 decision=WAIT",
         "ok_24h": 6,
-        "output_tokens": 151,
-        "prompt_tokens": 990,
-        "run_id": "sok-trade-4h-20261225T000518Z-403f99",
+        "output_tokens": 163,
+        "prompt_tokens": 965,
+        "run_id": "sok-trade-4h-20261225T040518Z-0c96fe",
         "skip_24h": 0,
-        "started_at": "2026-12-25T00:05:18Z",
+        "started_at": "2026-12-25T04:05:18Z",
         "status": "OK",
         "steps": [
           {
-            "detail": "slot=2026-12-25T0005",
-            "duration_ms": 11448,
+            "detail": "slot=2026-12-25T0405",
+            "duration_ms": 11970,
             "model_used": "",
             "seq": 1,
             "status": "OK",
@@ -1149,7 +1149,7 @@
           },
           {
             "detail": "decision=WAIT",
-            "duration_ms": 37,
+            "duration_ms": 39,
             "model_used": "",
             "seq": 2,
             "status": "OK",
@@ -1158,16 +1158,16 @@
           },
           {
             "detail": "gemini-3.5-flash-lite",
-            "duration_ms": 1202,
+            "duration_ms": 871,
             "model_used": "gemini-3.5-flash-lite",
             "seq": 3,
             "status": "OK",
             "step_name": "llm_commentary",
-            "total_tokens": 1141
+            "total_tokens": 1128
           },
           {
             "detail": "equity=1000.00",
-            "duration_ms": 40,
+            "duration_ms": 38,
             "model_used": "",
             "seq": 4,
             "status": "OK",
@@ -1176,22 +1176,22 @@
           }
         ],
         "target_date": "2026-12-25",
-        "total_tokens": 1141
+        "total_tokens": 1128
       },
       "soklv": {
         "contour": "soklv",
-        "duration_ms": 5172,
+        "duration_ms": 4992,
         "error_24h": 0,
-        "finished_at": "2026-12-25T03:27:26Z",
+        "finished_at": "2026-12-25T03:46:39Z",
         "llm_calls": 0,
         "model_used": "rebuild-only",
         "note": "thread=soklv:2026-12-24:ch116",
-        "ok_24h": 12,
+        "ok_24h": 13,
         "output_tokens": 0,
         "prompt_tokens": 0,
-        "run_id": "soklv-20261225T032720Z-7799cc",
+        "run_id": "soklv-20261225T034634Z-858a8b",
         "skip_24h": 0,
-        "started_at": "2026-12-25T03:27:20Z",
+        "started_at": "2026-12-25T03:46:34Z",
         "status": "OK",
         "steps": [
           {
@@ -1205,7 +1205,7 @@
           },
           {
             "detail": "be850=ch116",
-            "duration_ms": 1934,
+            "duration_ms": 1883,
             "model_used": "",
             "seq": 2,
             "status": "OK",
@@ -1232,7 +1232,7 @@
           },
           {
             "detail": "files=25",
-            "duration_ms": 81,
+            "duration_ms": 79,
             "model_used": "",
             "seq": 5,
             "status": "OK",
@@ -1241,7 +1241,7 @@
           },
           {
             "detail": "committed=True pushed=True files=18",
-            "duration_ms": 3018,
+            "duration_ms": 2890,
             "model_used": "",
             "seq": 6,
             "status": "OK",
@@ -1440,23 +1440,23 @@
       },
       "youtube-sync": {
         "contour": "youtube-sync",
-        "duration_ms": 1141,
+        "duration_ms": 11112,
         "error_24h": 0,
-        "finished_at": "2026-12-24T21:11:43Z",
+        "finished_at": "2026-12-25T04:11:54Z",
         "llm_calls": 0,
         "model_used": "",
-        "note": "mode=rss be850_vol2=518 eli5_queued=29",
+        "note": "mode=rss be850_vol2=518 eli5_queued=29 degraded=eli5",
         "ok_24h": 2,
         "output_tokens": 0,
         "prompt_tokens": 0,
-        "run_id": "youtube-sync-20261224T211142Z-2ab02a",
+        "run_id": "youtube-sync-20261225T041143Z-4f6c80",
         "skip_24h": 0,
-        "started_at": "2026-12-24T21:11:42Z",
-        "status": "OK",
+        "started_at": "2026-12-25T04:11:43Z",
+        "status": "DEGRADED",
         "steps": [
           {
             "detail": "online=www.youtube.com:443",
-            "duration_ms": 18,
+            "duration_ms": 23,
             "model_used": "",
             "seq": 1,
             "status": "OK",
@@ -1464,21 +1464,21 @@
             "total_tokens": 0
           },
           {
-            "detail": "be850=15 eli5=15",
-            "duration_ms": 1123,
+            "detail": "be850=15 eli5=15 degraded=eli5",
+            "duration_ms": 11088,
             "model_used": "",
             "seq": 2,
-            "status": "OK",
+            "status": "WARN",
             "step_name": "fetch_feeds",
             "total_tokens": 0
           }
         ],
-        "target_date": "2026-12-24",
+        "target_date": "2026-12-25",
         "total_tokens": 0
       }
     },
     "llm_calls_24h": 30,
-    "tokens_24h": 116344
+    "tokens_24h": 116250
   },
   "schema_version": 1,
   "self_control": {
@@ -1490,7 +1490,7 @@
         "commentary"
       ],
       "mismatches": [],
-      "slot_id": "2026-12-25T0005",
+      "slot_id": "2026-12-25T0405",
       "status": "OK"
     },
     "repetition_check": {
@@ -1546,37 +1546,37 @@
           "combined_rationale": {
             "identical_consecutive_pairs": 0,
             "max_consecutive_opener_repeats": 1,
-            "rep_ratio": 0.2043,
+            "rep_ratio": 0.1868,
             "samples": 6,
-            "total_trigrams": 186,
+            "total_trigrams": 182,
             "unique_trigrams": 148
           },
           "expected_scenario": {
             "identical_consecutive_pairs": 0,
             "max_consecutive_opener_repeats": 1,
-            "rep_ratio": 0.0915,
+            "rep_ratio": 0.1067,
             "samples": 6,
-            "total_trigrams": 153,
-            "unique_trigrams": 139
+            "total_trigrams": 150,
+            "unique_trigrams": 134
           },
           "fundamental_thesis": {
             "identical_consecutive_pairs": 0,
             "max_consecutive_opener_repeats": 1,
-            "rep_ratio": 0.1757,
+            "rep_ratio": 0.1938,
             "samples": 6,
-            "total_trigrams": 222,
+            "total_trigrams": 227,
             "unique_trigrams": 183
           },
           "ta_thesis": {
             "identical_consecutive_pairs": 0,
             "max_consecutive_opener_repeats": 1,
-            "rep_ratio": 0.0833,
+            "rep_ratio": 0.0794,
             "samples": 6,
-            "total_trigrams": 216,
-            "unique_trigrams": 198
+            "total_trigrams": 214,
+            "unique_trigrams": 197
           }
         },
-        "mean_rep_ratio": 0.1387,
+        "mean_rep_ratio": 0.1417,
         "status": "OK"
       },
       "status": "OK"
@@ -1637,16 +1637,16 @@
       "url": "https://eli5.sok.lv/"
     },
     "lv": {
-      "be850_words": "almost, enough, even, not, only, quite",
+      "be850_words": "so, very, tomorrow, yesterday, north, south",
       "cefr": "A1",
-      "date": "2026-12-24",
-      "db_episodes_deployed": 15,
-      "detail": "15 Latvian chapters (A1)",
-      "excerpt": "Explore living Latvian story Chapter 15 covering BE850 concepts like almost, enough, even, not, only, and quite with full trilingual EN-LV-RU support.",
-      "items_live": 15,
+      "date": "2026-12-25",
+      "db_episodes_deployed": 16,
+      "detail": "16 Latvian chapters (A1)",
+      "excerpt": "Learn how to use time and direction expressions in Latvian with our 16th chapter on everyday living.",
+      "items_live": 16,
       "label": "LV Story",
-      "latest_url": "https://lv.sok.lv/chapters/chapter-15/",
-      "title": "Nodaļa 15: Dzīvā latviešu valoda — Chapter 15: Living Latvian Story",
+      "latest_url": "https://lv.sok.lv/chapters/chapter-16/",
+      "title": "Nodaļa 16: Dzīvā latviešu valoda — Chapter 16: Living Latvian Story",
       "url": "https://lv.sok.lv/"
     },
     "neural": {
@@ -1723,29 +1723,29 @@
     }
   },
   "snapshot_date": "2026-12-25",
-  "snapshot_utc": "2026-12-25T03:46:36Z",
+  "snapshot_utc": "2026-12-25T04:46:41Z",
   "target_date": "2026-12-24",
   "telemetry_llm_tokens": 0,
   "topology": "1 hub (www) + 9 canonical subdomains = 10 sites",
-  "total_engine_deploys": 164,
-  "total_published_items": 554,
+  "total_engine_deploys": 165,
+  "total_published_items": 555,
   "trade": {
-    "btc_price": 49160.0,
+    "btc_price": 49352.6,
     "cash_usd": 1000.0,
-    "decisions_total": 149,
+    "decisions_total": 150,
     "latest_decision": "WAIT",
-    "latest_slot_id": "2026-12-25T0005",
-    "latest_ts": "2026-12-25T00:05:18Z",
-    "ledger_count": 133,
+    "latest_slot_id": "2026-12-25T0405",
+    "latest_ts": "2026-12-25T04:05:18Z",
+    "ledger_count": 134,
     "max_drawdown_pct": 0.0,
     "non_wait_count": 0,
     "open_positions_count": 0,
     "paper_equity_usd": 1000.0,
-    "reviews_hit": 133,
+    "reviews_hit": 134,
     "reviews_miss": 0,
     "reviews_partial": 14,
-    "reviews_total": 147,
-    "snapshots_count": 112,
-    "wait_count": 149
+    "reviews_total": 148,
+    "snapshots_count": 113,
+    "wait_count": 150
   }
 }
