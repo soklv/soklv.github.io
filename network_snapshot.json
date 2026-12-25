@@ -25,11 +25,11 @@
         "aio_state": "ACTIVE",
         "contour": "be850",
         "fresh": true,
-        "is": "OK · 118/850 tracked (13 engine)",
+        "is": "ERROR · 118/850 tracked (13 engine)",
         "kind": "domain",
         "today": "2026-12-25",
         "tomorrow": "Next 850-word chapter + Vol.II Short",
-        "was": "prior=SKIP (2026-12-25)",
+        "was": "prior=OK (2026-12-25)",
         "will_be": "Next 850-word chapter + Vol.II Short",
         "yesterday": "2026-12-24"
       },
@@ -207,10 +207,10 @@
             "was_opener": {
               "identical_consecutive_pairs": 0,
               "max_consecutive_opener_repeats": 1,
-              "rep_ratio": 0.0,
+              "rep_ratio": 0.1277,
               "samples": 5,
-              "total_trigrams": 70,
-              "unique_trigrams": 70
+              "total_trigrams": 94,
+              "unique_trigrams": 82
             }
           },
           "flagged_fields": [],
@@ -275,7 +275,7 @@
     "backup_verifier_active": 1,
     "broken_prod_deploys": 0,
     "eli5_quarantined_videos": 185,
-    "failed_sok_units": 0,
+    "failed_sok_units": 1,
     "latest_backup_file": "sok-db-2026-12-25.tar.zst",
     "risk_engine_active": 1,
     "site_validators_active": 10,
@@ -304,7 +304,7 @@
     },
     "domains_fresh": 10,
     "domains_total": 10,
-    "failed_sok_units": 0,
+    "failed_sok_units": 1,
     "horizon_scores": {
       "24h": {
         "hit": 97,
@@ -330,7 +330,7 @@
     "lab_decisive_target": 12,
     "lab_hit": 216,
     "lab_miss": 116,
-    "lab_next_window_summary": "4H in 2.1h (1 slot)",
+    "lab_next_window_summary": "4H in 0.5h (1 slot)",
     "lab_noise": 169,
     "lab_pending": 276,
     "lab_status": "ADJUSTED",
@@ -385,10 +385,10 @@
             "was_opener": {
               "identical_consecutive_pairs": 0,
               "max_consecutive_opener_repeats": 1,
-              "rep_ratio": 0.0,
+              "rep_ratio": 0.1277,
               "samples": 5,
-              "total_trigrams": 70,
-              "unique_trigrams": 70
+              "total_trigrams": 94,
+              "unique_trigrams": 82
             }
           },
           "flagged_fields": [],
@@ -454,23 +454,23 @@
     "contours": {
       "analytics-sync": {
         "contour": "analytics-sync",
-        "duration_ms": 9812,
+        "duration_ms": 6438,
         "error_24h": 0,
-        "finished_at": "2026-12-25T17:23:46Z",
+        "finished_at": "2026-12-25T18:54:52Z",
         "llm_calls": 0,
         "model_used": "",
-        "note": "mirror=46a2845c7884",
-        "ok_24h": 2,
+        "note": "mirror=48dc9de4f268",
+        "ok_24h": 7,
         "output_tokens": 0,
         "prompt_tokens": 0,
-        "run_id": "analytics-sync-20261225T172336Z-0a33ca",
+        "run_id": "analytics-sync-20261225T185446Z-7bf00e",
         "skip_24h": 0,
-        "started_at": "2026-12-25T17:23:36Z",
+        "started_at": "2026-12-25T18:54:46Z",
         "status": "OK",
         "steps": [
           {
-            "detail": "sha=46a2845c7884 ready=0 git=committed_and_pushed",
-            "duration_ms": 9739,
+            "detail": "sha=48dc9de4f268 ready=0 git=committed_and_pushed",
+            "duration_ms": 6365,
             "model_used": "",
             "seq": 1,
             "status": "OK",
@@ -622,23 +622,23 @@
       },
       "be850": {
         "contour": "be850",
-        "duration_ms": 4376,
-        "error_24h": 1,
-        "finished_at": "2026-12-25T17:17:21Z",
-        "llm_calls": 0,
-        "model_used": "rebuild-only",
-        "note": "thread=be850:ch118:attention",
+        "duration_ms": 94243,
+        "error_24h": 2,
+        "finished_at": "2026-12-25T18:28:29Z",
+        "llm_calls": 3,
+        "model_used": "gemini-3.5-flash-lite",
+        "note": "Validation gate failed before staging/deploy (no files or staged DB rows written): SPIRAL OOV words beyond #119 (15 occurrences): point, space, real, big, pull, met, sides, tall, power, paper, time, work, would, pattern",
         "ok_24h": 4,
-        "output_tokens": 0,
-        "prompt_tokens": 0,
-        "run_id": "be850-20261225T171716Z-07b02f",
+        "output_tokens": 2082,
+        "prompt_tokens": 7729,
+        "run_id": "be850-20261225T182655Z-491e16",
         "skip_24h": 0,
-        "started_at": "2026-12-25T17:17:16Z",
-        "status": "OK",
+        "started_at": "2026-12-25T18:26:55Z",
+        "status": "ERROR",
         "steps": [
           {
-            "detail": "online=github.com:443 proxy_fb=False",
-            "duration_ms": 55,
+            "detail": "online=generativelanguage.googleapis.com:443 proxy_fb=False",
+            "duration_ms": 23,
             "model_used": "",
             "seq": 1,
             "status": "OK",
@@ -646,53 +646,35 @@
             "total_tokens": 0
           },
           {
-            "detail": "reused chapter-118.md",
-            "duration_ms": 5,
+            "detail": "ch=119:attraction",
+            "duration_ms": 220,
             "model_used": "",
             "seq": 2,
-            "status": "SKIP",
+            "status": "OK",
             "step_name": "fetch_ephemeris",
             "total_tokens": 0
           },
           {
-            "detail": "reused chapter-118.md",
-            "duration_ms": 0,
-            "model_used": "rebuild-only",
+            "detail": "",
+            "duration_ms": 93946,
+            "model_used": "gemini-3.5-flash-lite",
             "seq": 3,
-            "status": "SKIP",
+            "status": "OK",
             "step_name": "llm_generate",
-            "total_tokens": 0
+            "total_tokens": 9811
           },
           {
-            "detail": "0 issues",
+            "detail": "SPIRAL OOV words beyond #119 (15 occurrences): point, space, real, big, pull, met, sides, tall, power, paper, time, work, would, pattern",
             "duration_ms": 0,
             "model_used": "",
             "seq": 4,
-            "status": "OK",
+            "status": "WARN",
             "step_name": "validate_seo_gate",
-            "total_tokens": 0
-          },
-          {
-            "detail": "files=2",
-            "duration_ms": 555,
-            "model_used": "",
-            "seq": 5,
-            "status": "OK",
-            "step_name": "build_artifacts",
-            "total_tokens": 0
-          },
-          {
-            "detail": "committed=False pushed=True files=4",
-            "duration_ms": 3685,
-            "model_used": "",
-            "seq": 6,
-            "status": "OK",
-            "step_name": "git_publish",
             "total_tokens": 0
           }
         ],
         "target_date": "2026-12-25",
-        "total_tokens": 0
+        "total_tokens": 9811
       },
       "be850-legacy": {
         "contour": "be850-legacy",
@@ -706,7 +688,7 @@
         "output_tokens": 0,
         "prompt_tokens": 0,
         "run_id": "be850-legacy-20261225T142542Z-5cb602",
-        "skip_24h": 5,
+        "skip_24h": 4,
         "started_at": "2026-12-25T14:25:42Z",
         "status": "SKIP",
         "steps": [
@@ -1180,23 +1162,23 @@
       },
       "soklv": {
         "contour": "soklv",
-        "duration_ms": 5037,
+        "duration_ms": 5372,
         "error_24h": 0,
-        "finished_at": "2026-12-25T13:28:42Z",
+        "finished_at": "2026-12-25T17:32:47Z",
         "llm_calls": 0,
         "model_used": "rebuild-only",
         "note": "thread=soklv:2026-12-25:ch118",
-        "ok_24h": 11,
+        "ok_24h": 12,
         "output_tokens": 0,
         "prompt_tokens": 0,
-        "run_id": "soklv-20261225T132837Z-d25cf4",
+        "run_id": "soklv-20261225T173241Z-227f8d",
         "skip_24h": 0,
-        "started_at": "2026-12-25T13:28:37Z",
+        "started_at": "2026-12-25T17:32:41Z",
         "status": "OK",
         "steps": [
           {
             "detail": "online=github.com:443 proxy_fb=False",
-            "duration_ms": 40,
+            "duration_ms": 44,
             "model_used": "",
             "seq": 1,
             "status": "OK",
@@ -1205,7 +1187,7 @@
           },
           {
             "detail": "be850=ch118",
-            "duration_ms": 1975,
+            "duration_ms": 1891,
             "model_used": "",
             "seq": 2,
             "status": "OK",
@@ -1223,7 +1205,7 @@
           },
           {
             "detail": "0 issues",
-            "duration_ms": 52,
+            "duration_ms": 50,
             "model_used": "",
             "seq": 4,
             "status": "OK",
@@ -1232,7 +1214,7 @@
           },
           {
             "detail": "files=25",
-            "duration_ms": 94,
+            "duration_ms": 79,
             "model_used": "",
             "seq": 5,
             "status": "OK",
@@ -1241,7 +1223,7 @@
           },
           {
             "detail": "committed=True pushed=True files=18",
-            "duration_ms": 2823,
+            "duration_ms": 3254,
             "model_used": "",
             "seq": 6,
             "status": "OK",
@@ -1440,23 +1422,23 @@
       },
       "youtube-sync": {
         "contour": "youtube-sync",
-        "duration_ms": 1096,
+        "duration_ms": 74,
         "error_24h": 0,
-        "finished_at": "2026-12-25T11:11:45Z",
+        "finished_at": "2026-12-25T18:39:40Z",
         "llm_calls": 0,
         "model_used": "",
-        "note": "mode=rss be850_vol2=518 eli5_queued=29",
-        "ok_24h": 2,
+        "note": "mode=post-sync-only post_sync=ok",
+        "ok_24h": 6,
         "output_tokens": 0,
         "prompt_tokens": 0,
-        "run_id": "youtube-sync-20261225T111144Z-36024b",
+        "run_id": "youtube-sync-20261225T183940Z-e060db",
         "skip_24h": 0,
-        "started_at": "2026-12-25T11:11:44Z",
+        "started_at": "2026-12-25T18:39:40Z",
         "status": "OK",
         "steps": [
           {
-            "detail": "online=www.youtube.com:443",
-            "duration_ms": 18,
+            "detail": "online=github.com:443",
+            "duration_ms": 41,
             "model_used": "",
             "seq": 1,
             "status": "OK",
@@ -1464,12 +1446,12 @@
             "total_tokens": 0
           },
           {
-            "detail": "be850=15 eli5=15",
-            "duration_ms": 1077,
+            "detail": "status=ok sok=unchanged be850=unchanged indexnow=unchanged",
+            "duration_ms": 33,
             "model_used": "",
             "seq": 2,
             "status": "OK",
-            "step_name": "fetch_feeds",
+            "step_name": "post_sync",
             "total_tokens": 0
           }
         ],
@@ -1477,8 +1459,8 @@
         "total_tokens": 0
       }
     },
-    "llm_calls_24h": 23,
-    "tokens_24h": 74540
+    "llm_calls_24h": 26,
+    "tokens_24h": 84351
   },
   "schema_version": 1,
   "self_control": {
@@ -1532,10 +1514,10 @@
           "was_opener": {
             "identical_consecutive_pairs": 0,
             "max_consecutive_opener_repeats": 1,
-            "rep_ratio": 0.0,
+            "rep_ratio": 0.1277,
             "samples": 5,
-            "total_trigrams": 70,
-            "unique_trigrams": 70
+            "total_trigrams": 94,
+            "unique_trigrams": 82
           }
         },
         "flagged_fields": [],
@@ -1610,7 +1592,7 @@
     "be850": {
       "date": "2026-12-25",
       "db_episodes_deployed": 13,
-      "detail": "Ch 118/850 (attention) + 518 Vol.II",
+      "detail": "Ch 118/850 (attention) + 525 Vol.II",
       "excerpt": "one: 118 the go of me came to a keep where every attention was put down in the account, though no attention was ever kept for the all who were there. the see of me saw a little…",
       "items_live": 118,
       "label": "Book850",
@@ -1619,7 +1601,7 @@
       "target_total": 850,
       "title": "Attention",
       "url": "https://be850.sok.lv/",
-      "volume2_items": 518,
+      "volume2_items": 525,
       "word": "attention"
     },
     "eli5": {
@@ -1723,7 +1705,7 @@
     }
   },
   "snapshot_date": "2026-12-25",
-  "snapshot_utc": "2026-12-25T17:32:43Z",
+  "snapshot_utc": "2026-12-25T19:07:04Z",
   "target_date": "2026-12-25",
   "telemetry_llm_tokens": 0,
   "topology": "1 hub (www) + 9 canonical subdomains = 10 sites",
