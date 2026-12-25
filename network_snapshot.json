@@ -25,13 +25,13 @@
         "aio_state": "ACTIVE",
         "contour": "be850",
         "fresh": true,
-        "is": "SKIP · 115/850 tracked (12 engine)",
+        "is": "OK · 116/850 tracked (13 engine)",
         "kind": "domain",
-        "today": "2026-12-24",
+        "today": "2026-12-25",
         "tomorrow": "Next 850-word chapter + Vol.II Short",
-        "was": "prior=ERROR (2026-12-24)",
+        "was": "prior=SKIP (2026-12-24)",
         "will_be": "Next 850-word chapter + Vol.II Short",
-        "yesterday": "2026-12-23"
+        "yesterday": "2026-12-24"
       },
       {
         "aio_state": "ACTIVE",
@@ -275,7 +275,7 @@
     "backup_verifier_active": 1,
     "broken_prod_deploys": 0,
     "eli5_quarantined_videos": 185,
-    "failed_sok_units": 1,
+    "failed_sok_units": 0,
     "latest_backup_file": "sok-db-2026-12-24.tar.zst",
     "risk_engine_active": 1,
     "site_validators_active": 10,
@@ -304,7 +304,7 @@
     },
     "domains_fresh": 10,
     "domains_total": 10,
-    "failed_sok_units": 1,
+    "failed_sok_units": 0,
     "horizon_scores": {
       "24h": {
         "hit": 87,
@@ -330,7 +330,7 @@
     "lab_decisive_target": 12,
     "lab_hit": 194,
     "lab_miss": 102,
-    "lab_next_window_summary": "4H in 0.8h (1 slot)",
+    "lab_next_window_summary": "4H in 0.1h (1 slot)",
     "lab_noise": 144,
     "lab_pending": 265,
     "lab_status": "ADJUSTED",
@@ -622,23 +622,23 @@
       },
       "be850": {
         "contour": "be850",
-        "duration_ms": 102735,
+        "duration_ms": 27805,
         "error_24h": 3,
-        "finished_at": "2026-12-24T22:28:34Z",
-        "llm_calls": 3,
-        "model_used": "gemini-3.5-flash-lite",
-        "note": "Validation gate failed before staging/deploy (no files or staged DB rows written): SPIRAL OOV words beyond #116 (7 occurrences): top, book, attention, power, large, history, tongue",
-        "ok_24h": 2,
-        "output_tokens": 1943,
-        "prompt_tokens": 5647,
-        "run_id": "be850-20261224T222651Z-75ed4f",
+        "finished_at": "2026-12-25T03:27:20Z",
+        "llm_calls": 1,
+        "model_used": "gemini-4-hydrogen",
+        "note": "thread=be850:ch116:attack",
+        "ok_24h": 3,
+        "output_tokens": 1125,
+        "prompt_tokens": 4301,
+        "run_id": "be850-20261225T032652Z-9e889a",
         "skip_24h": 0,
-        "started_at": "2026-12-24T22:26:51Z",
-        "status": "ERROR",
+        "started_at": "2026-12-25T03:26:52Z",
+        "status": "OK",
         "steps": [
           {
             "detail": "online=generativelanguage.googleapis.com:443 proxy_fb=False",
-            "duration_ms": 39,
+            "duration_ms": 34,
             "model_used": "",
             "seq": 1,
             "status": "OK",
@@ -647,7 +647,7 @@
           },
           {
             "detail": "ch=116:attack",
-            "duration_ms": 177,
+            "duration_ms": 185,
             "model_used": "",
             "seq": 2,
             "status": "OK",
@@ -656,25 +656,43 @@
           },
           {
             "detail": "",
-            "duration_ms": 102467,
-            "model_used": "gemini-3.5-flash-lite",
+            "duration_ms": 21492,
+            "model_used": "gemini-4-hydrogen",
             "seq": 3,
             "status": "OK",
             "step_name": "llm_generate",
-            "total_tokens": 7590
+            "total_tokens": 10003
           },
           {
-            "detail": "SPIRAL OOV words beyond #116 (7 occurrences): top, book, attention, power, large, history, tongue",
+            "detail": "0 issues",
             "duration_ms": 0,
             "model_used": "",
             "seq": 4,
-            "status": "WARN",
+            "status": "OK",
             "step_name": "validate_seo_gate",
+            "total_tokens": 0
+          },
+          {
+            "detail": "files=3",
+            "duration_ms": 1382,
+            "model_used": "",
+            "seq": 5,
+            "status": "OK",
+            "step_name": "build_artifacts",
+            "total_tokens": 0
+          },
+          {
+            "detail": "committed=True pushed=True files=5",
+            "duration_ms": 4662,
+            "model_used": "",
+            "seq": 6,
+            "status": "OK",
+            "step_name": "git_publish",
             "total_tokens": 0
           }
         ],
-        "target_date": "2026-12-24",
-        "total_tokens": 7590
+        "target_date": "2026-12-25",
+        "total_tokens": 10003
       },
       "be850-legacy": {
         "contour": "be850-legacy",
@@ -688,7 +706,7 @@
         "output_tokens": 0,
         "prompt_tokens": 0,
         "run_id": "be850-legacy-20261224T232539Z-6c20d2",
-        "skip_24h": 5,
+        "skip_24h": 4,
         "started_at": "2026-12-24T23:25:39Z",
         "status": "SKIP",
         "steps": [
@@ -1162,23 +1180,23 @@
       },
       "soklv": {
         "contour": "soklv",
-        "duration_ms": 4850,
+        "duration_ms": 4938,
         "error_24h": 0,
-        "finished_at": "2026-12-25T01:45:48Z",
+        "finished_at": "2026-12-25T02:46:38Z",
         "llm_calls": 0,
         "model_used": "rebuild-only",
         "note": "thread=soklv:2026-12-24:ch115",
-        "ok_24h": 11,
+        "ok_24h": 12,
         "output_tokens": 0,
         "prompt_tokens": 0,
-        "run_id": "soklv-20261225T014543Z-7ebb7d",
+        "run_id": "soklv-20261225T024633Z-6243e3",
         "skip_24h": 0,
-        "started_at": "2026-12-25T01:45:43Z",
+        "started_at": "2026-12-25T02:46:33Z",
         "status": "OK",
         "steps": [
           {
             "detail": "online=github.com:443 proxy_fb=False",
-            "duration_ms": 43,
+            "duration_ms": 41,
             "model_used": "",
             "seq": 1,
             "status": "OK",
@@ -1187,7 +1205,7 @@
           },
           {
             "detail": "be850=ch115",
-            "duration_ms": 1915,
+            "duration_ms": 1892,
             "model_used": "",
             "seq": 2,
             "status": "OK",
@@ -1205,7 +1223,7 @@
           },
           {
             "detail": "0 issues",
-            "duration_ms": 49,
+            "duration_ms": 47,
             "model_used": "",
             "seq": 4,
             "status": "OK",
@@ -1223,7 +1241,7 @@
           },
           {
             "detail": "committed=True pushed=True files=18",
-            "duration_ms": 2717,
+            "duration_ms": 2829,
             "model_used": "",
             "seq": 6,
             "status": "OK",
@@ -1459,8 +1477,8 @@
         "total_tokens": 0
       }
     },
-    "llm_calls_24h": 29,
-    "tokens_24h": 106352
+    "llm_calls_24h": 30,
+    "tokens_24h": 116355
   },
   "schema_version": 1,
   "self_control": {
@@ -1590,19 +1608,19 @@
       "url": "https://arcana.sok.lv/"
     },
     "be850": {
-      "date": "2026-12-24",
-      "db_episodes_deployed": 12,
-      "detail": "Ch 115/850 (art) + 518 Vol.II",
-      "excerpt": "the go of me came to a keep where every art was put down in the account, though no art was ever kept for the all who were there. the see of me saw a little through the far, though…",
-      "items_live": 115,
+      "date": "2026-12-25",
+      "db_episodes_deployed": 13,
+      "detail": "Ch 116/850 (attack) + 518 Vol.II",
+      "excerpt": "the go of me came to a keep where every attack was put down in the account, though no attack was ever kept for the all who were there. the see of me saw a little through the far…",
+      "items_live": 116,
       "label": "Book850",
-      "latest_url": "https://be850.sok.lv/art/",
-      "progress_pct": 13.53,
+      "latest_url": "https://be850.sok.lv/attack/",
+      "progress_pct": 13.65,
       "target_total": 850,
-      "title": "Art",
+      "title": "Attack",
       "url": "https://be850.sok.lv/",
       "volume2_items": 518,
-      "word": "art"
+      "word": "attack"
     },
     "eli5": {
       "date": "2026-12-25",
@@ -1705,12 +1723,12 @@
     }
   },
   "snapshot_date": "2026-12-25",
-  "snapshot_utc": "2026-12-25T02:46:35Z",
+  "snapshot_utc": "2026-12-25T03:27:22Z",
   "target_date": "2026-12-24",
   "telemetry_llm_tokens": 0,
   "topology": "1 hub (www) + 9 canonical subdomains = 10 sites",
-  "total_engine_deploys": 162,
-  "total_published_items": 552,
+  "total_engine_deploys": 163,
+  "total_published_items": 553,
   "trade": {
     "btc_price": 49160.0,
     "cash_usd": 1000.0,
