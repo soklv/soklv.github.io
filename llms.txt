@@ -1,6 +1,6 @@
 # sok.lv — Network Hub
 
-> Independent publishing network operated by KraSer Lab (Jūrmala, Latvia). Snapshot 2026-12-25T04:46:41Z.
+> Independent publishing network operated by KraSer Lab (Jūrmala, Latvia). Snapshot 2026-12-25T05:46:56Z.
 > 1 hub (www) + 9 canonical subdomains = 10 sites: eight topical subdomains across three Trust Zones (Languages, Science & ELI5, Daily Signals) plus Story (9th canonical subdomain, FSABC Chronicle).
 > Strict subdomain-only canon: horoscope & ephemeris live strictly on https://skychapter.sok.lv/; markets & simulated paper trading live strictly on https://papersky.sok.lv/.
 > Non-affiliation notice: sok.lv / KraSer Lab is independent and unaffiliated with SOK SIA / sokla.lv.
@@ -12,14 +12,14 @@
 - [Neural](https://neural.sok.lv/): 17 Profi-ELI5 daily AI briefings — latest (2026-12-25): Did Your LLM Really Forget? Tracking Factual Recall Across Post-Training
 - [Arcana](https://arcana.sok.lv/): 16 daily 3-card Tarot spreads — latest (2026-12-25): The Overgrown Garden: Trimming Drift to Guard the Present Harvest
 - [LV Story](https://lv.sok.lv/): Chapter 16 (A1) — living Latvian course anchored on BE850: Nodaļa 16: Dzīvā latviešu valoda — Chapter 16: Living Latvian Story (https://lv.sok.lv/chapters/chapter-16/)
-- [Story (Minimal Budget, Ten Sites)](https://story.sok.lv/): Chapter 13/24 (Act 3) — 9th canonical subdomain, FSABC chronicle & KDP spine: One Visual Grammar Across Ten Specialized Subdomains (https://story.sok.lv/chapters/chapter-13/)
+- [Story (Minimal Budget, Ten Sites)](https://story.sok.lv/): Chapter 14/24 (Act 3) — 9th canonical subdomain, FSABC chronicle & KDP spine: Evidence, Language, Simulation: Why Trust Zones Matter (https://story.sok.lv/chapters/chapter-14/)
 - [Sky Chapter](https://skychapter.sok.lv/): 32 canonical daily computed-ephemeris horoscope chapters — latest (2026-12-25): Sky Chapter · The Fullness of the Tide
 - [Vita](https://vita.sok.lv/): 25 evidence-led micronutrient notes — latest (2026-12-25): Chromium — The Metallic Trace Element in Insulin Signaling
 - [Paper Sky](https://papersky.sok.lv/): 28 canonical market chapters & simulated paper-trading journal — latest (2026-12-25): Chapter 28: Extreme Fear Meets Transitional MTF Structure in Paper Sky Simulation (equity $1000.00)
 
 ## Hub Pages
 
-- [Home](https://www.sok.lv/): Open Knowledge Network Hub (555 items across 1 hub + 9 canonical subdomains)
+- [Home](https://www.sok.lv/): Open Knowledge Network Hub (556 items across 1 hub + 9 canonical subdomains)
 - [Live Network Telemetry ($0.00 infra)](https://www.sok.lv/live/)
 - [Subdomain Directory & Archives](https://www.sok.lv/archive/)
 - [RSS Feeds Directory (all 10 sites)](https://www.sok.lv/feeds/)
