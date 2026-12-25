@@ -1,6 +1,6 @@
 # sok.lv — Network Hub
 
-> Independent publishing network operated by KraSer Lab (Jūrmala, Latvia). Snapshot 2026-12-25T10:01:43Z.
+> Independent publishing network operated by KraSer Lab (Jūrmala, Latvia). Snapshot 2026-12-25T12:45:20Z.
 > 1 hub (www) + 9 canonical subdomains = 10 sites: eight topical subdomains across three Trust Zones (Languages, Science & ELI5, Daily Signals) plus Story (9th canonical subdomain, FSABC Chronicle).
 > Strict subdomain-only canon: horoscope & ephemeris live strictly on https://skychapter.sok.lv/; markets & simulated paper trading live strictly on https://papersky.sok.lv/.
 > Non-affiliation notice: sok.lv / KraSer Lab is independent and unaffiliated with SOK SIA / sokla.lv.
@@ -19,7 +19,7 @@
 
 ## Hub Pages
 
-- [Home](https://www.sok.lv/): Open Knowledge Network Hub (558 items across 1 hub + 9 canonical subdomains)
+- [Home](https://www.sok.lv/): Open Knowledge Network Hub (559 items across 1 hub + 9 canonical subdomains)
 - [Live Network Telemetry ($0.00 infra)](https://www.sok.lv/live/)
 - [Subdomain Directory & Archives](https://www.sok.lv/archive/)
 - [RSS Feeds Directory (all 10 sites)](https://www.sok.lv/feeds/)
