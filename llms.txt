@@ -1,6 +1,6 @@
 # sok.lv — Network Hub
 
-> Independent publishing network operated by KraSer Lab (Jūrmala, Latvia). Snapshot 2026-12-26T15:36:24Z.
+> Independent publishing network operated by KraSer Lab (Jūrmala, Latvia). Snapshot 2026-12-26T15:52:34Z.
 > 1 hub (www) + 9 canonical subdomains = 10 sites: eight topical subdomains across three Trust Zones (Languages, Science & ELI5, Daily Signals) plus Story (9th canonical subdomain, FSABC Chronicle).
 > Strict subdomain-only canon: horoscope & ephemeris live strictly on https://skychapter.sok.lv/; markets & simulated paper trading live strictly on https://papersky.sok.lv/.
 > Non-affiliation notice: sok.lv / KraSer Lab is independent and unaffiliated with SOK SIA / sokla.lv.
@@ -13,9 +13,9 @@
 - [Arcana](https://arcana.sok.lv/): 17 daily 3-card Tarot spreads — latest (2026-12-26): The Shaken Scaffolding: Turning Quiet Hope into Strategic Clarity
 - [LV Story](https://lv.sok.lv/): Chapter 17 (A1) — living Latvian course anchored on BE850: Nodaļa 17: Austrumi, rietumi un rīcība — Chapter 17: East, West, and Action (https://lv.sok.lv/chapters/chapter-17/)
 - [Story (Minimal Budget, Ten Sites)](https://story.sok.lv/): Chapter 15/24 (Act 3) — 9th canonical subdomain, FSABC chronicle & KDP spine: Writing for Curious Humans First and Senior Engineers Second (https://story.sok.lv/chapters/chapter-15/)
-- [Sky Chapter](https://skychapter.sok.lv/): 34 canonical daily computed-ephemeris horoscope chapters — latest (2026-12-27): Sky Chapter · The Blueprint Meets the Wall
+- [Sky Chapter](https://skychapter.sok.lv/): 34 canonical daily computed-ephemeris horoscope chapters — latest (2026-12-27 (Kiribati UTC+14 edition)): Sky Chapter · The Blueprint Meets the Wall
 - [Vita](https://vita.sok.lv/): 26 evidence-led micronutrient notes — latest (2026-12-26): Folate (Vitamin B9) — The Cellular Blueprint Printer
-- [Paper Sky](https://papersky.sok.lv/): 29 canonical market chapters & simulated paper-trading journal — latest (2026-12-26): Chapter 29: Managing Extreme Fear with Controlled Paper Exposure (equity $1000.00)
+- [Paper Sky](https://papersky.sok.lv/): 29 canonical market chapters & simulated paper-trading journal — latest (2026-12-26, 00:05 UTC): Chapter 29: Managing Extreme Fear with Controlled Paper Exposure (equity $1000.00)
 
 ## Hub Pages
 
