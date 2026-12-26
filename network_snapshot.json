@@ -97,13 +97,13 @@
         "aio_state": "ACTIVE",
         "contour": "arcana",
         "fresh": true,
-        "is": "OK · 16 deployed",
+        "is": "OK · 17 deployed",
         "kind": "domain",
-        "today": "2026-12-25",
+        "today": "2026-12-26",
         "tomorrow": "Daily 3-card Tarot bridge synced to Moon",
-        "was": "prior=OK (2026-12-24)",
+        "was": "prior=OK (2026-12-25)",
         "will_be": "Daily 3-card Tarot bridge synced to Moon",
-        "yesterday": "2026-12-24"
+        "yesterday": "2026-12-25"
       },
       {
         "aio_state": "ACTIVE",
@@ -330,7 +330,7 @@
     "lab_decisive_target": 12,
     "lab_hit": 228,
     "lab_miss": 125,
-    "lab_next_window_summary": "4H in 0.0h (1 slot)",
+    "lab_next_window_summary": "4H ready now (6 pending)",
     "lab_noise": 184,
     "lab_pending": 276,
     "lab_status": "ADJUSTED",
@@ -483,23 +483,23 @@
       },
       "arcana": {
         "contour": "arcana",
-        "duration_ms": 16018,
+        "duration_ms": 19857,
         "error_24h": 0,
-        "finished_at": "2026-12-25T03:46:34Z",
+        "finished_at": "2026-12-26T03:46:38Z",
         "llm_calls": 1,
         "model_used": "gemini-3.5-flash-lite",
-        "note": "thread=arcana:41-03-39",
+        "note": "thread=arcana:17-16-56",
         "ok_24h": 1,
-        "output_tokens": 878,
-        "prompt_tokens": 1902,
-        "run_id": "arcana-20261225T034618Z-362c18",
+        "output_tokens": 918,
+        "prompt_tokens": 1915,
+        "run_id": "arcana-20261226T034618Z-95e1e7",
         "skip_24h": 0,
-        "started_at": "2026-12-25T03:46:18Z",
+        "started_at": "2026-12-26T03:46:18Z",
         "status": "OK",
         "steps": [
           {
             "detail": "online=generativelanguage.googleapis.com:443 proxy_fb=False",
-            "duration_ms": 24,
+            "duration_ms": 19,
             "model_used": "",
             "seq": 1,
             "status": "OK",
@@ -507,8 +507,8 @@
             "total_tokens": 0
           },
           {
-            "detail": "draw=41-03-39",
-            "duration_ms": 9,
+            "detail": "draw=17-16-56",
+            "duration_ms": 6,
             "model_used": "",
             "seq": 2,
             "status": "OK",
@@ -517,16 +517,16 @@
           },
           {
             "detail": "",
-            "duration_ms": 3354,
+            "duration_ms": 5824,
             "model_used": "gemini-3.5-flash-lite",
             "seq": 3,
             "status": "OK",
             "step_name": "llm_generate",
-            "total_tokens": 2780
+            "total_tokens": 2833
           },
           {
             "detail": "0 issues",
-            "duration_ms": 279,
+            "duration_ms": 277,
             "model_used": "",
             "seq": 4,
             "status": "OK",
@@ -534,8 +534,8 @@
             "total_tokens": 0
           },
           {
-            "detail": "files=48",
-            "duration_ms": 4652,
+            "detail": "files=50",
+            "duration_ms": 4946,
             "model_used": "",
             "seq": 5,
             "status": "OK",
@@ -543,8 +543,8 @@
             "total_tokens": 0
           },
           {
-            "detail": "committed=True pushed=True files=46",
-            "duration_ms": 7650,
+            "detail": "committed=True pushed=True files=48",
+            "duration_ms": 8736,
             "model_used": "",
             "seq": 6,
             "status": "OK",
@@ -552,8 +552,8 @@
             "total_tokens": 0
           }
         ],
-        "target_date": "2026-12-25",
-        "total_tokens": 2780
+        "target_date": "2026-12-26",
+        "total_tokens": 2833
       },
       "backup-daily": {
         "contour": "backup-daily",
@@ -1198,23 +1198,23 @@
       },
       "soklv": {
         "contour": "soklv",
-        "duration_ms": 4894,
+        "duration_ms": 4792,
         "error_24h": 0,
-        "finished_at": "2026-12-26T02:46:39Z",
+        "finished_at": "2026-12-26T03:32:41Z",
         "llm_calls": 0,
         "model_used": "rebuild-only",
         "note": "thread=soklv:2026-12-25:ch118",
         "ok_24h": 12,
         "output_tokens": 0,
         "prompt_tokens": 0,
-        "run_id": "soklv-20261226T024634Z-ae1246",
+        "run_id": "soklv-20261226T033236Z-95ccdc",
         "skip_24h": 0,
-        "started_at": "2026-12-26T02:46:34Z",
+        "started_at": "2026-12-26T03:32:36Z",
         "status": "OK",
         "steps": [
           {
             "detail": "online=github.com:443 proxy_fb=False",
-            "duration_ms": 41,
+            "duration_ms": 39,
             "model_used": "",
             "seq": 1,
             "status": "OK",
@@ -1223,7 +1223,7 @@
           },
           {
             "detail": "be850=ch118",
-            "duration_ms": 1930,
+            "duration_ms": 1923,
             "model_used": "",
             "seq": 2,
             "status": "OK",
@@ -1241,7 +1241,7 @@
           },
           {
             "detail": "0 issues",
-            "duration_ms": 48,
+            "duration_ms": 51,
             "model_used": "",
             "seq": 4,
             "status": "OK",
@@ -1250,7 +1250,7 @@
           },
           {
             "detail": "files=25",
-            "duration_ms": 78,
+            "duration_ms": 79,
             "model_used": "",
             "seq": 5,
             "status": "OK",
@@ -1259,7 +1259,7 @@
           },
           {
             "detail": "committed=True pushed=True files=18",
-            "duration_ms": 2743,
+            "duration_ms": 2647,
             "model_used": "",
             "seq": 6,
             "status": "OK",
@@ -1505,7 +1505,7 @@
       }
     },
     "llm_calls_24h": 28,
-    "tokens_24h": 86999
+    "tokens_24h": 87052
   },
   "schema_version": 1,
   "self_control": {
@@ -1621,17 +1621,17 @@
   },
   "sites": {
     "arcana": {
-      "cards": "Was: #41 Six of Cups (Reversed), Is: #03 The Empress (Reversed), Will Be: #39 Four of Cups (Upright)",
-      "date": "2026-12-25",
-      "db_episodes_deployed": 16,
-      "detail": "16 3-card spreads (41-03-39)",
-      "draw_code": "41-03-39",
-      "excerpt": "From drifting nostalgia to tangled expectations, today's 3-card spread anchors your focus in calm consolidation.",
-      "items_live": 16,
+      "cards": "Was: #17 The Star (Upright), Is: #16 The Tower (Reversed), Will Be: #56 Seven of Swords (Upright)",
+      "date": "2026-12-26",
+      "db_episodes_deployed": 17,
+      "detail": "17 3-card spreads (17-16-56)",
+      "draw_code": "17-16-56",
+      "excerpt": "From steady hope to patched cracks and sharp strategic tests—today's Tarot spread charts a course through reality checks.",
+      "items_live": 17,
       "label": "Arcana",
-      "latest_url": "https://arcana.sok.lv/episodes/2026-12-25/",
-      "moon": "🌕 full moon · 98%",
-      "title": "The Overgrown Garden: Trimming Drift to Guard the Present Harvest",
+      "latest_url": "https://arcana.sok.lv/episodes/2026-12-26/",
+      "moon": "🌖 waning gibbous · 93%",
+      "title": "The Shaken Scaffolding: Turning Quiet Hope into Strategic Clarity",
       "url": "https://arcana.sok.lv/"
     },
     "be850": {
@@ -1750,12 +1750,12 @@
     }
   },
   "snapshot_date": "2026-12-26",
-  "snapshot_utc": "2026-12-26T03:32:38Z",
+  "snapshot_utc": "2026-12-26T03:46:40Z",
   "target_date": "2026-12-25",
   "telemetry_llm_tokens": 0,
   "topology": "1 hub (www) + 9 canonical subdomains = 10 sites",
-  "total_engine_deploys": 173,
-  "total_published_items": 564,
+  "total_engine_deploys": 174,
+  "total_published_items": 565,
   "trade": {
     "btc_price": 49803.8,
     "cash_usd": 1000.0,
