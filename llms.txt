@@ -1,6 +1,6 @@
 # sok.lv — Network Hub
 
-> Independent publishing network operated by KraSer Lab (Jūrmala, Latvia). Snapshot 2026-12-25T19:07:04Z.
+> Independent publishing network operated by KraSer Lab (Jūrmala, Latvia). Snapshot 2026-12-26T00:46:39Z.
 > 1 hub (www) + 9 canonical subdomains = 10 sites: eight topical subdomains across three Trust Zones (Languages, Science & ELI5, Daily Signals) plus Story (9th canonical subdomain, FSABC Chronicle).
 > Strict subdomain-only canon: horoscope & ephemeris live strictly on https://skychapter.sok.lv/; markets & simulated paper trading live strictly on https://papersky.sok.lv/.
 > Non-affiliation notice: sok.lv / KraSer Lab is independent and unaffiliated with SOK SIA / sokla.lv.
@@ -15,11 +15,11 @@
 - [Story (Minimal Budget, Ten Sites)](https://story.sok.lv/): Chapter 14/24 (Act 3) — 9th canonical subdomain, FSABC chronicle & KDP spine: Evidence, Language, Simulation: Why Trust Zones Matter (https://story.sok.lv/chapters/chapter-14/)
 - [Sky Chapter](https://skychapter.sok.lv/): 33 canonical daily computed-ephemeris horoscope chapters — latest (2026-12-26): Sky Chapter · The Anchor in the Current
 - [Vita](https://vita.sok.lv/): 25 evidence-led micronutrient notes — latest (2026-12-25): Chromium — The Metallic Trace Element in Insulin Signaling
-- [Paper Sky](https://papersky.sok.lv/): 28 canonical market chapters & simulated paper-trading journal — latest (2026-12-25): Chapter 28: Extreme Fear Meets Transitional MTF Structure in Paper Sky Simulation (equity $1000.00)
+- [Paper Sky](https://papersky.sok.lv/): 29 canonical market chapters & simulated paper-trading journal — latest (2026-12-26): Chapter 29: Managing Extreme Fear with Controlled Paper Exposure (equity $1000.00)
 
 ## Hub Pages
 
-- [Home](https://www.sok.lv/): Open Knowledge Network Hub (560 items across 1 hub + 9 canonical subdomains)
+- [Home](https://www.sok.lv/): Open Knowledge Network Hub (561 items across 1 hub + 9 canonical subdomains)
 - [Live Network Telemetry ($0.00 infra)](https://www.sok.lv/live/)
 - [Subdomain Directory & Archives](https://www.sok.lv/archive/)
 - [RSS Feeds Directory (all 10 sites)](https://www.sok.lv/feeds/)
