@@ -37,7 +37,7 @@
         "aio_state": "ACTIVE",
         "contour": "eli5",
         "fresh": true,
-        "is": "SKIP · 14 deployed, 29 queued",
+        "is": "SKIP · 14 deployed, 31 queued",
         "kind": "domain",
         "today": "2026-12-25",
         "tomorrow": "Next queued YouTube topic explainer",
@@ -61,13 +61,13 @@
         "aio_state": "ACTIVE",
         "contour": "vita",
         "fresh": true,
-        "is": "OK · 25 notes (20 engine)",
+        "is": "OK · 26 notes (21 engine)",
         "kind": "domain",
-        "today": "2026-12-25",
+        "today": "2026-12-26",
         "tomorrow": "Weekly NIH ODS / EFSA micronutrient brief",
         "was": "prior=OK (2026-12-25)",
         "will_be": "Weekly NIH ODS / EFSA micronutrient brief",
-        "yesterday": "2026-12-24"
+        "yesterday": "2026-12-25"
       },
       {
         "aio_state": "ACTIVE",
@@ -330,7 +330,7 @@
     "lab_decisive_target": 12,
     "lab_hit": 228,
     "lab_miss": 125,
-    "lab_next_window_summary": "4H in 2.8h (1 slot)",
+    "lab_next_window_summary": "4H in 1.8h (1 slot)",
     "lab_noise": 184,
     "lab_pending": 276,
     "lab_status": "ADJUSTED",
@@ -1162,23 +1162,23 @@
       },
       "soklv": {
         "contour": "soklv",
-        "duration_ms": 5150,
+        "duration_ms": 5534,
         "error_24h": 0,
-        "finished_at": "2026-12-25T19:07:07Z",
+        "finished_at": "2026-12-26T00:46:42Z",
         "llm_calls": 0,
         "model_used": "rebuild-only",
         "note": "thread=soklv:2026-12-25:ch118",
         "ok_24h": 12,
         "output_tokens": 0,
         "prompt_tokens": 0,
-        "run_id": "soklv-20261225T190702Z-b72c8c",
+        "run_id": "soklv-20261226T004637Z-1460fd",
         "skip_24h": 0,
-        "started_at": "2026-12-25T19:07:02Z",
+        "started_at": "2026-12-26T00:46:37Z",
         "status": "OK",
         "steps": [
           {
             "detail": "online=github.com:443 proxy_fb=False",
-            "duration_ms": 42,
+            "duration_ms": 39,
             "model_used": "",
             "seq": 1,
             "status": "OK",
@@ -1187,7 +1187,7 @@
           },
           {
             "detail": "be850=ch118",
-            "duration_ms": 1907,
+            "duration_ms": 1908,
             "model_used": "",
             "seq": 2,
             "status": "OK",
@@ -1196,7 +1196,7 @@
           },
           {
             "detail": "reused 2026-12-25.md",
-            "duration_ms": 2,
+            "duration_ms": 0,
             "model_used": "rebuild-only",
             "seq": 3,
             "status": "SKIP",
@@ -1205,7 +1205,7 @@
           },
           {
             "detail": "0 issues",
-            "duration_ms": 48,
+            "duration_ms": 49,
             "model_used": "",
             "seq": 4,
             "status": "OK",
@@ -1214,7 +1214,7 @@
           },
           {
             "detail": "files=25",
-            "duration_ms": 81,
+            "duration_ms": 78,
             "model_used": "",
             "seq": 5,
             "status": "OK",
@@ -1223,7 +1223,7 @@
           },
           {
             "detail": "committed=True pushed=True files=18",
-            "duration_ms": 3018,
+            "duration_ms": 3408,
             "model_used": "",
             "seq": 6,
             "status": "OK",
@@ -1310,23 +1310,23 @@
       },
       "vita": {
         "contour": "vita",
-        "duration_ms": 3608,
+        "duration_ms": 16111,
         "error_24h": 0,
-        "finished_at": "2026-12-25T17:21:35Z",
-        "llm_calls": 0,
-        "model_used": "rebuild-only",
-        "note": "thread=mineral:chromium",
+        "finished_at": "2026-12-26T01:46:34Z",
+        "llm_calls": 2,
+        "model_used": "gemini-3.5-flash-lite",
+        "note": "thread=vitamin:folate",
         "ok_24h": 2,
-        "output_tokens": 0,
-        "prompt_tokens": 0,
-        "run_id": "vita-20261225T172131Z-91f593",
+        "output_tokens": 3142,
+        "prompt_tokens": 3550,
+        "run_id": "vita-20261226T014618Z-e92fdc",
         "skip_24h": 0,
-        "started_at": "2026-12-25T17:21:31Z",
+        "started_at": "2026-12-26T01:46:18Z",
         "status": "OK",
         "steps": [
           {
-            "detail": "online=github.com:443 proxy_fb=False",
-            "duration_ms": 40,
+            "detail": "online=generativelanguage.googleapis.com:443 proxy_fb=False",
+            "duration_ms": 32,
             "model_used": "",
             "seq": 1,
             "status": "OK",
@@ -1334,26 +1334,26 @@
             "total_tokens": 0
           },
           {
-            "detail": "reused 2026-12-25-chromium.md",
-            "duration_ms": 119,
+            "detail": "topic=folate",
+            "duration_ms": 1520,
             "model_used": "",
             "seq": 2,
-            "status": "SKIP",
+            "status": "OK",
             "step_name": "fetch_ephemeris",
             "total_tokens": 0
           },
           {
-            "detail": "reused 2026-12-25-chromium.md",
-            "duration_ms": 0,
-            "model_used": "rebuild-only",
+            "detail": "",
+            "duration_ms": 10165,
+            "model_used": "gemini-3.5-flash-lite",
             "seq": 3,
-            "status": "SKIP",
+            "status": "OK",
             "step_name": "llm_generate",
-            "total_tokens": 0
+            "total_tokens": 6692
           },
           {
             "detail": "0 issues",
-            "duration_ms": 79,
+            "duration_ms": 81,
             "model_used": "",
             "seq": 4,
             "status": "OK",
@@ -1362,7 +1362,7 @@
           },
           {
             "detail": "files=11",
-            "duration_ms": 242,
+            "duration_ms": 481,
             "model_used": "",
             "seq": 5,
             "status": "OK",
@@ -1371,7 +1371,7 @@
           },
           {
             "detail": "committed=True pushed=True files=11",
-            "duration_ms": 3077,
+            "duration_ms": 3736,
             "model_used": "",
             "seq": 6,
             "status": "OK",
@@ -1379,8 +1379,8 @@
             "total_tokens": 0
           }
         ],
-        "target_date": "2026-12-25",
-        "total_tokens": 0
+        "target_date": "2026-12-26",
+        "total_tokens": 6692
       },
       "weekly-optimizer": {
         "contour": "weekly-optimizer",
@@ -1422,23 +1422,23 @@
       },
       "youtube-sync": {
         "contour": "youtube-sync",
-        "duration_ms": 74,
+        "duration_ms": 6745,
         "error_24h": 0,
-        "finished_at": "2026-12-25T18:39:40Z",
+        "finished_at": "2026-12-26T01:11:53Z",
         "llm_calls": 0,
         "model_used": "",
-        "note": "mode=post-sync-only post_sync=ok",
-        "ok_24h": 5,
+        "note": "mode=rss be850_vol2=528 eli5_queued=31",
+        "ok_24h": 6,
         "output_tokens": 0,
         "prompt_tokens": 0,
-        "run_id": "youtube-sync-20261225T183940Z-e060db",
+        "run_id": "youtube-sync-20261226T011146Z-ba5463",
         "skip_24h": 0,
-        "started_at": "2026-12-25T18:39:40Z",
+        "started_at": "2026-12-26T01:11:46Z",
         "status": "OK",
         "steps": [
           {
-            "detail": "online=github.com:443",
-            "duration_ms": 41,
+            "detail": "online=www.youtube.com:443",
+            "duration_ms": 31,
             "model_used": "",
             "seq": 1,
             "status": "OK",
@@ -1446,21 +1446,30 @@
             "total_tokens": 0
           },
           {
-            "detail": "status=ok sok=unchanged be850=unchanged indexnow=unchanged",
-            "duration_ms": 33,
+            "detail": "be850=15 eli5=15",
+            "duration_ms": 1139,
             "model_used": "",
             "seq": 2,
+            "status": "OK",
+            "step_name": "fetch_feeds",
+            "total_tokens": 0
+          },
+          {
+            "detail": "status=ok sok=committed_and_pushed be850=committed_and_pushed indexnow=submitted",
+            "duration_ms": 5574,
+            "model_used": "",
+            "seq": 3,
             "status": "OK",
             "step_name": "post_sync",
             "total_tokens": 0
           }
         ],
-        "target_date": "2026-12-25",
+        "target_date": "2026-12-26",
         "total_tokens": 0
       }
     },
-    "llm_calls_24h": 27,
-    "tokens_24h": 91917
+    "llm_calls_24h": 28,
+    "tokens_24h": 95349
   },
   "schema_version": 1,
   "self_control": {
@@ -1592,7 +1601,7 @@
     "be850": {
       "date": "2026-12-25",
       "db_episodes_deployed": 13,
-      "detail": "Ch 118/850 (attention) + 525 Vol.II",
+      "detail": "Ch 118/850 (attention) + 528 Vol.II",
       "excerpt": "one: 118 the go of me came to a keep where every attention was put down in the account, though no attention was ever kept for the all who were there. the see of me saw a little…",
       "items_live": 118,
       "label": "Book850",
@@ -1601,21 +1610,21 @@
       "target_total": 850,
       "title": "Attention",
       "url": "https://be850.sok.lv/",
-      "volume2_items": 525,
+      "volume2_items": 528,
       "word": "attention"
     },
     "eli5": {
       "date": "2026-12-26",
       "db_episodes_deployed": 14,
       "deferred_quarantined": 185,
-      "detail": "274 pages (29 queued, 185 deferred)",
+      "detail": "274 pages (31 queued, 185 deferred)",
       "excerpt": "Explore Western civilization as a 3,000-year group project spanning ancient Greece, Rome, and the Judeo-Christian tradition.",
       "items_live": 274,
       "label": "ELI5",
       "latest_url": "https://eli5.sok.lv/western-civilization-3-000-year-group/",
-      "queued_long": 29,
+      "queued_long": 31,
       "title": "Western Civilization Explained Like a 3,000-Year Group Project",
-      "tracked_total": 644,
+      "tracked_total": 647,
       "url": "https://eli5.sok.lv/"
     },
     "lv": {
@@ -1692,25 +1701,25 @@
       "url": "https://story.sok.lv/"
     },
     "vita": {
-      "date": "2026-12-25",
-      "db_episodes_deployed": 20,
-      "detail": "25 notes (25 topics rotated)",
-      "excerpt": "Imagine a master lock smith trying to turn a stubborn deadbolt; inside our cellular machinery, trace metallic chromium has long been hypothesized to act like graphite powder…",
-      "items_live": 25,
+      "date": "2026-12-26",
+      "db_episodes_deployed": 21,
+      "detail": "26 notes (26 topics rotated)",
+      "excerpt": "Inside every dividing cell, folate acts as the microscopic molecular courier that hands over carbon atoms to write the code of life.",
+      "items_live": 26,
       "label": "Vita",
       "latest_url": "https://vita.sok.lv/",
-      "title": "Chromium — The Metallic Trace Element in Insulin Signaling",
-      "topics_tracked": 25,
+      "title": "Folate (Vitamin B9) — The Cellular Blueprint Printer",
+      "topics_tracked": 26,
       "url": "https://vita.sok.lv/"
     }
   },
   "snapshot_date": "2026-12-26",
-  "snapshot_utc": "2026-12-26T00:46:39Z",
+  "snapshot_utc": "2026-12-26T01:46:37Z",
   "target_date": "2026-12-25",
   "telemetry_llm_tokens": 0,
   "topology": "1 hub (www) + 9 canonical subdomains = 10 sites",
-  "total_engine_deploys": 170,
-  "total_published_items": 561,
+  "total_engine_deploys": 171,
+  "total_published_items": 562,
   "trade": {
     "btc_price": 49803.8,
     "cash_usd": 1000.0,
