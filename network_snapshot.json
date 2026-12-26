@@ -25,11 +25,11 @@
         "aio_state": "ACTIVE",
         "contour": "be850",
         "fresh": true,
-        "is": "ERROR · 118/850 tracked (13 engine)",
+        "is": "SKIP · 118/850 tracked (13 engine)",
         "kind": "domain",
         "today": "2026-12-25",
         "tomorrow": "Next 850-word chapter + Vol.II Short",
-        "was": "prior=SKIP (2026-12-26)",
+        "was": "prior=ERROR (2026-12-26)",
         "will_be": "Next 850-word chapter + Vol.II Short",
         "yesterday": "2026-12-24"
       },
@@ -121,13 +121,13 @@
         "aio_state": "ACTIVE",
         "contour": "story",
         "fresh": true,
-        "is": "OK · 14/24 chapters (12 engine)",
+        "is": "OK · 15/24 chapters (13 engine)",
         "kind": "domain",
-        "today": "2026-12-25",
+        "today": "2026-12-26",
         "tomorrow": "Next chapter in 24-chapter FSABC chronicle",
-        "was": "prior=OK (2026-12-24)",
+        "was": "prior=OK (2026-12-25)",
         "will_be": "Next chapter in 24-chapter FSABC chronicle",
-        "yesterday": "2026-12-24"
+        "yesterday": "2026-12-25"
       },
       {
         "aio_state": "ACTIVE",
@@ -330,7 +330,7 @@
     "lab_decisive_target": 12,
     "lab_hit": 239,
     "lab_miss": 127,
-    "lab_next_window_summary": "4H in 2.8h (1 slot)",
+    "lab_next_window_summary": "4H in 1.8h (1 slot)",
     "lab_noise": 189,
     "lab_pending": 276,
     "lab_status": "ADJUSTED",
@@ -678,18 +678,18 @@
       },
       "be850-legacy": {
         "contour": "be850-legacy",
-        "duration_ms": 354,
+        "duration_ms": 403,
         "error_24h": 0,
-        "finished_at": "2026-12-26T00:25:45Z",
+        "finished_at": "2026-12-26T05:25:46Z",
         "llm_calls": 0,
         "model_used": "0-tok deterministic",
         "note": "NOOP: all 82/82 legacy chapters aligned",
         "ok_24h": 0,
         "output_tokens": 0,
         "prompt_tokens": 0,
-        "run_id": "be850-legacy-20261226T002544Z-43525e",
-        "skip_24h": 4,
-        "started_at": "2026-12-26T00:25:44Z",
+        "run_id": "be850-legacy-20261226T052545Z-4a469d",
+        "skip_24h": 5,
+        "started_at": "2026-12-26T05:25:45Z",
         "status": "SKIP",
         "steps": [
           {
@@ -1198,18 +1198,18 @@
       },
       "soklv": {
         "contour": "soklv",
-        "duration_ms": 4952,
+        "duration_ms": 4984,
         "error_24h": 0,
-        "finished_at": "2026-12-26T03:46:43Z",
+        "finished_at": "2026-12-26T04:46:17Z",
         "llm_calls": 0,
         "model_used": "rebuild-only",
         "note": "thread=soklv:2026-12-25:ch118",
-        "ok_24h": 13,
+        "ok_24h": 12,
         "output_tokens": 0,
         "prompt_tokens": 0,
-        "run_id": "soklv-20261226T034638Z-dba62c",
+        "run_id": "soklv-20261226T044612Z-dc22d4",
         "skip_24h": 0,
-        "started_at": "2026-12-26T03:46:38Z",
+        "started_at": "2026-12-26T04:46:12Z",
         "status": "OK",
         "steps": [
           {
@@ -1223,7 +1223,7 @@
           },
           {
             "detail": "be850=ch118",
-            "duration_ms": 1851,
+            "duration_ms": 1906,
             "model_used": "",
             "seq": 2,
             "status": "OK",
@@ -1250,7 +1250,7 @@
           },
           {
             "detail": "files=25",
-            "duration_ms": 75,
+            "duration_ms": 80,
             "model_used": "",
             "seq": 5,
             "status": "OK",
@@ -1259,7 +1259,7 @@
           },
           {
             "detail": "committed=True pushed=True files=18",
-            "duration_ms": 2887,
+            "duration_ms": 2855,
             "model_used": "",
             "seq": 6,
             "status": "OK",
@@ -1272,23 +1272,23 @@
       },
       "story": {
         "contour": "story",
-        "duration_ms": 98924,
+        "duration_ms": 104727,
         "error_24h": 0,
-        "finished_at": "2026-12-25T05:46:53Z",
+        "finished_at": "2026-12-26T05:47:03Z",
         "llm_calls": 1,
         "model_used": "gemini-3.5-flash-lite",
-        "note": "thread=story:ch14:act3",
+        "note": "thread=story:ch15:act3",
         "ok_24h": 1,
-        "output_tokens": 1023,
-        "prompt_tokens": 2294,
-        "run_id": "story-20261225T054514Z-f4b300",
+        "output_tokens": 906,
+        "prompt_tokens": 2320,
+        "run_id": "story-20261226T054518Z-09a835",
         "skip_24h": 0,
-        "started_at": "2026-12-25T05:45:14Z",
+        "started_at": "2026-12-26T05:45:18Z",
         "status": "OK",
         "steps": [
           {
             "detail": "online=generativelanguage.googleapis.com:443 proxy_fb=False",
-            "duration_ms": 45,
+            "duration_ms": 38,
             "model_used": "",
             "seq": 1,
             "status": "OK",
@@ -1296,8 +1296,8 @@
             "total_tokens": 0
           },
           {
-            "detail": "ch=14:act3",
-            "duration_ms": 141,
+            "detail": "ch=15:act3",
+            "duration_ms": 153,
             "model_used": "",
             "seq": 2,
             "status": "OK",
@@ -1306,16 +1306,16 @@
           },
           {
             "detail": "",
-            "duration_ms": 85876,
+            "duration_ms": 91332,
             "model_used": "gemini-3.5-flash-lite",
             "seq": 3,
             "status": "OK",
             "step_name": "llm_generate",
-            "total_tokens": 3317
+            "total_tokens": 3226
           },
           {
             "detail": "0 issues",
-            "duration_ms": 194,
+            "duration_ms": 200,
             "model_used": "",
             "seq": 4,
             "status": "OK",
@@ -1323,8 +1323,8 @@
             "total_tokens": 0
           },
           {
-            "detail": "files=45",
-            "duration_ms": 4467,
+            "detail": "files=47",
+            "duration_ms": 4890,
             "model_used": "",
             "seq": 5,
             "status": "OK",
@@ -1332,8 +1332,8 @@
             "total_tokens": 0
           },
           {
-            "detail": "committed=True pushed=True files=43",
-            "duration_ms": 8143,
+            "detail": "committed=True pushed=True files=45",
+            "duration_ms": 8060,
             "model_used": "",
             "seq": 6,
             "status": "OK",
@@ -1341,8 +1341,8 @@
             "total_tokens": 0
           }
         ],
-        "target_date": "2026-12-25",
-        "total_tokens": 3317
+        "target_date": "2026-12-26",
+        "total_tokens": 3226
       },
       "vita": {
         "contour": "vita",
@@ -1505,7 +1505,7 @@
       }
     },
     "llm_calls_24h": 31,
-    "tokens_24h": 101539
+    "tokens_24h": 101448
   },
   "schema_version": 1,
   "self_control": {
@@ -1725,15 +1725,15 @@
     },
     "story": {
       "act": 3,
-      "date": "2026-12-25",
-      "db_episodes_deployed": 12,
-      "detail": "Ch 14/24 KDP spine (Act 3)",
-      "excerpt": "Isolating NIH and EFSA health digests from planetary fiction and paper-trading journals using strict Trust Zones and KraSer Lab branding.",
-      "items_live": 14,
+      "date": "2026-12-26",
+      "db_episodes_deployed": 13,
+      "detail": "Ch 15/24 KDP spine (Act 3)",
+      "excerpt": "Mastering the double-layer publishing cadence that pairs accessible ELI5 storytelling with dense Profi engineering specs for zero-budget creators.",
+      "items_live": 15,
       "label": "Story (FSABC Chronicle)",
-      "latest_url": "https://story.sok.lv/chapters/chapter-14/",
-      "milestone_tag": "ACT-III-TRUST-ZONES",
-      "title": "Evidence, Language, Simulation: Why Trust Zones Matter",
+      "latest_url": "https://story.sok.lv/chapters/chapter-15/",
+      "milestone_tag": "ACT-III-PROFI-ELI5",
+      "title": "Writing for Curious Humans First and Senior Engineers Second",
       "url": "https://story.sok.lv/"
     },
     "vita": {
@@ -1750,12 +1750,12 @@
     }
   },
   "snapshot_date": "2026-12-26",
-  "snapshot_utc": "2026-12-26T04:46:14Z",
+  "snapshot_utc": "2026-12-26T05:47:05Z",
   "target_date": "2026-12-25",
   "telemetry_llm_tokens": 0,
   "topology": "1 hub (www) + 9 canonical subdomains = 10 sites",
-  "total_engine_deploys": 175,
-  "total_published_items": 566,
+  "total_engine_deploys": 176,
+  "total_published_items": 567,
   "trade": {
     "btc_price": 48972.7,
     "cash_usd": 1000.0,
