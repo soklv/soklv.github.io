@@ -25,11 +25,11 @@
         "aio_state": "ACTIVE",
         "contour": "be850",
         "fresh": true,
-        "is": "SKIP · 118/850 tracked (13 engine)",
+        "is": "ERROR · 118/850 tracked (13 engine)",
         "kind": "domain",
         "today": "2026-12-25",
         "tomorrow": "Next 850-word chapter + Vol.II Short",
-        "was": "prior=ERROR (2026-12-27)",
+        "was": "prior=SKIP (2026-12-27)",
         "will_be": "Next 850-word chapter + Vol.II Short",
         "yesterday": "2026-12-24"
       },
@@ -121,19 +121,19 @@
         "aio_state": "ACTIVE",
         "contour": "story",
         "fresh": true,
-        "is": "OK · 15/24 chapters (13 engine)",
+        "is": "OK · 16/24 chapters (14 engine)",
         "kind": "domain",
-        "today": "2026-12-26",
+        "today": "2026-12-27",
         "tomorrow": "Next chapter in 24-chapter FSABC chronicle",
-        "was": "prior=OK (2026-12-25)",
+        "was": "prior=OK (2026-12-26)",
         "will_be": "Next chapter in 24-chapter FSABC chronicle",
-        "yesterday": "2026-12-25"
+        "yesterday": "2026-12-26"
       },
       {
         "aio_state": "ACTIVE",
         "contour": "soklv",
         "fresh": true,
-        "is": "OK · 20 deployed",
+        "is": "DEGRADED · 20 deployed",
         "kind": "domain",
         "today": "2026-12-26",
         "tomorrow": "Daily 10-domain hub & /live/ digest",
@@ -330,7 +330,7 @@
     "lab_decisive_target": 12,
     "lab_hit": 301,
     "lab_miss": 133,
-    "lab_next_window_summary": "4H in 2.8h (1 slot)",
+    "lab_next_window_summary": "4H in 1.8h (1 slot)",
     "lab_noise": 229,
     "lab_pending": 276,
     "lab_status": "ADJUSTED",
@@ -622,23 +622,23 @@
       },
       "be850": {
         "contour": "be850",
-        "duration_ms": 99945,
-        "error_24h": 4,
-        "finished_at": "2026-12-27T00:28:41Z",
+        "duration_ms": 102130,
+        "error_24h": 5,
+        "finished_at": "2026-12-27T05:28:44Z",
         "llm_calls": 2,
         "model_used": "gemini-3.5-flash-lite",
-        "note": "Validation gate failed before staging/deploy (no files or staged DB rows written): SPIRAL OOV words beyond #119 (22 occurrences): number, word, title, url, type, chapter, published, an, invisible, weight, draws, another, opposition, left, apart, separation, strength, remains, active, deep, within, experience; Stray metadata line in chapter body ('number: 119'); Stray metadata line in chapter body ('word: attraction'); Stray metadata line in chapter body ('title: Attraction'); Stray metadata line",
+        "note": "Validation gate failed before staging/deploy (no files or staged DB rows written): SPIRAL OOV words beyond #119 (46 occurrences): pull, side, things, stay, bring, objects, iron, moves, toward, magnet, amusing, park, person, gathers, strong, an, invisible, force, without, touch, clear, notice, around, apart, natural; Cross-chapter template clone detected vs prior chapter 'attention' (93% masked 5-gram overlap)",
         "ok_24h": 0,
-        "output_tokens": 1670,
-        "prompt_tokens": 6560,
-        "run_id": "be850-20261227T002701Z-a56bbf",
+        "output_tokens": 1984,
+        "prompt_tokens": 6552,
+        "run_id": "be850-20261227T052702Z-fe5b67",
         "skip_24h": 0,
-        "started_at": "2026-12-27T00:27:01Z",
+        "started_at": "2026-12-27T05:27:02Z",
         "status": "ERROR",
         "steps": [
           {
             "detail": "online=generativelanguage.googleapis.com:443 proxy_fb=False",
-            "duration_ms": 31,
+            "duration_ms": 24,
             "model_used": "",
             "seq": 1,
             "status": "OK",
@@ -647,7 +647,7 @@
           },
           {
             "detail": "ch=119:attraction",
-            "duration_ms": 253,
+            "duration_ms": 209,
             "model_used": "",
             "seq": 2,
             "status": "OK",
@@ -656,16 +656,16 @@
           },
           {
             "detail": "",
-            "duration_ms": 99610,
+            "duration_ms": 101845,
             "model_used": "gemini-3.5-flash-lite",
             "seq": 3,
             "status": "OK",
             "step_name": "llm_generate",
-            "total_tokens": 8230
+            "total_tokens": 8536
           },
           {
-            "detail": "SPIRAL OOV words beyond #119 (22 occurrences): number, word, title, url, type, chapter, published, an, invisible, weight, draws, another, opposition, left, apart, separation, strength, remains, active, deep, within, experience; Stray metadata line in chapter body ('number: 119');",
-            "duration_ms": 1,
+            "detail": "SPIRAL OOV words beyond #119 (46 occurrences): pull, side, things, stay, bring, objects, iron, moves, toward, magnet, amusing, park, person, gathers, strong, an, invisible, force, without, touch, clear, notice, around, apart, natural; Cross-chapter template clone detected vs prio",
+            "duration_ms": 2,
             "model_used": "",
             "seq": 4,
             "status": "WARN",
@@ -674,7 +674,7 @@
           }
         ],
         "target_date": "2026-12-27",
-        "total_tokens": 8230
+        "total_tokens": 8536
       },
       "be850-legacy": {
         "contour": "be850-legacy",
@@ -688,7 +688,7 @@
         "output_tokens": 0,
         "prompt_tokens": 0,
         "run_id": "be850-legacy-20261227T012549Z-ce4849",
-        "skip_24h": 5,
+        "skip_24h": 4,
         "started_at": "2026-12-27T01:25:49Z",
         "status": "SKIP",
         "steps": [
@@ -1162,23 +1162,23 @@
       },
       "soklv": {
         "contour": "soklv",
-        "duration_ms": 5318,
+        "duration_ms": 5003,
         "error_24h": 0,
-        "finished_at": "2026-12-27T03:46:11Z",
+        "finished_at": "2026-12-27T04:48:11Z",
         "llm_calls": 0,
         "model_used": "rebuild-only",
         "note": "thread=soklv:2026-12-26:ch118",
         "ok_24h": 11,
         "output_tokens": 0,
         "prompt_tokens": 0,
-        "run_id": "soklv-20261227T034605Z-7f9138",
+        "run_id": "soklv-20261227T044806Z-d307ac",
         "skip_24h": 0,
-        "started_at": "2026-12-27T03:46:05Z",
+        "started_at": "2026-12-27T04:48:06Z",
         "status": "OK",
         "steps": [
           {
             "detail": "online=github.com:443 proxy_fb=False",
-            "duration_ms": 42,
+            "duration_ms": 41,
             "model_used": "",
             "seq": 1,
             "status": "OK",
@@ -1187,7 +1187,7 @@
           },
           {
             "detail": "be850=ch118",
-            "duration_ms": 2064,
+            "duration_ms": 2020,
             "model_used": "",
             "seq": 2,
             "status": "OK",
@@ -1214,7 +1214,7 @@
           },
           {
             "detail": "files=25",
-            "duration_ms": 79,
+            "duration_ms": 81,
             "model_used": "",
             "seq": 5,
             "status": "OK",
@@ -1223,7 +1223,7 @@
           },
           {
             "detail": "committed=True pushed=True files=18",
-            "duration_ms": 3031,
+            "duration_ms": 2761,
             "model_used": "",
             "seq": 6,
             "status": "OK",
@@ -1236,23 +1236,23 @@
       },
       "story": {
         "contour": "story",
-        "duration_ms": 13718,
+        "duration_ms": 114517,
         "error_24h": 0,
-        "finished_at": "2026-12-26T16:16:42Z",
-        "llm_calls": 0,
-        "model_used": "rebuild-only",
-        "note": "thread=story:ch15:act3",
+        "finished_at": "2026-12-27T05:47:12Z",
+        "llm_calls": 1,
+        "model_used": "gemini-3.5-flash-lite",
+        "note": "thread=story:ch16:act3",
         "ok_24h": 7,
-        "output_tokens": 0,
-        "prompt_tokens": 0,
-        "run_id": "story-20261226T161629Z-698b97",
+        "output_tokens": 1810,
+        "prompt_tokens": 2394,
+        "run_id": "story-20261227T054518Z-6bf58a",
         "skip_24h": 0,
-        "started_at": "2026-12-26T16:16:29Z",
+        "started_at": "2026-12-27T05:45:18Z",
         "status": "OK",
         "steps": [
           {
-            "detail": "online=github.com:443 proxy_fb=False",
-            "duration_ms": 42,
+            "detail": "online=generativelanguage.googleapis.com:443 proxy_fb=False",
+            "duration_ms": 33,
             "model_used": "",
             "seq": 1,
             "status": "OK",
@@ -1260,26 +1260,26 @@
             "total_tokens": 0
           },
           {
-            "detail": "reused chapter-15.md",
-            "duration_ms": 131,
+            "detail": "ch=16:act3",
+            "duration_ms": 152,
             "model_used": "",
             "seq": 2,
-            "status": "SKIP",
+            "status": "OK",
             "step_name": "fetch_ephemeris",
             "total_tokens": 0
           },
           {
-            "detail": "reused chapter-15.md",
-            "duration_ms": 0,
-            "model_used": "rebuild-only",
+            "detail": "",
+            "duration_ms": 99542,
+            "model_used": "gemini-3.5-flash-lite",
             "seq": 3,
-            "status": "SKIP",
+            "status": "OK",
             "step_name": "llm_generate",
-            "total_tokens": 0
+            "total_tokens": 4204
           },
           {
             "detail": "0 issues",
-            "duration_ms": 202,
+            "duration_ms": 199,
             "model_used": "",
             "seq": 4,
             "status": "OK",
@@ -1287,8 +1287,8 @@
             "total_tokens": 0
           },
           {
-            "detail": "files=47",
-            "duration_ms": 4932,
+            "detail": "files=49",
+            "duration_ms": 5279,
             "model_used": "",
             "seq": 5,
             "status": "OK",
@@ -1296,8 +1296,8 @@
             "total_tokens": 0
           },
           {
-            "detail": "committed=True pushed=True files=45",
-            "duration_ms": 8358,
+            "detail": "committed=True pushed=True files=47",
+            "duration_ms": 9260,
             "model_used": "",
             "seq": 6,
             "status": "OK",
@@ -1305,8 +1305,8 @@
             "total_tokens": 0
           }
         ],
-        "target_date": "2026-12-26",
-        "total_tokens": 0
+        "target_date": "2026-12-27",
+        "total_tokens": 4204
       },
       "vita": {
         "contour": "vita",
@@ -1422,23 +1422,23 @@
       },
       "youtube-sync": {
         "contour": "youtube-sync",
-        "duration_ms": 1974,
+        "duration_ms": 17053,
         "error_24h": 0,
-        "finished_at": "2026-12-26T22:11:51Z",
+        "finished_at": "2026-12-27T05:12:07Z",
         "llm_calls": 0,
         "model_used": "",
-        "note": "mode=rss be850_vol2=539 eli5_queued=30",
+        "note": "mode=rss be850_vol2=539 eli5_queued=30 degraded=be850,eli5",
         "ok_24h": 3,
         "output_tokens": 0,
         "prompt_tokens": 0,
-        "run_id": "youtube-sync-20261226T221149Z-0aaaa9",
+        "run_id": "youtube-sync-20261227T051150Z-2b9f73",
         "skip_24h": 0,
-        "started_at": "2026-12-26T22:11:49Z",
-        "status": "OK",
+        "started_at": "2026-12-27T05:11:50Z",
+        "status": "DEGRADED",
         "steps": [
           {
             "detail": "online=www.youtube.com:443",
-            "duration_ms": 18,
+            "duration_ms": 23,
             "model_used": "",
             "seq": 1,
             "status": "OK",
@@ -1446,33 +1446,33 @@
             "total_tokens": 0
           },
           {
-            "detail": "be850=15 eli5=15",
-            "duration_ms": 1910,
+            "detail": "be850=15 eli5=15 degraded=be850,eli5",
+            "duration_ms": 17029,
             "model_used": "",
             "seq": 2,
-            "status": "OK",
+            "status": "WARN",
             "step_name": "fetch_feeds",
             "total_tokens": 0
           },
           {
-            "detail": "status=ok sok=unchanged be850=unchanged indexnow=unchanged",
-            "duration_ms": 45,
+            "detail": "skipped_degraded=be850,eli5",
+            "duration_ms": 0,
             "model_used": "",
             "seq": 3,
-            "status": "OK",
+            "status": "SKIP",
             "step_name": "post_sync",
             "total_tokens": 0
           }
         ],
-        "target_date": "2026-12-26",
+        "target_date": "2026-12-27",
         "total_tokens": 0
       }
     },
-    "llm_calls_24h": 25,
-    "tokens_24h": 81216
+    "llm_calls_24h": 27,
+    "tokens_24h": 90730
   },
   "reconcile": {
-    "checked_at_utc": "2026-12-27T04:48:08Z",
+    "checked_at_utc": "2026-12-27T05:47:15Z",
     "mismatches": [],
     "ok": true,
     "per_site": {
@@ -1529,10 +1529,10 @@
       },
       "story": {
         "git_ahead": 0,
-        "index_count": 15,
+        "index_count": 16,
         "ok": true,
-        "rss_count": 15,
-        "snapshot_items": 15
+        "rss_count": 16,
+        "snapshot_items": 16
       },
       "vita": {
         "git_ahead": 0,
@@ -1772,24 +1772,24 @@
       "excerpt": "Single JSON snapshot hub across 1 hub (www) + 9 canonical subdomains = 10 sites.",
       "items_live": 20,
       "label": "sok.lv Hub",
-      "latest_published_utc": "2026-12-27T04:48:06Z",
+      "latest_published_utc": "2026-12-27T05:47:13Z",
       "latest_url": "https://www.sok.lv/",
       "title": "sok.lv — Open Knowledge Network Hub",
       "url": "https://www.sok.lv/"
     },
     "story": {
       "act": 3,
-      "date": "2026-12-26",
-      "db_episodes_deployed": 13,
-      "detail": "Ch 15/24 KDP spine (Act 3)",
-      "excerpt": "Mastering the double-layer publishing cadence that pairs accessible ELI5 storytelling with dense Profi engineering specs for zero-budget creators.",
-      "index_count": 15,
-      "items_live": 15,
+      "date": "2026-12-27",
+      "db_episodes_deployed": 14,
+      "detail": "Ch 16/24 KDP spine (Act 3)",
+      "excerpt": "Bridging browser Web Speech lv-LV audio, English and Russian tap bridges, and Indo-European etymology on lv.sok.lv.",
+      "index_count": 16,
+      "items_live": 16,
       "label": "Story (FSABC Chronicle)",
-      "latest_published_utc": "2026-12-26T05:45:00Z",
-      "latest_url": "https://story.sok.lv/chapters/chapter-15/",
-      "milestone_tag": "ACT-III-PROFI-ELI5",
-      "title": "Writing for Curious Humans First and Senior Engineers Second",
+      "latest_published_utc": "2026-12-27T05:45:00Z",
+      "latest_url": "https://story.sok.lv/chapters/chapter-16/",
+      "milestone_tag": "ACT-III-LV-SOK",
+      "title": "Anchoring Latvian A1 to B2 Narrative on Basic English 850 Roots",
       "url": "https://story.sok.lv/"
     },
     "vita": {
@@ -1808,12 +1808,12 @@
     }
   },
   "snapshot_date": "2026-12-27",
-  "snapshot_utc": "2026-12-27T04:48:08Z",
+  "snapshot_utc": "2026-12-27T05:47:15Z",
   "target_date": "2026-12-26",
   "telemetry_llm_tokens": 0,
   "topology": "1 hub (www) + 9 canonical subdomains = 10 sites",
-  "total_engine_deploys": 183,
-  "total_published_items": 574,
+  "total_engine_deploys": 184,
+  "total_published_items": 575,
   "trade": {
     "btc_price": 49365.4,
     "cash_usd": 1000.0,
