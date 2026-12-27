@@ -25,11 +25,11 @@
         "aio_state": "ACTIVE",
         "contour": "be850",
         "fresh": true,
-        "is": "ERROR · 118/850 tracked (13 engine)",
+        "is": "SKIP · 118/850 tracked (13 engine)",
         "kind": "domain",
         "today": "2026-12-25",
         "tomorrow": "Next 850-word chapter + Vol.II Short",
-        "was": "prior=SKIP (2026-12-26)",
+        "was": "prior=ERROR (2026-12-27)",
         "will_be": "Next 850-word chapter + Vol.II Short",
         "yesterday": "2026-12-24"
       },
@@ -61,13 +61,13 @@
         "aio_state": "ACTIVE",
         "contour": "vita",
         "fresh": true,
-        "is": "OK · 26 notes (21 engine)",
+        "is": "OK · 27 notes (22 engine)",
         "kind": "domain",
-        "today": "2026-12-26",
+        "today": "2026-12-27",
         "tomorrow": "Weekly NIH ODS / EFSA micronutrient brief",
-        "was": "prior=OK (2026-12-25)",
+        "was": "prior=OK (2026-12-26)",
         "will_be": "Weekly NIH ODS / EFSA micronutrient brief",
-        "yesterday": "2026-12-25"
+        "yesterday": "2026-12-26"
       },
       {
         "aio_state": "ACTIVE",
@@ -330,7 +330,7 @@
     "lab_decisive_target": 12,
     "lab_hit": 292,
     "lab_miss": 132,
-    "lab_next_window_summary": "4H in 2.8h (1 slot)",
+    "lab_next_window_summary": "4H in 1.8h (1 slot)",
     "lab_noise": 221,
     "lab_pending": 276,
     "lab_status": "ADJUSTED",
@@ -678,18 +678,18 @@
       },
       "be850-legacy": {
         "contour": "be850-legacy",
-        "duration_ms": 328,
+        "duration_ms": 331,
         "error_24h": 0,
-        "finished_at": "2026-12-26T20:25:49Z",
+        "finished_at": "2026-12-27T01:25:50Z",
         "llm_calls": 0,
         "model_used": "0-tok deterministic",
         "note": "NOOP: all 82/82 legacy chapters aligned",
         "ok_24h": 0,
         "output_tokens": 0,
         "prompt_tokens": 0,
-        "run_id": "be850-legacy-20261226T202548Z-7b789f",
-        "skip_24h": 4,
-        "started_at": "2026-12-26T20:25:48Z",
+        "run_id": "be850-legacy-20261227T012549Z-ce4849",
+        "skip_24h": 5,
+        "started_at": "2026-12-27T01:25:49Z",
         "status": "SKIP",
         "steps": [
           {
@@ -702,7 +702,7 @@
             "total_tokens": 0
           }
         ],
-        "target_date": "2026-12-26",
+        "target_date": "2026-12-27",
         "total_tokens": 0
       },
       "boot-reconcile": {
@@ -1162,18 +1162,18 @@
       },
       "soklv": {
         "contour": "soklv",
-        "duration_ms": 5293,
+        "duration_ms": 5324,
         "error_24h": 0,
-        "finished_at": "2026-12-26T18:32:54Z",
+        "finished_at": "2026-12-27T00:46:40Z",
         "llm_calls": 0,
         "model_used": "rebuild-only",
         "note": "thread=soklv:2026-12-26:ch118",
         "ok_24h": 13,
         "output_tokens": 0,
         "prompt_tokens": 0,
-        "run_id": "soklv-20261226T183249Z-ab26a6",
+        "run_id": "soklv-20261227T004635Z-68cf47",
         "skip_24h": 0,
-        "started_at": "2026-12-26T18:32:49Z",
+        "started_at": "2026-12-27T00:46:35Z",
         "status": "OK",
         "steps": [
           {
@@ -1187,7 +1187,7 @@
           },
           {
             "detail": "be850=ch118",
-            "duration_ms": 2141,
+            "duration_ms": 2042,
             "model_used": "",
             "seq": 2,
             "status": "OK",
@@ -1214,7 +1214,7 @@
           },
           {
             "detail": "files=25",
-            "duration_ms": 85,
+            "duration_ms": 82,
             "model_used": "",
             "seq": 5,
             "status": "OK",
@@ -1223,7 +1223,7 @@
           },
           {
             "detail": "committed=True pushed=True files=18",
-            "duration_ms": 2917,
+            "duration_ms": 3051,
             "model_used": "",
             "seq": 6,
             "status": "OK",
@@ -1310,23 +1310,23 @@
       },
       "vita": {
         "contour": "vita",
-        "duration_ms": 16111,
+        "duration_ms": 11632,
         "error_24h": 0,
-        "finished_at": "2026-12-26T01:46:34Z",
-        "llm_calls": 2,
+        "finished_at": "2026-12-27T01:46:30Z",
+        "llm_calls": 1,
         "model_used": "gemini-3.5-flash-lite",
-        "note": "thread=vitamin:folate",
+        "note": "thread=mineral:copper",
         "ok_24h": 1,
-        "output_tokens": 3142,
-        "prompt_tokens": 3550,
-        "run_id": "vita-20261226T014618Z-e92fdc",
+        "output_tokens": 1639,
+        "prompt_tokens": 1691,
+        "run_id": "vita-20261227T014618Z-2ee5fe",
         "skip_24h": 0,
-        "started_at": "2026-12-26T01:46:18Z",
+        "started_at": "2026-12-27T01:46:18Z",
         "status": "OK",
         "steps": [
           {
             "detail": "online=generativelanguage.googleapis.com:443 proxy_fb=False",
-            "duration_ms": 32,
+            "duration_ms": 41,
             "model_used": "",
             "seq": 1,
             "status": "OK",
@@ -1334,8 +1334,8 @@
             "total_tokens": 0
           },
           {
-            "detail": "topic=folate",
-            "duration_ms": 1520,
+            "detail": "topic=copper",
+            "duration_ms": 1058,
             "model_used": "",
             "seq": 2,
             "status": "OK",
@@ -1344,16 +1344,16 @@
           },
           {
             "detail": "",
-            "duration_ms": 10165,
+            "duration_ms": 6720,
             "model_used": "gemini-3.5-flash-lite",
             "seq": 3,
             "status": "OK",
             "step_name": "llm_generate",
-            "total_tokens": 6692
+            "total_tokens": 3330
           },
           {
             "detail": "0 issues",
-            "duration_ms": 81,
+            "duration_ms": 54,
             "model_used": "",
             "seq": 4,
             "status": "OK",
@@ -1362,7 +1362,7 @@
           },
           {
             "detail": "files=11",
-            "duration_ms": 481,
+            "duration_ms": 501,
             "model_used": "",
             "seq": 5,
             "status": "OK",
@@ -1371,7 +1371,7 @@
           },
           {
             "detail": "committed=True pushed=True files=11",
-            "duration_ms": 3736,
+            "duration_ms": 3209,
             "model_used": "",
             "seq": 6,
             "status": "OK",
@@ -1379,8 +1379,8 @@
             "total_tokens": 0
           }
         ],
-        "target_date": "2026-12-26",
-        "total_tokens": 6692
+        "target_date": "2026-12-27",
+        "total_tokens": 3330
       },
       "weekly-optimizer": {
         "contour": "weekly-optimizer",
@@ -1428,7 +1428,7 @@
         "llm_calls": 0,
         "model_used": "",
         "note": "mode=rss be850_vol2=539 eli5_queued=30",
-        "ok_24h": 4,
+        "ok_24h": 3,
         "output_tokens": 0,
         "prompt_tokens": 0,
         "run_id": "youtube-sync-20261226T221149Z-0aaaa9",
@@ -1468,11 +1468,11 @@
         "total_tokens": 0
       }
     },
-    "llm_calls_24h": 30,
-    "tokens_24h": 99478
+    "llm_calls_24h": 29,
+    "tokens_24h": 96116
   },
   "reconcile": {
-    "checked_at_utc": "2026-12-27T00:46:37Z",
+    "checked_at_utc": "2026-12-27T01:46:32Z",
     "mismatches": [],
     "ok": true,
     "per_site": {
@@ -1536,10 +1536,10 @@
       },
       "vita": {
         "git_ahead": 0,
-        "index_count": 26,
+        "index_count": 27,
         "ok": true,
         "rss_count": 15,
-        "snapshot_items": 26
+        "snapshot_items": 27
       }
     },
     "sites_checked": 9,
@@ -1772,7 +1772,7 @@
       "excerpt": "Single JSON snapshot hub across 1 hub (www) + 9 canonical subdomains = 10 sites.",
       "items_live": 20,
       "label": "sok.lv Hub",
-      "latest_published_utc": "2026-12-27T00:46:35Z",
+      "latest_published_utc": "2026-12-27T01:46:30Z",
       "latest_url": "https://www.sok.lv/",
       "title": "sok.lv — Open Knowledge Network Hub",
       "url": "https://www.sok.lv/"
@@ -1793,27 +1793,27 @@
       "url": "https://story.sok.lv/"
     },
     "vita": {
-      "date": "2026-12-26",
-      "db_episodes_deployed": 21,
-      "detail": "26 notes (26 topics rotated)",
-      "excerpt": "Inside every dividing cell, folate acts as the microscopic molecular courier that hands over carbon atoms to write the code of life.",
-      "index_count": 26,
-      "items_live": 26,
+      "date": "2026-12-27",
+      "db_episodes_deployed": 22,
+      "detail": "27 notes (27 topics rotated)",
+      "excerpt": "Long before modern laboratories mapped elemental catalysts, ancient metallurgists hammered raw copper from the earth, unaware that identical transition-metal atoms were humming…",
+      "index_count": 27,
+      "items_live": 27,
       "label": "Vita",
-      "latest_published_utc": "2026-12-26T01:45:00Z",
+      "latest_published_utc": "2026-12-27T01:45:00Z",
       "latest_url": "https://vita.sok.lv/",
-      "title": "Folate (Vitamin B9) — The Cellular Blueprint Printer",
-      "topics_tracked": 26,
+      "title": "Copper — The Redox Spark and Cellular Conductor",
+      "topics_tracked": 27,
       "url": "https://vita.sok.lv/"
     }
   },
   "snapshot_date": "2026-12-27",
-  "snapshot_utc": "2026-12-27T00:46:37Z",
+  "snapshot_utc": "2026-12-27T01:46:32Z",
   "target_date": "2026-12-26",
   "telemetry_llm_tokens": 0,
   "topology": "1 hub (www) + 9 canonical subdomains = 10 sites",
-  "total_engine_deploys": 179,
-  "total_published_items": 570,
+  "total_engine_deploys": 180,
+  "total_published_items": 571,
   "trade": {
     "btc_price": 49300.8,
     "cash_usd": 1000.0,
