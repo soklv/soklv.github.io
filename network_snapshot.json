@@ -332,7 +332,7 @@
     "lab_decisive_target": 12,
     "lab_hit": 315,
     "lab_miss": 135,
-    "lab_next_window_summary": "4H in 2.1h (1 slot)",
+    "lab_next_window_summary": "4H in 1.0h (1 slot)",
     "lab_noise": 249,
     "lab_pending": 276,
     "lab_status": "ADJUSTED",
@@ -681,7 +681,7 @@
       "be850": {
         "contour": "be850",
         "duration_ms": 81248,
-        "error_24h": 5,
+        "error_24h": 4,
         "finished_at": "2026-12-27T10:28:24Z",
         "llm_calls": 2,
         "model_used": "gemini-3.5-flash-lite",
@@ -765,23 +765,23 @@
       },
       "boot-reconcile": {
         "contour": "boot-reconcile",
-        "duration_ms": 1358,
+        "duration_ms": 24156,
         "error_24h": 0,
-        "finished_at": "2026-12-27T06:45:06Z",
+        "finished_at": "2026-12-27T13:30:28Z",
         "llm_calls": 0,
         "model_used": "",
         "note": "net=ONLINE dbs=11/11 git_pushed=0 locks_rm=0 ep_actions=0 trade=FRESH",
-        "ok_24h": 1,
+        "ok_24h": 2,
         "output_tokens": 0,
         "prompt_tokens": 0,
-        "run_id": "boot-reconcile-20261227T064504Z-c7001b",
+        "run_id": "boot-reconcile-20261227T133004Z-6a5556",
         "skip_24h": 0,
-        "started_at": "2026-12-27T06:45:04Z",
+        "started_at": "2026-12-27T13:30:04Z",
         "status": "OK",
         "steps": [
           {
             "detail": "",
-            "duration_ms": 26,
+            "duration_ms": 42,
             "model_used": "",
             "seq": 1,
             "status": "OK",
@@ -790,7 +790,7 @@
           },
           {
             "detail": "",
-            "duration_ms": 418,
+            "duration_ms": 426,
             "model_used": "",
             "seq": 2,
             "status": "OK",
@@ -799,7 +799,7 @@
           },
           {
             "detail": "",
-            "duration_ms": 488,
+            "duration_ms": 440,
             "model_used": "",
             "seq": 3,
             "status": "OK",
@@ -808,7 +808,7 @@
           },
           {
             "detail": "",
-            "duration_ms": 423,
+            "duration_ms": 23245,
             "model_used": "",
             "seq": 4,
             "status": "OK",
@@ -830,23 +830,23 @@
       },
       "eli5": {
         "contour": "eli5",
-        "duration_ms": 27801,
+        "duration_ms": 30297,
         "error_24h": 0,
-        "finished_at": "2026-12-27T09:32:33Z",
+        "finished_at": "2026-12-27T14:32:37Z",
         "llm_calls": 0,
         "model_used": "",
         "note": "No ELI5 queue candidate passed Gate-3 verification: eA8Xruf9dBw:duplicate_wiki_topic:molotov-ribbentrop-pact-explained; s313pyFOp_E:duplicate_wiki_topic:yalta-split-of-europe; -dpKgh1DOOA:duplicate_wiki_topic:3-ancient-ingredients-inside-every-european; DpoQf2nFmgQ:duplicate_wiki_topic:from-freezing-stone-age-camps-bronze; _n8Sm_QqKhM:duplicate_wiki_topic:europe-went-from-empty-beaches-eu",
         "ok_24h": 0,
         "output_tokens": 0,
         "prompt_tokens": 0,
-        "run_id": "eli5-20261227T093205Z-2cf307",
+        "run_id": "eli5-20261227T143206Z-da97fd",
         "skip_24h": 5,
-        "started_at": "2026-12-27T09:32:05Z",
+        "started_at": "2026-12-27T14:32:06Z",
         "status": "SKIP",
         "steps": [
           {
             "detail": "online=generativelanguage.googleapis.com:443 proxy_fb=False",
-            "duration_ms": 24,
+            "duration_ms": 25,
             "model_used": "",
             "seq": 1,
             "status": "OK",
@@ -855,7 +855,7 @@
           },
           {
             "detail": "No ELI5 queue candidate passed Gate-3 verification: eA8Xruf9dBw:duplicate_wiki_topic:molotov-ribbentrop-pact-explained; s313pyFOp_E:duplicate_wiki_topic:yalta-split-of-europe; -dpKgh1DOOA:duplicate_wiki_topic:3-ancient-ingredients-inside-every-european; DpoQf2nFmgQ:duplicate_wiki_topic:from-freezing",
-            "duration_ms": 27709,
+            "duration_ms": 30219,
             "model_used": "",
             "seq": 2,
             "status": "ERROR",
@@ -1220,23 +1220,23 @@
       },
       "soklv": {
         "contour": "soklv",
-        "duration_ms": 12097,
+        "duration_ms": 5108,
         "error_24h": 0,
-        "finished_at": "2026-12-27T12:46:30Z",
-        "llm_calls": 1,
-        "model_used": "gemini-3.5-flash-lite",
+        "finished_at": "2026-12-27T13:30:28Z",
+        "llm_calls": 0,
+        "model_used": "rebuild-only",
         "note": "thread=soklv:2026-12-27:ch118",
-        "ok_24h": 11,
-        "output_tokens": 695,
-        "prompt_tokens": 1679,
-        "run_id": "soklv-20261227T124618Z-2f3ca3",
+        "ok_24h": 12,
+        "output_tokens": 0,
+        "prompt_tokens": 0,
+        "run_id": "soklv-20261227T133023Z-897565",
         "skip_24h": 0,
-        "started_at": "2026-12-27T12:46:18Z",
+        "started_at": "2026-12-27T13:30:23Z",
         "status": "OK",
         "steps": [
           {
-            "detail": "online=generativelanguage.googleapis.com:443 proxy_fb=False",
-            "duration_ms": 24,
+            "detail": "online=github.com:443 proxy_fb=False",
+            "duration_ms": 44,
             "model_used": "",
             "seq": 1,
             "status": "OK",
@@ -1245,7 +1245,7 @@
           },
           {
             "detail": "be850=ch118",
-            "duration_ms": 2226,
+            "duration_ms": 1981,
             "model_used": "",
             "seq": 2,
             "status": "OK",
@@ -1253,17 +1253,17 @@
             "total_tokens": 0
           },
           {
-            "detail": "",
-            "duration_ms": 6986,
-            "model_used": "gemini-3.5-flash-lite",
+            "detail": "reused 2026-12-27.md",
+            "duration_ms": 0,
+            "model_used": "rebuild-only",
             "seq": 3,
-            "status": "OK",
+            "status": "SKIP",
             "step_name": "llm_generate",
-            "total_tokens": 2374
+            "total_tokens": 0
           },
           {
             "detail": "0 issues",
-            "duration_ms": 46,
+            "duration_ms": 50,
             "model_used": "",
             "seq": 4,
             "status": "OK",
@@ -1272,7 +1272,7 @@
           },
           {
             "detail": "files=25",
-            "duration_ms": 83,
+            "duration_ms": 78,
             "model_used": "",
             "seq": 5,
             "status": "OK",
@@ -1281,7 +1281,7 @@
           },
           {
             "detail": "committed=True pushed=True files=18",
-            "duration_ms": 2680,
+            "duration_ms": 2904,
             "model_used": "",
             "seq": 6,
             "status": "OK",
@@ -1290,7 +1290,7 @@
           }
         ],
         "target_date": "2026-12-27",
-        "total_tokens": 2374
+        "total_tokens": 0
       },
       "story": {
         "contour": "story",
@@ -1526,11 +1526,11 @@
         "total_tokens": 0
       }
     },
-    "llm_calls_24h": 27,
-    "tokens_24h": 97990
+    "llm_calls_24h": 24,
+    "tokens_24h": 90460
   },
   "reconcile": {
-    "checked_at_utc": "2026-12-27T13:30:25Z",
+    "checked_at_utc": "2026-12-27T14:32:39Z",
     "mismatches": [],
     "ok": true,
     "per_site": {
@@ -1830,7 +1830,7 @@
       "excerpt": "Single JSON snapshot hub across 1 hub (www) + 9 canonical subdomains = 10 sites.",
       "items_live": 21,
       "label": "sok.lv Hub",
-      "latest_published_utc": "2026-12-27T13:30:23Z",
+      "latest_published_utc": "2026-12-27T14:32:37Z",
       "latest_url": "https://www.sok.lv/",
       "title": "sok.lv — Open Knowledge Network Hub",
       "url": "https://www.sok.lv/"
@@ -1866,7 +1866,7 @@
     }
   },
   "snapshot_date": "2026-12-27",
-  "snapshot_utc": "2026-12-27T13:30:25Z",
+  "snapshot_utc": "2026-12-27T14:32:39Z",
   "target_date": "2026-12-27",
   "telemetry_llm_tokens": 0,
   "topology": "1 hub (www) + 9 canonical subdomains = 10 sites",
