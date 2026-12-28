@@ -22,16 +22,16 @@
     },
     "contours": [
       {
-        "aio_state": "STALE",
+        "aio_state": "ACTIVE",
         "contour": "be850",
-        "fresh": false,
-        "is": "SKIP · 118/850 tracked (13 engine)",
+        "fresh": true,
+        "is": "OK · 119/850 tracked (14 engine)",
         "kind": "domain",
-        "today": "2026-12-25",
+        "today": "2026-12-28",
         "tomorrow": "Next 850-word chapter + Vol.II Short",
-        "was": "prior=ERROR (2026-12-28)",
+        "was": "prior=SKIP (2026-12-28)",
         "will_be": "Next 850-word chapter + Vol.II Short",
-        "yesterday": "2026-12-24"
+        "yesterday": "2026-12-25"
       },
       {
         "aio_state": "ACTIVE",
@@ -154,7 +154,7 @@
         "yesterday": "2026-12-28T1605"
       }
     ],
-    "domains_fresh": 9,
+    "domains_fresh": 10,
     "domains_total": 10,
     "self_control": {
       "ema_consistency": {
@@ -267,9 +267,7 @@
       "warnings": [],
       "warnings_count": 0
     },
-    "stale_domains": [
-      "be850"
-    ],
+    "stale_domains": [],
     "target_date": "2026-12-28"
   },
   "api_cost_usd": 0.0,
@@ -277,7 +275,7 @@
     "backup_verifier_active": 1,
     "broken_prod_deploys": 0,
     "eli5_quarantined_videos": 185,
-    "failed_sok_units": 2,
+    "failed_sok_units": 1,
     "latest_backup_file": "sok-db-2026-12-28.tar.zst",
     "risk_engine_active": 1,
     "site_validators_active": 10,
@@ -304,9 +302,9 @@
       "youtube_note": "YouTube Data API v3 403 quotaExceeded is expected on unbilled project quota; keyless yt-dlp fallback is active.",
       "youtube_sync_fallback": "EXPECTED_YTDLP_FALLBACK"
     },
-    "domains_fresh": 9,
+    "domains_fresh": 10,
     "domains_total": 10,
-    "failed_sok_units": 2,
+    "failed_sok_units": 1,
     "horizon_scores": {
       "24h": {
         "hit": 152,
@@ -332,7 +330,7 @@
     "lab_decisive_target": 12,
     "lab_hit": 386,
     "lab_miss": 156,
-    "lab_next_window_summary": "4H in 3.1h (1 slot)",
+    "lab_next_window_summary": "4H in 2.1h (1 slot)",
     "lab_noise": 301,
     "lab_pending": 276,
     "lab_status": "ADJUSTED",
@@ -447,9 +445,7 @@
       "warnings": [],
       "warnings_count": 0
     },
-    "stale_domains": [
-      "be850"
-    ],
+    "stale_domains": [],
     "timers_active": 18,
     "timers_expected": 18
   },
@@ -680,23 +676,23 @@
       },
       "be850": {
         "contour": "be850",
-        "duration_ms": 35529,
+        "duration_ms": 65929,
         "error_24h": 4,
-        "finished_at": "2026-12-28T16:27:45Z",
-        "llm_calls": 2,
-        "model_used": "gemini-3.1-flash-lite",
-        "note": "Validation gate failed before staging/deploy (no files or staged DB rows written): Frontmatter short '' != expected '0sEGxvnnPyg'; SPIRAL OOV words beyond #119 (64 occurrences): often, directed, specific, reason, start, an, interest, dance, song, push, moves, invite, object, your, life, monument, structure, old, equal, stood, stone, sun, form, could, away",
-        "ok_24h": 0,
-        "output_tokens": 1875,
-        "prompt_tokens": 6527,
-        "run_id": "be850-20261228T162709Z-c04408",
+        "finished_at": "2026-12-28T21:28:16Z",
+        "llm_calls": 1,
+        "model_used": "gemini-4-hydrogen",
+        "note": "thread=be850:ch119:attraction",
+        "ok_24h": 1,
+        "output_tokens": 1715,
+        "prompt_tokens": 3086,
+        "run_id": "be850-20261228T212710Z-ddbac7",
         "skip_24h": 0,
-        "started_at": "2026-12-28T16:27:09Z",
-        "status": "ERROR",
+        "started_at": "2026-12-28T21:27:10Z",
+        "status": "OK",
         "steps": [
           {
             "detail": "online=generativelanguage.googleapis.com:443 proxy_fb=False",
-            "duration_ms": 26,
+            "duration_ms": 25,
             "model_used": "",
             "seq": 1,
             "status": "OK",
@@ -705,7 +701,7 @@
           },
           {
             "detail": "ch=119:attraction",
-            "duration_ms": 236,
+            "duration_ms": 242,
             "model_used": "",
             "seq": 2,
             "status": "OK",
@@ -714,25 +710,43 @@
           },
           {
             "detail": "",
-            "duration_ms": 35213,
-            "model_used": "gemini-3.1-flash-lite",
+            "duration_ms": 61081,
+            "model_used": "gemini-4-hydrogen",
             "seq": 3,
             "status": "OK",
             "step_name": "llm_generate",
-            "total_tokens": 8402
+            "total_tokens": 15888
           },
           {
-            "detail": "Frontmatter short '' != expected '0sEGxvnnPyg'; SPIRAL OOV words beyond #119 (64 occurrences): often, directed, specific, reason, start, an, interest, dance, song, push, moves, invite, object, your, life, monument, structure, old, equal, stood, stone, sun, form, could, away",
-            "duration_ms": 2,
+            "detail": "0 issues",
+            "duration_ms": 4,
             "model_used": "",
             "seq": 4,
-            "status": "WARN",
+            "status": "OK",
             "step_name": "validate_seo_gate",
+            "total_tokens": 0
+          },
+          {
+            "detail": "files=3",
+            "duration_ms": 978,
+            "model_used": "",
+            "seq": 5,
+            "status": "OK",
+            "step_name": "build_artifacts",
+            "total_tokens": 0
+          },
+          {
+            "detail": "committed=True pushed=True files=5",
+            "duration_ms": 3545,
+            "model_used": "",
+            "seq": 6,
+            "status": "OK",
+            "step_name": "git_publish",
             "total_tokens": 0
           }
         ],
         "target_date": "2026-12-28",
-        "total_tokens": 8402
+        "total_tokens": 15888
       },
       "be850-legacy": {
         "contour": "be850-legacy",
@@ -746,7 +760,7 @@
         "output_tokens": 0,
         "prompt_tokens": 0,
         "run_id": "be850-legacy-20261228T172557Z-1eb3c4",
-        "skip_24h": 5,
+        "skip_24h": 4,
         "started_at": "2026-12-28T17:25:57Z",
         "status": "SKIP",
         "steps": [
@@ -1256,23 +1270,23 @@
       },
       "soklv": {
         "contour": "soklv",
-        "duration_ms": 5146,
+        "duration_ms": 5471,
         "error_24h": 0,
-        "finished_at": "2026-12-28T15:32:55Z",
+        "finished_at": "2026-12-28T20:32:59Z",
         "llm_calls": 0,
         "model_used": "rebuild-only",
         "note": "thread=soklv:2026-12-28:ch118",
-        "ok_24h": 9,
+        "ok_24h": 10,
         "output_tokens": 0,
         "prompt_tokens": 0,
-        "run_id": "soklv-20261228T153250Z-caf22e",
+        "run_id": "soklv-20261228T203254Z-4e1585",
         "skip_24h": 0,
-        "started_at": "2026-12-28T15:32:50Z",
+        "started_at": "2026-12-28T20:32:54Z",
         "status": "OK",
         "steps": [
           {
             "detail": "online=github.com:443 proxy_fb=False",
-            "duration_ms": 43,
+            "duration_ms": 42,
             "model_used": "",
             "seq": 1,
             "status": "OK",
@@ -1281,7 +1295,7 @@
           },
           {
             "detail": "be850=ch118",
-            "duration_ms": 2088,
+            "duration_ms": 2051,
             "model_used": "",
             "seq": 2,
             "status": "OK",
@@ -1299,7 +1313,7 @@
           },
           {
             "detail": "0 issues",
-            "duration_ms": 51,
+            "duration_ms": 50,
             "model_used": "",
             "seq": 4,
             "status": "OK",
@@ -1308,7 +1322,7 @@
           },
           {
             "detail": "files=25",
-            "duration_ms": 79,
+            "duration_ms": 78,
             "model_used": "",
             "seq": 5,
             "status": "OK",
@@ -1317,7 +1331,7 @@
           },
           {
             "detail": "committed=True pushed=True files=18",
-            "duration_ms": 2832,
+            "duration_ms": 3197,
             "model_used": "",
             "seq": 6,
             "status": "OK",
@@ -1562,11 +1576,11 @@
         "total_tokens": 0
       }
     },
-    "llm_calls_24h": 26,
-    "tokens_24h": 96790
+    "llm_calls_24h": 27,
+    "tokens_24h": 112678
   },
   "reconcile": {
-    "checked_at_utc": "2026-12-28T20:32:56Z",
+    "checked_at_utc": "2026-12-28T21:28:19Z",
     "mismatches": [],
     "ok": true,
     "per_site": {
@@ -1579,10 +1593,10 @@
       },
       "be850": {
         "git_ahead": 0,
-        "index_count": 118,
+        "index_count": 119,
         "ok": true,
-        "rss_count": 118,
-        "snapshot_items": 118
+        "rss_count": 119,
+        "snapshot_items": 119
       },
       "eli5": {
         "canonical_dir_count": 276,
@@ -1770,21 +1784,21 @@
       "url": "https://arcana.sok.lv/"
     },
     "be850": {
-      "date": "2026-12-25",
-      "db_episodes_deployed": 13,
-      "detail": "Ch 118/850 (attention) + 548 Vol.II",
-      "excerpt": "one: 118 the go of me came to a keep where every attention was put down in the account, though no attention was ever kept for the all who were there. the see of me saw a little…",
-      "index_count": 118,
-      "items_live": 118,
+      "date": "2026-12-28",
+      "db_episodes_deployed": 14,
+      "detail": "Ch 119/850 (attraction) + 548 Vol.II",
+      "excerpt": "When you go forward from the keep of the attention, the attempt, and the art, you come to the attraction. In the account we have till now, attention is the act you do when you see…",
+      "index_count": 119,
+      "items_live": 119,
       "label": "Book850",
-      "latest_published_utc": "2026-12-25T12:30:00Z",
-      "latest_url": "https://be850.sok.lv/attention/",
-      "progress_pct": 13.88,
+      "latest_published_utc": "2026-12-28T12:30:00Z",
+      "latest_url": "https://be850.sok.lv/attraction/",
+      "progress_pct": 14.0,
       "target_total": 850,
-      "title": "Attention",
+      "title": "Attraction",
       "url": "https://be850.sok.lv/",
       "volume2_items": 548,
-      "word": "attention"
+      "word": "attraction"
     },
     "eli5": {
       "date": "2026-12-28",
@@ -1866,7 +1880,7 @@
       "excerpt": "Single JSON snapshot hub across 1 hub (www) + 9 canonical subdomains = 10 sites.",
       "items_live": 22,
       "label": "sok.lv Hub",
-      "latest_published_utc": "2026-12-28T20:32:54Z",
+      "latest_published_utc": "2026-12-28T21:28:17Z",
       "latest_url": "https://www.sok.lv/",
       "title": "sok.lv — Open Knowledge Network Hub",
       "url": "https://www.sok.lv/"
@@ -1902,12 +1916,12 @@
     }
   },
   "snapshot_date": "2026-12-28",
-  "snapshot_utc": "2026-12-28T20:32:56Z",
+  "snapshot_utc": "2026-12-28T21:28:19Z",
   "target_date": "2026-12-28",
   "telemetry_llm_tokens": 0,
   "topology": "1 hub (www) + 9 canonical subdomains = 10 sites",
-  "total_engine_deploys": 195,
-  "total_published_items": 586,
+  "total_engine_deploys": 196,
+  "total_published_items": 587,
   "trade": {
     "btc_price": 48695.1,
     "cash_usd": 1000.0,
