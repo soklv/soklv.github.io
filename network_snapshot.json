@@ -49,13 +49,13 @@
         "aio_state": "ACTIVE",
         "contour": "skychapter",
         "fresh": true,
-        "is": "ERROR · 24 deployed",
+        "is": "OK · 25 deployed",
         "kind": "domain",
-        "today": "2026-12-28",
+        "today": "2026-12-29",
         "tomorrow": "Kiribati UTC+14 daily ephemeris edition",
-        "was": "prior=OK (2026-12-28)",
+        "was": "prior=ERROR (2026-12-29)",
         "will_be": "Kiribati UTC+14 daily ephemeris edition",
-        "yesterday": "2026-12-27"
+        "yesterday": "2026-12-28"
       },
       {
         "aio_state": "ACTIVE",
@@ -133,13 +133,13 @@
         "aio_state": "ACTIVE",
         "contour": "soklv",
         "fresh": true,
-        "is": "OK · 21 deployed",
+        "is": "OK · 22 deployed",
         "kind": "domain",
-        "today": "2026-12-27",
+        "today": "2026-12-28",
         "tomorrow": "Daily 10-domain hub & /live/ digest",
-        "was": "prior=NOOP (2026-12-28)",
+        "was": "prior=OK (2026-12-28)",
         "will_be": "Daily 10-domain hub & /live/ digest",
-        "yesterday": "2026-12-26"
+        "yesterday": "2026-12-27"
       },
       {
         "aio_state": "ACTIVE",
@@ -279,7 +279,7 @@
     "broken_prod_deploys": 0,
     "eli5_quarantined_videos": 185,
     "failed_sok_units": 2,
-    "latest_backup_file": "sok-db-2026-12-27.tar.zst",
+    "latest_backup_file": "sok-db-2026-12-28.tar.zst",
     "risk_engine_active": 1,
     "site_validators_active": 10,
     "timers_active_expected": 18
@@ -333,7 +333,7 @@
     "lab_decisive_target": 12,
     "lab_hit": 367,
     "lab_miss": 150,
-    "lab_next_window_summary": "4H in 2.8h (1 slot)",
+    "lab_next_window_summary": "4H in 2.1h (1 slot)",
     "lab_noise": 290,
     "lab_pending": 276,
     "lab_status": "ADJUSTED",
@@ -617,23 +617,23 @@
       },
       "backup-daily": {
         "contour": "backup-daily",
-        "duration_ms": 9093,
+        "duration_ms": 7986,
         "error_24h": 0,
-        "finished_at": "2026-12-27T13:05:27Z",
+        "finished_at": "2026-12-28T13:05:26Z",
         "llm_calls": 0,
         "model_used": "",
-        "note": "archive=sok-db-2026-12-27.tar.zst drive=quota_blocked_sa_0gb",
+        "note": "archive=sok-db-2026-12-28.tar.zst drive=quota_blocked_sa_0gb",
         "ok_24h": 1,
         "output_tokens": 0,
         "prompt_tokens": 0,
-        "run_id": "backup-daily-20261227T130518Z-b8aeaf",
+        "run_id": "backup-daily-20261228T130518Z-e5f5f1",
         "skip_24h": 0,
-        "started_at": "2026-12-27T13:05:18Z",
+        "started_at": "2026-12-28T13:05:18Z",
         "status": "OK",
         "steps": [
           {
             "detail": "dbs=11",
-            "duration_ms": 1260,
+            "duration_ms": 1224,
             "model_used": "",
             "seq": 1,
             "status": "OK",
@@ -641,8 +641,8 @@
             "total_tokens": 0
           },
           {
-            "detail": "sok-db-2026-12-27.tar.zst:1200934B",
-            "duration_ms": 180,
+            "detail": "sok-db-2026-12-28.tar.zst:1222428B",
+            "duration_ms": 183,
             "model_used": "",
             "seq": 2,
             "status": "OK",
@@ -650,8 +650,8 @@
             "total_tokens": 0
           },
           {
-            "detail": "16779 rows",
-            "duration_ms": 534,
+            "detail": "17258 rows",
+            "duration_ms": 529,
             "model_used": "",
             "seq": 3,
             "status": "OK",
@@ -660,7 +660,7 @@
           },
           {
             "detail": "quota_blocked_sa_0gb",
-            "duration_ms": 1075,
+            "duration_ms": 1063,
             "model_used": "",
             "seq": 4,
             "status": "OK",
@@ -668,8 +668,8 @@
             "total_tokens": 0
           },
           {
-            "detail": "2decb8eb0fc1",
-            "duration_ms": 2660,
+            "detail": "5db04e7bdb9c",
+            "duration_ms": 2211,
             "model_used": "",
             "seq": 5,
             "status": "OK",
@@ -677,7 +677,7 @@
             "total_tokens": 0
           }
         ],
-        "target_date": "2026-12-27",
+        "target_date": "2026-12-28",
         "total_tokens": 0
       },
       "be850": {
@@ -773,7 +773,7 @@
         "llm_calls": 0,
         "model_used": "",
         "note": "net=ONLINE dbs=11/11 git_pushed=0 locks_rm=0 ep_actions=0 trade=FRESH",
-        "ok_24h": 2,
+        "ok_24h": 1,
         "output_tokens": 0,
         "prompt_tokens": 0,
         "run_id": "boot-reconcile-20261228T064504Z-c87ee9",
@@ -1092,23 +1092,23 @@
       },
       "skychapter": {
         "contour": "skychapter",
-        "duration_ms": 153138,
+        "duration_ms": 16519,
         "error_24h": 1,
-        "finished_at": "2026-12-28T10:03:35Z",
+        "finished_at": "2026-12-28T13:30:22Z",
         "llm_calls": 1,
         "model_used": "gemini-3.5-flash-lite",
-        "note": "No sign arc headings found in generated markdown",
+        "note": "thread=Transitioning from structural design and resource auditing into a raw, illuminated assessment of how our grand plans actually serve our emotional core.",
         "ok_24h": 1,
-        "output_tokens": 3173,
+        "output_tokens": 3570,
         "prompt_tokens": 4112,
-        "run_id": "skychapter-20261228T100102Z-b26b05",
+        "run_id": "skychapter-20261228T133006Z-9d3139",
         "skip_24h": 0,
-        "started_at": "2026-12-28T10:01:02Z",
-        "status": "ERROR",
+        "started_at": "2026-12-28T13:30:06Z",
+        "status": "OK",
         "steps": [
           {
             "detail": "online=generativelanguage.googleapis.com:443 proxy_fb=False",
-            "duration_ms": 39,
+            "duration_ms": 25,
             "model_used": "",
             "seq": 1,
             "status": "OK",
@@ -1126,12 +1126,12 @@
           },
           {
             "detail": "",
-            "duration_ms": 152999,
+            "duration_ms": 10739,
             "model_used": "gemini-3.5-flash-lite",
             "seq": 3,
             "status": "OK",
             "step_name": "llm_generate",
-            "total_tokens": 7285
+            "total_tokens": 7682
           },
           {
             "detail": "0 issues",
@@ -1143,17 +1143,26 @@
             "total_tokens": 0
           },
           {
-            "detail": "No sign arc headings found in generated markdown",
-            "duration_ms": 12,
+            "detail": "files=25",
+            "duration_ms": 1450,
             "model_used": "",
             "seq": 5,
-            "status": "ERROR",
+            "status": "OK",
             "step_name": "build_artifacts",
+            "total_tokens": 0
+          },
+          {
+            "detail": "committed=True pushed=True files=25",
+            "duration_ms": 4239,
+            "model_used": "",
+            "seq": 6,
+            "status": "OK",
+            "step_name": "git_publish",
             "total_tokens": 0
           }
         ],
         "target_date": "2026-12-29",
-        "total_tokens": 7285
+        "total_tokens": 7682
       },
       "sok-trade-4h": {
         "contour": "sok-trade-4h",
@@ -1213,23 +1222,23 @@
       },
       "soklv": {
         "contour": "soklv",
-        "duration_ms": 5170,
+        "duration_ms": 12320,
         "error_24h": 0,
-        "finished_at": "2026-12-28T05:47:18Z",
-        "llm_calls": 0,
-        "model_used": "rebuild-only",
-        "note": "thread=soklv:2026-12-27:ch118",
+        "finished_at": "2026-12-28T12:45:30Z",
+        "llm_calls": 1,
+        "model_used": "gemini-3.5-flash-lite",
+        "note": "thread=soklv:2026-12-28:ch118",
         "ok_24h": 9,
-        "output_tokens": 0,
-        "prompt_tokens": 0,
-        "run_id": "soklv-20261228T054713Z-7cf1a6",
+        "output_tokens": 889,
+        "prompt_tokens": 1668,
+        "run_id": "soklv-20261228T124518Z-983b3c",
         "skip_24h": 0,
-        "started_at": "2026-12-28T05:47:13Z",
+        "started_at": "2026-12-28T12:45:18Z",
         "status": "OK",
         "steps": [
           {
-            "detail": "online=github.com:443 proxy_fb=False",
-            "duration_ms": 41,
+            "detail": "online=generativelanguage.googleapis.com:443 proxy_fb=False",
+            "duration_ms": 25,
             "model_used": "",
             "seq": 1,
             "status": "OK",
@@ -1238,7 +1247,7 @@
           },
           {
             "detail": "be850=ch118",
-            "duration_ms": 2018,
+            "duration_ms": 2240,
             "model_used": "",
             "seq": 2,
             "status": "OK",
@@ -1246,17 +1255,17 @@
             "total_tokens": 0
           },
           {
-            "detail": "reused 2026-12-27.md",
-            "duration_ms": 0,
-            "model_used": "rebuild-only",
+            "detail": "",
+            "duration_ms": 6782,
+            "model_used": "gemini-3.5-flash-lite",
             "seq": 3,
-            "status": "SKIP",
+            "status": "OK",
             "step_name": "llm_generate",
-            "total_tokens": 0
+            "total_tokens": 2557
           },
           {
             "detail": "0 issues",
-            "duration_ms": 50,
+            "duration_ms": 47,
             "model_used": "",
             "seq": 4,
             "status": "OK",
@@ -1265,7 +1274,7 @@
           },
           {
             "detail": "files=25",
-            "duration_ms": 77,
+            "duration_ms": 84,
             "model_used": "",
             "seq": 5,
             "status": "OK",
@@ -1274,7 +1283,7 @@
           },
           {
             "detail": "committed=True pushed=True files=18",
-            "duration_ms": 2930,
+            "duration_ms": 3091,
             "model_used": "",
             "seq": 6,
             "status": "OK",
@@ -1282,8 +1291,8 @@
             "total_tokens": 0
           }
         ],
-        "target_date": "2026-12-27",
-        "total_tokens": 0
+        "target_date": "2026-12-28",
+        "total_tokens": 2557
       },
       "story": {
         "contour": "story",
@@ -1520,10 +1529,10 @@
       }
     },
     "llm_calls_24h": 27,
-    "tokens_24h": 102100
+    "tokens_24h": 102606
   },
   "reconcile": {
-    "checked_at_utc": "2026-12-28T12:45:20Z",
+    "checked_at_utc": "2026-12-28T13:30:25Z",
     "mismatches": [],
     "ok": true,
     "per_site": {
@@ -1573,10 +1582,10 @@
       },
       "skychapter": {
         "git_ahead": 0,
-        "index_count": 35,
+        "index_count": 36,
         "ok": true,
         "rss_count": 15,
-        "snapshot_items": 35
+        "snapshot_items": 36
       },
       "story": {
         "git_ahead": 0,
@@ -1802,28 +1811,28 @@
       "url": "https://papersky.sok.lv/"
     },
     "skychapter": {
-      "date": "2026-12-28",
-      "db_episodes_deployed": 24,
-      "detail": "35 daily chapters",
-      "excerpt": "Yesterday's structural blueprint met the unyielding stone of reality; today, the debris clears to reveal exactly where the foundation holds and where it fractures.",
-      "index_count": 35,
-      "items_live": 35,
+      "date": "2026-12-29",
+      "db_episodes_deployed": 25,
+      "detail": "36 daily chapters",
+      "excerpt": "Yesterday’s blueprints hit immovable resistance, and today we pick up the drill to see what kind of foundations we actually built.",
+      "index_count": 36,
+      "items_live": 36,
       "label": "Sky Chapter",
-      "latest_published_utc": "2026-12-28T00:00:00Z",
-      "latest_url": "https://skychapter.sok.lv/archive/2026-12-28/",
-      "moon": "🌖 waning gibbous · 79%",
-      "title": "Sky Chapter · The Anatomy of the Pivot",
+      "latest_published_utc": "2026-12-29T00:00:00Z",
+      "latest_url": "https://skychapter.sok.lv/archive/2026-12-29/",
+      "moon": "🌖 waning gibbous · 69%",
+      "title": "Sky Chapter · The Architect's Anatomy",
       "url": "https://skychapter.sok.lv/"
     },
     "soklv": {
       "date": "2026-12-28",
-      "db_editions": 21,
-      "db_episodes_deployed": 21,
+      "db_editions": 22,
+      "db_episodes_deployed": 22,
       "detail": "22 hub editions (1 hub + 9 canonical subdomains)",
       "excerpt": "Single JSON snapshot hub across 1 hub (www) + 9 canonical subdomains = 10 sites.",
       "items_live": 22,
       "label": "sok.lv Hub",
-      "latest_published_utc": "2026-12-28T12:45:18Z",
+      "latest_published_utc": "2026-12-28T13:30:23Z",
       "latest_url": "https://www.sok.lv/",
       "title": "sok.lv — Open Knowledge Network Hub",
       "url": "https://www.sok.lv/"
@@ -1859,12 +1868,12 @@
     }
   },
   "snapshot_date": "2026-12-28",
-  "snapshot_utc": "2026-12-28T12:45:20Z",
+  "snapshot_utc": "2026-12-28T13:30:25Z",
   "target_date": "2026-12-28",
   "telemetry_llm_tokens": 0,
   "topology": "1 hub (www) + 9 canonical subdomains = 10 sites",
-  "total_engine_deploys": 192,
-  "total_published_items": 584,
+  "total_engine_deploys": 194,
+  "total_published_items": 585,
   "trade": {
     "btc_price": 48105.6,
     "cash_usd": 1000.0,
