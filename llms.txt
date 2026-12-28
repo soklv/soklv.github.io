@@ -1,6 +1,6 @@
 # sok.lv — Network Hub
 
-> Independent publishing network operated by KraSer Lab (Jūrmala, Latvia). Snapshot 2026-12-28T04:48:36Z.
+> Independent publishing network operated by KraSer Lab (Jūrmala, Latvia). Snapshot 2026-12-28T05:47:15Z.
 > 1 hub (www) + 9 canonical subdomains = 10 sites: eight topical subdomains across three Trust Zones (Languages, Science & ELI5, Daily Signals) plus Story (9th canonical subdomain, FSABC Chronicle).
 > Strict subdomain-only canon: horoscope & ephemeris live strictly on https://skychapter.sok.lv/; markets & simulated paper trading live strictly on https://papersky.sok.lv/.
 > Non-affiliation notice: sok.lv / KraSer Lab is independent and unaffiliated with SOK SIA / sokla.lv.
@@ -12,14 +12,14 @@
 - [Neural](https://neural.sok.lv/): 20 Profi-ELI5 daily AI briefings — latest (2026-12-28): BambooSR: Reconstructing Dark Matter Signals with Physics-Aware Neural Fields
 - [Arcana](https://arcana.sok.lv/): 19 daily 3-card Tarot spreads — latest (2026-12-28): From Spark to Solid Stone: Structuring the Kinetic Drive
 - [LV Story](https://lv.sok.lv/): Chapter 19 (A1) — living Latvian course anchored on BE850: Dzīvnieki, atbildes un saruna parkā — Animals, Answers, and a Talk in the Park (https://lv.sok.lv/chapters/chapter-19/)
-- [Story (Minimal Budget, Ten Sites)](https://story.sok.lv/): Chapter 16/24 (Act 3) — 9th canonical subdomain, FSABC chronicle & KDP spine: Anchoring Latvian A1 to B2 Narrative on Basic English 850 Roots (https://story.sok.lv/chapters/chapter-16/)
+- [Story (Minimal Budget, Ten Sites)](https://story.sok.lv/): Chapter 17/24 (Act 3) — 9th canonical subdomain, FSABC chronicle & KDP spine: Neural Papers and Arcana Mirrors: Reusing Zero-Token Pipelines (https://story.sok.lv/chapters/chapter-17/)
 - [Sky Chapter](https://skychapter.sok.lv/): 35 canonical daily computed-ephemeris horoscope chapters — latest (2026-12-28): Sky Chapter · The Anatomy of the Pivot
 - [Vita](https://vita.sok.lv/): 28 evidence-led micronutrient notes — latest (2026-12-28): Niacin (Vitamin B3) — The Cellular Spark of Energy and Repair
 - [Paper Sky](https://papersky.sok.lv/): 31 canonical market chapters & simulated paper-trading journal — latest (2026-12-28, 00:05 UTC): Chapter 31: Extreme Fear Meets Sideline Discipline in Paper Sky (equity $1000.00)
 
 ## Hub Pages
 
-- [Home](https://www.sok.lv/): Open Knowledge Network Hub (582 items across 1 hub + 9 canonical subdomains)
+- [Home](https://www.sok.lv/): Open Knowledge Network Hub (583 items across 1 hub + 9 canonical subdomains)
 - [Live Network Telemetry ($0.00 infra)](https://www.sok.lv/live/)
 - [Subdomain Directory & Archives](https://www.sok.lv/archive/)
 - [RSS Feeds Directory (all 10 sites)](https://www.sok.lv/feeds/)
