@@ -1,6 +1,6 @@
 # sok.lv — Network Hub
 
-> Independent publishing network operated by KraSer Lab (Jūrmala, Latvia). Snapshot 2026-12-29T04:48:29Z.
+> Independent publishing network operated by KraSer Lab (Jūrmala, Latvia). Snapshot 2026-12-29T05:48:04Z.
 > 1 hub (www) + 9 canonical subdomains = 10 sites: eight topical subdomains across three Trust Zones (Languages, Science & ELI5, Daily Signals) plus Story (9th canonical subdomain, FSABC Chronicle).
 > Strict subdomain-only canon: horoscope & ephemeris live strictly on https://skychapter.sok.lv/; markets & simulated paper trading live strictly on https://papersky.sok.lv/.
 > Non-affiliation notice: sok.lv / KraSer Lab is independent and unaffiliated with SOK SIA / sokla.lv.
@@ -12,14 +12,14 @@
 - [Neural](https://neural.sok.lv/): 21 Profi-ELI5 daily AI briefings — latest (2026-12-29): NumericBridge: Fixing Cross-Hardware Numerical Discrepancies at Scale
 - [Arcana](https://arcana.sok.lv/): 20 daily 3-card Tarot spreads — latest (2026-12-29): Stepping Out of the Mist: From Blind Illusion to Honest Focus
 - [LV Story](https://lv.sok.lv/): Chapter 20 (A1) — living Latvian course anchored on BE850: Nodaļa 20: Māksla, uzmanība un pirmais mēģinājums — Chapter 20: Art, Attention, and the First Attempt (https://lv.sok.lv/chapters/chapter-20/)
-- [Story (Minimal Budget, Ten Sites)](https://story.sok.lv/): Chapter 17/24 (Act 3) — 9th canonical subdomain, FSABC chronicle & KDP spine: Neural Papers and Arcana Mirrors: Reusing Zero-Token Pipelines (https://story.sok.lv/chapters/chapter-17/)
+- [Story (Minimal Budget, Ten Sites)](https://story.sok.lv/): Chapter 18/24 (Act 3) — 9th canonical subdomain, FSABC chronicle & KDP spine: Closing the Telemetry Loop With Zero-Token Analytics Sync (https://story.sok.lv/chapters/chapter-18/)
 - [Sky Chapter](https://skychapter.sok.lv/): 36 canonical daily computed-ephemeris horoscope chapters — latest (2026-12-29): Sky Chapter · The Architect's Anatomy
 - [Vita](https://vita.sok.lv/): 29 evidence-led micronutrient notes — latest (2026-12-29): Fluoride — Crystal Armor for Earth-Born Enamel
 - [Paper Sky](https://papersky.sok.lv/): 32 canonical market chapters & simulated paper-trading journal — latest (2026-12-29, 00:05 UTC): Chapter 32: Extreme Fear Meets 4H Resilience While Paper Ledger Stands Ground (equity $1000.00)
 
 ## Hub Pages
 
-- [Home](https://www.sok.lv/): Open Knowledge Network Hub (592 items across 1 hub + 9 canonical subdomains)
+- [Home](https://www.sok.lv/): Open Knowledge Network Hub (593 items across 1 hub + 9 canonical subdomains)
 - [Live Network Telemetry ($0.00 infra)](https://www.sok.lv/live/)
 - [Subdomain Directory & Archives](https://www.sok.lv/archive/)
 - [RSS Feeds Directory (all 10 sites)](https://www.sok.lv/feeds/)
