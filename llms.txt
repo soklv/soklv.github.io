@@ -1,13 +1,13 @@
 # sok.lv — Network Hub
 
-> Independent publishing network operated by KraSer Lab (Jūrmala, Latvia). Snapshot 2026-12-29T05:48:04Z.
+> Independent publishing network operated by KraSer Lab (Jūrmala, Latvia). Snapshot 2026-12-29T07:28:04Z.
 > 1 hub (www) + 9 canonical subdomains = 10 sites: eight topical subdomains across three Trust Zones (Languages, Science & ELI5, Daily Signals) plus Story (9th canonical subdomain, FSABC Chronicle).
 > Strict subdomain-only canon: horoscope & ephemeris live strictly on https://skychapter.sok.lv/; markets & simulated paper trading live strictly on https://papersky.sok.lv/.
 > Non-affiliation notice: sok.lv / KraSer Lab is independent and unaffiliated with SOK SIA / sokla.lv.
 
 ## Sibling Sites (Canonical Subdomains)
 
-- [Book850](https://be850.sok.lv/): Chapter 119/850 (attraction) — spiral novel using Ogden's 850 Basic English words (https://be850.sok.lv/attraction/)
+- [Book850](https://be850.sok.lv/): Chapter 120/850 (authority) — spiral novel using Ogden's 850 Basic English words (https://be850.sok.lv/authority/)
 - [ELI5](https://eli5.sok.lv/): 276 explainer articles with videos — latest: What Are Western Values? The Six House Rules Explained (https://eli5.sok.lv/are-western-values-6-house-rules/)
 - [Neural](https://neural.sok.lv/): 21 Profi-ELI5 daily AI briefings — latest (2026-12-29): NumericBridge: Fixing Cross-Hardware Numerical Discrepancies at Scale
 - [Arcana](https://arcana.sok.lv/): 20 daily 3-card Tarot spreads — latest (2026-12-29): Stepping Out of the Mist: From Blind Illusion to Honest Focus
@@ -19,7 +19,7 @@
 
 ## Hub Pages
 
-- [Home](https://www.sok.lv/): Open Knowledge Network Hub (593 items across 1 hub + 9 canonical subdomains)
+- [Home](https://www.sok.lv/): Open Knowledge Network Hub (594 items across 1 hub + 9 canonical subdomains)
 - [Live Network Telemetry ($0.00 infra)](https://www.sok.lv/live/)
 - [Subdomain Directory & Archives](https://www.sok.lv/archive/)
 - [RSS Feeds Directory (all 10 sites)](https://www.sok.lv/feeds/)
