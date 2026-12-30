@@ -25,11 +25,11 @@
         "aio_state": "ACTIVE",
         "contour": "be850",
         "fresh": true,
-        "is": "SKIP · 120/850 tracked (15 engine)",
+        "is": "ERROR · 120/850 tracked (15 engine)",
         "kind": "domain",
         "today": "2026-12-29",
         "tomorrow": "Next 850-word chapter + Vol.II Short",
-        "was": "prior=ERROR (2026-12-29)",
+        "was": "prior=SKIP (2026-12-29)",
         "will_be": "Next 850-word chapter + Vol.II Short",
         "yesterday": "2026-12-28"
       },
@@ -97,13 +97,13 @@
         "aio_state": "ACTIVE",
         "contour": "arcana",
         "fresh": true,
-        "is": "OK · 20 deployed",
+        "is": "OK · 21 deployed",
         "kind": "domain",
-        "today": "2026-12-29",
+        "today": "2026-12-30",
         "tomorrow": "Daily 3-card Tarot bridge synced to Moon",
-        "was": "prior=OK (2026-12-28)",
+        "was": "prior=OK (2026-12-29)",
         "will_be": "Daily 3-card Tarot bridge synced to Moon",
-        "yesterday": "2026-12-28"
+        "yesterday": "2026-12-29"
       },
       {
         "aio_state": "ACTIVE",
@@ -133,7 +133,7 @@
         "aio_state": "ACTIVE",
         "contour": "soklv",
         "fresh": true,
-        "is": "OK · 23 deployed",
+        "is": "DEGRADED · 23 deployed",
         "kind": "domain",
         "today": "2026-12-29",
         "tomorrow": "Daily 10-domain hub & /live/ digest",
@@ -330,7 +330,7 @@
     "lab_decisive_target": 12,
     "lab_hit": 466,
     "lab_miss": 170,
-    "lab_next_window_summary": "4H in 0.8h (1 slot)",
+    "lab_next_window_summary": "4H ready now (6 pending)",
     "lab_noise": 333,
     "lab_pending": 276,
     "lab_status": "ADJUSTED",
@@ -537,23 +537,23 @@
       },
       "arcana": {
         "contour": "arcana",
-        "duration_ms": 18366,
+        "duration_ms": 21985,
         "error_24h": 0,
-        "finished_at": "2026-12-29T03:45:36Z",
+        "finished_at": "2026-12-30T03:45:40Z",
         "llm_calls": 1,
-        "model_used": "gemini-3.5-flash-lite",
-        "note": "thread=arcana:18-00-56",
+        "model_used": "gemini-3.1-flash-lite",
+        "note": "thread=arcana:62-19-29",
         "ok_24h": 1,
-        "output_tokens": 764,
-        "prompt_tokens": 1911,
-        "run_id": "arcana-20261229T034518Z-eb6d24",
+        "output_tokens": 976,
+        "prompt_tokens": 1924,
+        "run_id": "arcana-20261230T034518Z-1e0ab9",
         "skip_24h": 0,
-        "started_at": "2026-12-29T03:45:18Z",
+        "started_at": "2026-12-30T03:45:18Z",
         "status": "OK",
         "steps": [
           {
             "detail": "online=generativelanguage.googleapis.com:443 proxy_fb=False",
-            "duration_ms": 19,
+            "duration_ms": 34,
             "model_used": "",
             "seq": 1,
             "status": "OK",
@@ -561,8 +561,8 @@
             "total_tokens": 0
           },
           {
-            "detail": "draw=18-00-56",
-            "duration_ms": 11,
+            "detail": "draw=62-19-29",
+            "duration_ms": 10,
             "model_used": "",
             "seq": 2,
             "status": "OK",
@@ -571,16 +571,16 @@
           },
           {
             "detail": "",
-            "duration_ms": 2851,
-            "model_used": "gemini-3.5-flash-lite",
+            "duration_ms": 6000,
+            "model_used": "gemini-3.1-flash-lite",
             "seq": 3,
             "status": "OK",
             "step_name": "llm_generate",
-            "total_tokens": 2675
+            "total_tokens": 2900
           },
           {
             "detail": "0 issues",
-            "duration_ms": 291,
+            "duration_ms": 287,
             "model_used": "",
             "seq": 4,
             "status": "OK",
@@ -588,8 +588,8 @@
             "total_tokens": 0
           },
           {
-            "detail": "files=56",
-            "duration_ms": 5949,
+            "detail": "files=58",
+            "duration_ms": 6235,
             "model_used": "",
             "seq": 5,
             "status": "OK",
@@ -597,8 +597,8 @@
             "total_tokens": 0
           },
           {
-            "detail": "committed=True pushed=True files=54",
-            "duration_ms": 9193,
+            "detail": "committed=True pushed=True files=56",
+            "duration_ms": 9366,
             "model_used": "",
             "seq": 6,
             "status": "OK",
@@ -606,8 +606,8 @@
             "total_tokens": 0
           }
         ],
-        "target_date": "2026-12-29",
-        "total_tokens": 2675
+        "target_date": "2026-12-30",
+        "total_tokens": 2900
       },
       "backup-daily": {
         "contour": "backup-daily",
@@ -676,18 +676,18 @@
       },
       "be850": {
         "contour": "be850",
-        "duration_ms": 121834,
-        "error_24h": 3,
-        "finished_at": "2026-12-29T22:29:17Z",
+        "duration_ms": 104139,
+        "error_24h": 4,
+        "finished_at": "2026-12-30T03:29:00Z",
         "llm_calls": 3,
         "model_used": "gemini-3.5-flash-lite",
-        "note": "Validation gate failed before staging/deploy (no files or staged DB rows written): SPIRAL OOV words beyond #121 (36 occurrences): number, word, title, url, type, chapter, published, part, opposite, front, what, happening, until, around, move, returns, prior, place, space, know, secure, dark, time, use, important; Stray metadata line in chapter body ('number: 121'); Stray metadata line in chapter body ('word: back'); Stray metadata line in chapter body ('title: Back'); Stray metadata line in chap",
+        "note": "Validation gate failed before staging/deploy (no files or staged DB rows written): SPIRAL OOV words beyond #121 (24 occurrences): part, stays, behind, things, can, remains, front, balance, stayed, control, person, until, full, stay, true, also, word, use, same, way, just, earth",
         "ok_24h": 1,
-        "output_tokens": 2448,
-        "prompt_tokens": 9980,
-        "run_id": "be850-20261229T222715Z-8484dd",
+        "output_tokens": 2166,
+        "prompt_tokens": 7981,
+        "run_id": "be850-20261230T032716Z-68d1d8",
         "skip_24h": 0,
-        "started_at": "2026-12-29T22:27:15Z",
+        "started_at": "2026-12-30T03:27:16Z",
         "status": "ERROR",
         "steps": [
           {
@@ -701,7 +701,7 @@
           },
           {
             "detail": "ch=121:back",
-            "duration_ms": 242,
+            "duration_ms": 216,
             "model_used": "",
             "seq": 2,
             "status": "OK",
@@ -710,15 +710,15 @@
           },
           {
             "detail": "",
-            "duration_ms": 121479,
+            "duration_ms": 103853,
             "model_used": "gemini-3.5-flash-lite",
             "seq": 3,
             "status": "OK",
             "step_name": "llm_generate",
-            "total_tokens": 12428
+            "total_tokens": 10147
           },
           {
-            "detail": "SPIRAL OOV words beyond #121 (36 occurrences): number, word, title, url, type, chapter, published, part, opposite, front, what, happening, until, around, move, returns, prior, place, space, know, secure, dark, time, use, important; Stray metadata line in chapter body ('number: 12",
+            "detail": "SPIRAL OOV words beyond #121 (24 occurrences): part, stays, behind, things, can, remains, front, balance, stayed, control, person, until, full, stay, true, also, word, use, same, way, just, earth",
             "duration_ms": 1,
             "model_used": "",
             "seq": 4,
@@ -727,8 +727,8 @@
             "total_tokens": 0
           }
         ],
-        "target_date": "2026-12-29",
-        "total_tokens": 12428
+        "target_date": "2026-12-30",
+        "total_tokens": 10147
       },
       "be850-legacy": {
         "contour": "be850-legacy",
@@ -742,7 +742,7 @@
         "output_tokens": 0,
         "prompt_tokens": 0,
         "run_id": "be850-legacy-20261229T232603Z-aba990",
-        "skip_24h": 5,
+        "skip_24h": 4,
         "started_at": "2026-12-29T23:26:03Z",
         "status": "SKIP",
         "steps": [
@@ -1216,23 +1216,23 @@
       },
       "soklv": {
         "contour": "soklv",
-        "duration_ms": 5085,
+        "duration_ms": 5682,
         "error_24h": 0,
-        "finished_at": "2026-12-30T01:46:44Z",
+        "finished_at": "2026-12-30T02:46:47Z",
         "llm_calls": 0,
         "model_used": "rebuild-only",
         "note": "thread=soklv:2026-12-29:ch120",
         "ok_24h": 8,
         "output_tokens": 0,
         "prompt_tokens": 0,
-        "run_id": "soklv-20261230T014639Z-ccec8a",
+        "run_id": "soklv-20261230T024641Z-b18263",
         "skip_24h": 0,
-        "started_at": "2026-12-30T01:46:39Z",
+        "started_at": "2026-12-30T02:46:41Z",
         "status": "OK",
         "steps": [
           {
             "detail": "online=github.com:443 proxy_fb=False",
-            "duration_ms": 42,
+            "duration_ms": 41,
             "model_used": "",
             "seq": 1,
             "status": "OK",
@@ -1241,7 +1241,7 @@
           },
           {
             "detail": "be850=ch120",
-            "duration_ms": 2025,
+            "duration_ms": 2075,
             "model_used": "",
             "seq": 2,
             "status": "OK",
@@ -1259,7 +1259,7 @@
           },
           {
             "detail": "0 issues",
-            "duration_ms": 49,
+            "duration_ms": 50,
             "model_used": "",
             "seq": 4,
             "status": "OK",
@@ -1268,7 +1268,7 @@
           },
           {
             "detail": "files=25",
-            "duration_ms": 80,
+            "duration_ms": 78,
             "model_used": "",
             "seq": 5,
             "status": "OK",
@@ -1277,7 +1277,7 @@
           },
           {
             "detail": "committed=True pushed=True files=18",
-            "duration_ms": 2836,
+            "duration_ms": 3387,
             "model_used": "",
             "seq": 6,
             "status": "OK",
@@ -1476,23 +1476,23 @@
       },
       "youtube-sync": {
         "contour": "youtube-sync",
-        "duration_ms": 1252,
+        "duration_ms": 9889,
         "error_24h": 0,
-        "finished_at": "2026-12-29T20:12:00Z",
+        "finished_at": "2026-12-30T03:12:10Z",
         "llm_calls": 0,
         "model_used": "",
-        "note": "mode=rss be850_vol2=553 eli5_queued=31",
+        "note": "mode=rss be850_vol2=553 eli5_queued=31 degraded=be850",
         "ok_24h": 2,
         "output_tokens": 0,
         "prompt_tokens": 0,
-        "run_id": "youtube-sync-20261229T201159Z-563487",
+        "run_id": "youtube-sync-20261230T031200Z-5c1c60",
         "skip_24h": 0,
-        "started_at": "2026-12-29T20:11:59Z",
-        "status": "OK",
+        "started_at": "2026-12-30T03:12:00Z",
+        "status": "DEGRADED",
         "steps": [
           {
             "detail": "online=www.youtube.com:443",
-            "duration_ms": 39,
+            "duration_ms": 18,
             "model_used": "",
             "seq": 1,
             "status": "OK",
@@ -1500,42 +1500,42 @@
             "total_tokens": 0
           },
           {
-            "detail": "be850=15 eli5=15",
-            "duration_ms": 1158,
+            "detail": "be850=15 eli5=15 degraded=be850",
+            "duration_ms": 9870,
             "model_used": "",
             "seq": 2,
-            "status": "OK",
+            "status": "WARN",
             "step_name": "fetch_feeds",
             "total_tokens": 0
           },
           {
-            "detail": "status=ok sok=unchanged be850=unchanged indexnow=unchanged",
-            "duration_ms": 54,
+            "detail": "skipped_degraded=be850",
+            "duration_ms": 0,
             "model_used": "",
             "seq": 3,
-            "status": "OK",
+            "status": "SKIP",
             "step_name": "post_sync",
             "total_tokens": 0
           }
         ],
-        "target_date": "2026-12-29",
+        "target_date": "2026-12-30",
         "total_tokens": 0
       }
     },
-    "llm_calls_24h": 25,
-    "tokens_24h": 98118
+    "llm_calls_24h": 28,
+    "tokens_24h": 108490
   },
   "reconcile": {
-    "checked_at_utc": "2026-12-30T02:46:43Z",
+    "checked_at_utc": "2026-12-30T03:45:42Z",
     "mismatches": [],
     "ok": true,
     "per_site": {
       "arcana": {
         "git_ahead": 0,
-        "index_count": 20,
+        "index_count": 21,
         "ok": true,
         "rss_count": 20,
-        "snapshot_items": 20
+        "snapshot_items": 21
       },
       "be850": {
         "git_ahead": 0,
@@ -1714,19 +1714,19 @@
   },
   "sites": {
     "arcana": {
-      "cards": "Was: #18 The Moon (Upright), Is: #00 The Fool (Upright), Will Be: #56 Seven of Swords (Reversed)",
-      "date": "2026-12-29",
-      "db_episodes_deployed": 20,
-      "detail": "20 3-card spreads (18-00-56)",
-      "draw_code": "18-00-56",
-      "excerpt": "Step out of the mist and into raw potential today as The Moon gives way to The Fool and a reversed Seven of Swords.",
-      "index_count": 20,
-      "items_live": 20,
+      "cards": "Was: #62 Queen of Swords (Upright), Is: #19 The Sun (Upright), Will Be: #29 Eight of Wands (Upright)",
+      "date": "2026-12-30",
+      "db_episodes_deployed": 21,
+      "detail": "21 3-card spreads (62-19-29)",
+      "draw_code": "62-19-29",
+      "excerpt": "Clearing the noise with the Queen of Swords, we step into the Sun's warm visibility to launch tomorrow's rapid-fire creative momentum.",
+      "index_count": 21,
+      "items_live": 21,
       "label": "Arcana",
-      "latest_published_utc": "2026-12-29T04:00:00Z",
-      "latest_url": "https://arcana.sok.lv/episodes/2026-12-29/",
-      "moon": "🌖 waning gibbous · 67%",
-      "title": "Stepping Out of the Mist: From Blind Illusion to Honest Focus",
+      "latest_published_utc": "2026-12-30T04:00:00Z",
+      "latest_url": "https://arcana.sok.lv/episodes/2026-12-30/",
+      "moon": "🌖 waning gibbous · 57%",
+      "title": "From Sharp Clarity to Radiant Truth: The Path of Accelerated Focus",
       "url": "https://arcana.sok.lv/"
     },
     "be850": {
@@ -1826,7 +1826,7 @@
       "excerpt": "Single JSON snapshot hub across 1 hub (www) + 9 canonical subdomains = 10 sites.",
       "items_live": 23,
       "label": "sok.lv Hub",
-      "latest_published_utc": "2026-12-30T02:46:41Z",
+      "latest_published_utc": "2026-12-30T03:45:41Z",
       "latest_url": "https://www.sok.lv/",
       "title": "sok.lv — Open Knowledge Network Hub",
       "url": "https://www.sok.lv/"
@@ -1862,12 +1862,12 @@
     }
   },
   "snapshot_date": "2026-12-30",
-  "snapshot_utc": "2026-12-30T02:46:43Z",
+  "snapshot_utc": "2026-12-30T03:45:42Z",
   "target_date": "2026-12-29",
   "telemetry_llm_tokens": 0,
   "topology": "1 hub (www) + 9 canonical subdomains = 10 sites",
-  "total_engine_deploys": 208,
-  "total_published_items": 599,
+  "total_engine_deploys": 209,
+  "total_published_items": 600,
   "trade": {
     "btc_price": 48137.4,
     "cash_usd": 1000.0,
