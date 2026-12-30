@@ -34,16 +34,16 @@
         "yesterday": "2026-12-28"
       },
       {
-        "aio_state": "STALE",
+        "aio_state": "ACTIVE",
         "contour": "eli5",
-        "fresh": false,
-        "is": "SKIP · 16 deployed, 31 queued",
+        "fresh": true,
+        "is": "OK · 17 deployed, 31 queued",
         "kind": "domain",
-        "today": "2026-12-28",
+        "today": "2026-12-30",
         "tomorrow": "Next queued YouTube topic explainer",
         "was": "prior=SKIP (2026-12-30)",
         "will_be": "Next queued YouTube topic explainer",
-        "yesterday": "2026-12-26"
+        "yesterday": "2026-12-28"
       },
       {
         "aio_state": "ACTIVE",
@@ -133,28 +133,28 @@
         "aio_state": "ACTIVE",
         "contour": "soklv",
         "fresh": true,
-        "is": "OK · 23 deployed",
+        "is": "OK · 24 deployed",
         "kind": "domain",
-        "today": "2026-12-29",
+        "today": "2026-12-30",
         "tomorrow": "Daily 10-domain hub & /live/ digest",
-        "was": "prior=OK (2026-12-29)",
+        "was": "prior=OK (2026-12-30)",
         "will_be": "Daily 10-domain hub & /live/ digest",
-        "yesterday": "2026-12-28"
+        "yesterday": "2026-12-29"
       },
       {
         "aio_state": "ACTIVE",
         "contour": "sok-trade-4h",
         "fresh": true,
-        "is": "Core WAIT · Lab ADJUSTED (64/12 decisive)",
+        "is": "Core WAIT · Lab ADJUSTED (62/12 decisive)",
         "kind": "paper_desk",
-        "today": "2026-12-30T1205",
+        "today": "2026-12-30T1605",
         "tomorrow": "Next 4H slot",
-        "was": "162/180 Core reviews HIT",
+        "was": "163/181 Core reviews HIT",
         "will_be": "Next 4H slot (00/04/08/12/16/20:05 UTC)",
-        "yesterday": "2026-12-30T0805"
+        "yesterday": "2026-12-30T1205"
       }
     ],
-    "domains_fresh": 9,
+    "domains_fresh": 10,
     "domains_total": 10,
     "self_control": {
       "ema_consistency": {
@@ -165,7 +165,7 @@
           "commentary"
         ],
         "mismatches": [],
-        "slot_id": "2026-12-30T1205",
+        "slot_id": "2026-12-30T1605",
         "status": "OK"
       },
       "repetition_check": {
@@ -221,37 +221,37 @@
             "combined_rationale": {
               "identical_consecutive_pairs": 0,
               "max_consecutive_opener_repeats": 1,
-              "rep_ratio": 0.1598,
+              "rep_ratio": 0.1579,
               "samples": 6,
-              "total_trigrams": 169,
-              "unique_trigrams": 142
+              "total_trigrams": 171,
+              "unique_trigrams": 144
             },
             "expected_scenario": {
               "identical_consecutive_pairs": 0,
               "max_consecutive_opener_repeats": 1,
-              "rep_ratio": 0.0764,
+              "rep_ratio": 0.1046,
               "samples": 6,
-              "total_trigrams": 157,
-              "unique_trigrams": 145
+              "total_trigrams": 153,
+              "unique_trigrams": 137
             },
             "fundamental_thesis": {
               "identical_consecutive_pairs": 0,
               "max_consecutive_opener_repeats": 1,
-              "rep_ratio": 0.1442,
+              "rep_ratio": 0.1955,
               "samples": 6,
-              "total_trigrams": 215,
-              "unique_trigrams": 184
+              "total_trigrams": 220,
+              "unique_trigrams": 177
             },
             "ta_thesis": {
               "identical_consecutive_pairs": 0,
               "max_consecutive_opener_repeats": 1,
-              "rep_ratio": 0.0845,
+              "rep_ratio": 0.0751,
               "samples": 6,
               "total_trigrams": 213,
-              "unique_trigrams": 195
+              "unique_trigrams": 197
             }
           },
-          "mean_rep_ratio": 0.1162,
+          "mean_rep_ratio": 0.1333,
           "status": "OK"
         },
         "status": "OK"
@@ -267,9 +267,7 @@
       "warnings": [],
       "warnings_count": 0
     },
-    "stale_domains": [
-      "eli5"
-    ],
+    "stale_domains": [],
     "target_date": "2026-12-30"
   },
   "api_cost_usd": 0.0,
@@ -278,7 +276,7 @@
     "broken_prod_deploys": 0,
     "eli5_quarantined_videos": 185,
     "failed_sok_units": 1,
-    "latest_backup_file": "sok-db-2026-12-29.tar.zst",
+    "latest_backup_file": "sok-db-2026-12-30.tar.zst",
     "risk_engine_active": 1,
     "site_validators_active": 10,
     "timers_active_expected": 18
@@ -304,36 +302,36 @@
       "youtube_note": "YouTube Data API v3 403 quotaExceeded is expected on unbilled project quota; keyless yt-dlp fallback is active.",
       "youtube_sync_fallback": "EXPECTED_YTDLP_FALLBACK"
     },
-    "domains_fresh": 9,
+    "domains_fresh": 10,
     "domains_total": 10,
     "failed_sok_units": 1,
     "horizon_scores": {
       "24h": {
-        "hit": 194,
+        "hit": 197,
         "miss": 79,
-        "noise": 130,
+        "noise": 133,
         "pending": 30
       },
       "4h": {
-        "hit": 210,
+        "hit": 213,
         "miss": 53,
-        "noise": 170,
+        "noise": 173,
         "pending": 0
       },
       "7d": {
-        "hit": 94,
-        "miss": 42,
-        "noise": 51,
+        "hit": 97,
+        "miss": 43,
+        "noise": 53,
         "pending": 246
       }
     },
     "lab_decisive_remaining": 0,
-    "lab_decisive_scored": 64,
+    "lab_decisive_scored": 62,
     "lab_decisive_target": 12,
-    "lab_hit": 498,
-    "lab_miss": 174,
-    "lab_next_window_summary": "4H in 2.8h (1 slot)",
-    "lab_noise": 351,
+    "lab_hit": 507,
+    "lab_miss": 175,
+    "lab_next_window_summary": "4H in 2.0h (1 slot)",
+    "lab_noise": 359,
     "lab_pending": 276,
     "lab_status": "ADJUSTED",
     "self_control": {
@@ -345,7 +343,7 @@
           "commentary"
         ],
         "mismatches": [],
-        "slot_id": "2026-12-30T1205",
+        "slot_id": "2026-12-30T1605",
         "status": "OK"
       },
       "repetition_check": {
@@ -401,37 +399,37 @@
             "combined_rationale": {
               "identical_consecutive_pairs": 0,
               "max_consecutive_opener_repeats": 1,
-              "rep_ratio": 0.1598,
+              "rep_ratio": 0.1579,
               "samples": 6,
-              "total_trigrams": 169,
-              "unique_trigrams": 142
+              "total_trigrams": 171,
+              "unique_trigrams": 144
             },
             "expected_scenario": {
               "identical_consecutive_pairs": 0,
               "max_consecutive_opener_repeats": 1,
-              "rep_ratio": 0.0764,
+              "rep_ratio": 0.1046,
               "samples": 6,
-              "total_trigrams": 157,
-              "unique_trigrams": 145
+              "total_trigrams": 153,
+              "unique_trigrams": 137
             },
             "fundamental_thesis": {
               "identical_consecutive_pairs": 0,
               "max_consecutive_opener_repeats": 1,
-              "rep_ratio": 0.1442,
+              "rep_ratio": 0.1955,
               "samples": 6,
-              "total_trigrams": 215,
-              "unique_trigrams": 184
+              "total_trigrams": 220,
+              "unique_trigrams": 177
             },
             "ta_thesis": {
               "identical_consecutive_pairs": 0,
               "max_consecutive_opener_repeats": 1,
-              "rep_ratio": 0.0845,
+              "rep_ratio": 0.0751,
               "samples": 6,
               "total_trigrams": 213,
-              "unique_trigrams": 195
+              "unique_trigrams": 197
             }
           },
-          "mean_rep_ratio": 0.1162,
+          "mean_rep_ratio": 0.1333,
           "status": "OK"
         },
         "status": "OK"
@@ -447,9 +445,7 @@
       "warnings": [],
       "warnings_count": 0
     },
-    "stale_domains": [
-      "eli5"
-    ],
+    "stale_domains": [],
     "timers_active": 18,
     "timers_expected": 18
   },
@@ -458,79 +454,25 @@
     "contours": {
       "analytics-sync": {
         "contour": "analytics-sync",
-        "duration_ms": 142652,
+        "duration_ms": 6226,
         "error_24h": 0,
-        "finished_at": "2026-12-30T06:17:41Z",
+        "finished_at": "2026-12-30T14:54:00Z",
         "llm_calls": 0,
         "model_used": "",
-        "note": "yt=2869 ga4=OK_LIVE gsc=OK_LIVE mirror=OK",
-        "ok_24h": 1,
+        "note": "mirror=e4c23ffa54ee",
+        "ok_24h": 3,
         "output_tokens": 0,
         "prompt_tokens": 0,
-        "run_id": "analytics-sync-20261230T061518Z-45eaa6",
+        "run_id": "analytics-sync-20261230T145353Z-3b2017",
         "skip_24h": 0,
-        "started_at": "2026-12-30T06:15:18Z",
+        "started_at": "2026-12-30T14:53:53Z",
         "status": "OK",
         "steps": [
           {
-            "detail": "EXPECTED_YTDLP_FALLBACK_403_QUOTA: 2869 videos",
-            "duration_ms": 118563,
+            "detail": "sha=e4c23ffa54ee ready=0 git=committed_and_pushed",
+            "duration_ms": 6152,
             "model_used": "",
             "seq": 1,
-            "status": "OK",
-            "step_name": "sync_youtube_catalog",
-            "total_tokens": 0
-          },
-          {
-            "detail": "OK_LIVE",
-            "duration_ms": 2771,
-            "model_used": "",
-            "seq": 2,
-            "status": "OK",
-            "step_name": "sync_ga4",
-            "total_tokens": 0
-          },
-          {
-            "detail": "OK_LIVE",
-            "duration_ms": 1720,
-            "model_used": "",
-            "seq": 3,
-            "status": "OK",
-            "step_name": "sync_gsc",
-            "total_tokens": 0
-          },
-          {
-            "detail": "GH:OK_SYNCED_0|SHEET:OK_SHEET_SYNCED_0 (0 rows)",
-            "duration_ms": 3740,
-            "model_used": "",
-            "seq": 4,
-            "status": "OK",
-            "step_name": "sync_lv_feedback",
-            "total_tokens": 0
-          },
-          {
-            "detail": "yt=2870 an=141",
-            "duration_ms": 10954,
-            "model_used": "",
-            "seq": 5,
-            "status": "OK",
-            "step_name": "push_google_sheets",
-            "total_tokens": 0
-          },
-          {
-            "detail": "NOOP_EMPTY (flushed=0)",
-            "duration_ms": 2,
-            "model_used": "",
-            "seq": 6,
-            "status": "OK",
-            "step_name": "flush_sheet_spool",
-            "total_tokens": 0
-          },
-          {
-            "detail": "sha=dce3093cf472 ready=0 git=committed_and_pushed",
-            "duration_ms": 4830,
-            "model_used": "",
-            "seq": 7,
             "status": "OK",
             "step_name": "registry_mirror",
             "total_tokens": 0
@@ -615,23 +557,23 @@
       },
       "backup-daily": {
         "contour": "backup-daily",
-        "duration_ms": 8415,
+        "duration_ms": 9702,
         "error_24h": 0,
-        "finished_at": "2026-12-29T13:06:26Z",
+        "finished_at": "2026-12-30T13:06:28Z",
         "llm_calls": 0,
         "model_used": "",
-        "note": "archive=sok-db-2026-12-29.tar.zst drive=quota_blocked_sa_0gb",
+        "note": "archive=sok-db-2026-12-30.tar.zst drive=quota_blocked_sa_0gb",
         "ok_24h": 1,
         "output_tokens": 0,
         "prompt_tokens": 0,
-        "run_id": "backup-daily-20261229T130618Z-a3f102",
+        "run_id": "backup-daily-20261230T130618Z-ae96cf",
         "skip_24h": 0,
-        "started_at": "2026-12-29T13:06:18Z",
+        "started_at": "2026-12-30T13:06:18Z",
         "status": "OK",
         "steps": [
           {
             "detail": "dbs=11",
-            "duration_ms": 1247,
+            "duration_ms": 1265,
             "model_used": "",
             "seq": 1,
             "status": "OK",
@@ -639,8 +581,8 @@
             "total_tokens": 0
           },
           {
-            "detail": "sok-db-2026-12-29.tar.zst:1250256B",
-            "duration_ms": 184,
+            "detail": "sok-db-2026-12-30.tar.zst:1269386B",
+            "duration_ms": 189,
             "model_used": "",
             "seq": 2,
             "status": "OK",
@@ -648,8 +590,8 @@
             "total_tokens": 0
           },
           {
-            "detail": "17777 rows",
-            "duration_ms": 532,
+            "detail": "18241 rows",
+            "duration_ms": 534,
             "model_used": "",
             "seq": 3,
             "status": "OK",
@@ -658,7 +600,7 @@
           },
           {
             "detail": "quota_blocked_sa_0gb",
-            "duration_ms": 1059,
+            "duration_ms": 1143,
             "model_used": "",
             "seq": 4,
             "status": "OK",
@@ -666,8 +608,8 @@
             "total_tokens": 0
           },
           {
-            "detail": "aeb829036d6a",
-            "duration_ms": 2495,
+            "detail": "6bcaeabcb141",
+            "duration_ms": 2430,
             "model_used": "",
             "seq": 5,
             "status": "OK",
@@ -675,28 +617,28 @@
             "total_tokens": 0
           }
         ],
-        "target_date": "2026-12-29",
+        "target_date": "2026-12-30",
         "total_tokens": 0
       },
       "be850": {
         "contour": "be850",
-        "duration_ms": 142965,
+        "duration_ms": 99022,
         "error_24h": 4,
-        "finished_at": "2026-12-30T08:29:40Z",
+        "finished_at": "2026-12-30T13:28:57Z",
         "llm_calls": 3,
         "model_used": "gemini-3.5-flash-lite",
-        "note": "Validation gate failed before staging/deploy (no files or staged DB rows written): SPIRAL OOV words beyond #121 (18 occurrences): side, things, usual, measure, stayed, control, human, whole, stay, right, also, use, similar, line, just, earth",
+        "note": "Validation gate failed before staging/deploy (no files or staged DB rows written): SPIRAL OOV words beyond #121 (13 occurrences): part, rear, usual, measure, power, person, complete, similar, line, just, world",
         "ok_24h": 0,
-        "output_tokens": 1477,
-        "prompt_tokens": 6841,
-        "run_id": "be850-20261230T082717Z-dcd9aa",
+        "output_tokens": 1617,
+        "prompt_tokens": 6650,
+        "run_id": "be850-20261230T132718Z-2643ea",
         "skip_24h": 0,
-        "started_at": "2026-12-30T08:27:17Z",
+        "started_at": "2026-12-30T13:27:18Z",
         "status": "ERROR",
         "steps": [
           {
             "detail": "online=generativelanguage.googleapis.com:443 proxy_fb=False",
-            "duration_ms": 40,
+            "duration_ms": 41,
             "model_used": "",
             "seq": 1,
             "status": "OK",
@@ -705,7 +647,7 @@
           },
           {
             "detail": "ch=121:back",
-            "duration_ms": 194,
+            "duration_ms": 220,
             "model_used": "",
             "seq": 2,
             "status": "OK",
@@ -714,15 +656,15 @@
           },
           {
             "detail": "",
-            "duration_ms": 142678,
+            "duration_ms": 98710,
             "model_used": "gemini-3.5-flash-lite",
             "seq": 3,
             "status": "OK",
             "step_name": "llm_generate",
-            "total_tokens": 8318
+            "total_tokens": 8267
           },
           {
-            "detail": "SPIRAL OOV words beyond #121 (18 occurrences): side, things, usual, measure, stayed, control, human, whole, stay, right, also, use, similar, line, just, earth",
+            "detail": "SPIRAL OOV words beyond #121 (13 occurrences): part, rear, usual, measure, power, person, complete, similar, line, just, world",
             "duration_ms": 1,
             "model_used": "",
             "seq": 4,
@@ -732,27 +674,27 @@
           }
         ],
         "target_date": "2026-12-30",
-        "total_tokens": 8318
+        "total_tokens": 8267
       },
       "be850-legacy": {
         "contour": "be850-legacy",
-        "duration_ms": 302,
+        "duration_ms": 381,
         "error_24h": 0,
-        "finished_at": "2026-12-30T09:26:05Z",
+        "finished_at": "2026-12-30T14:26:07Z",
         "llm_calls": 0,
         "model_used": "0-tok deterministic",
         "note": "NOOP: all 82/82 legacy chapters aligned",
         "ok_24h": 0,
         "output_tokens": 0,
         "prompt_tokens": 0,
-        "run_id": "be850-legacy-20261230T092605Z-e31674",
+        "run_id": "be850-legacy-20261230T142606Z-625a05",
         "skip_24h": 5,
-        "started_at": "2026-12-30T09:26:05Z",
+        "started_at": "2026-12-30T14:26:06Z",
         "status": "SKIP",
         "steps": [
           {
             "detail": "seeded=0, pending_batch=0, done=82/82",
-            "duration_ms": 254,
+            "duration_ms": 272,
             "model_used": "",
             "seq": 1,
             "status": "OK",
@@ -765,23 +707,23 @@
       },
       "boot-reconcile": {
         "contour": "boot-reconcile",
-        "duration_ms": 1371,
+        "duration_ms": 1334,
         "error_24h": 0,
-        "finished_at": "2026-12-30T06:45:06Z",
+        "finished_at": "2026-12-30T13:30:05Z",
         "llm_calls": 0,
         "model_used": "",
         "note": "net=ONLINE dbs=11/11 git_pushed=0 locks_rm=0 ep_actions=0 trade=FRESH",
         "ok_24h": 2,
         "output_tokens": 0,
         "prompt_tokens": 0,
-        "run_id": "boot-reconcile-20261230T064504Z-22293c",
+        "run_id": "boot-reconcile-20261230T133004Z-dd5f07",
         "skip_24h": 0,
-        "started_at": "2026-12-30T06:45:04Z",
+        "started_at": "2026-12-30T13:30:04Z",
         "status": "OK",
         "steps": [
           {
             "detail": "",
-            "duration_ms": 63,
+            "duration_ms": 22,
             "model_used": "",
             "seq": 1,
             "status": "OK",
@@ -799,7 +741,7 @@
           },
           {
             "detail": "",
-            "duration_ms": 461,
+            "duration_ms": 402,
             "model_used": "",
             "seq": 3,
             "status": "OK",
@@ -808,7 +750,7 @@
           },
           {
             "detail": "",
-            "duration_ms": 426,
+            "duration_ms": 490,
             "model_used": "",
             "seq": 4,
             "status": "OK",
@@ -830,23 +772,23 @@
       },
       "eli5": {
         "contour": "eli5",
-        "duration_ms": 32175,
+        "duration_ms": 59784,
         "error_24h": 0,
-        "finished_at": "2026-12-30T12:32:52Z",
-        "llm_calls": 0,
-        "model_used": "",
-        "note": "No ELI5 queue candidate passed Gate-3 verification: eA8Xruf9dBw:duplicate_wiki_topic:molotov-ribbentrop-pact-explained; s313pyFOp_E:duplicate_wiki_topic:yalta-split-of-europe; -dpKgh1DOOA:duplicate_wiki_topic:3-ancient-ingredients-inside-every-european; DpoQf2nFmgQ:duplicate_wiki_topic:from-freezing-stone-age-camps-bronze; _n8Sm_QqKhM:duplicate_wiki_topic:europe-went-from-empty-beaches-eu",
-        "ok_24h": 0,
-        "output_tokens": 0,
-        "prompt_tokens": 0,
-        "run_id": "eli5-20261230T123220Z-50f428",
-        "skip_24h": 5,
-        "started_at": "2026-12-30T12:32:20Z",
-        "status": "SKIP",
+        "finished_at": "2026-12-30T17:33:21Z",
+        "llm_calls": 1,
+        "model_used": "gemini-3.1-flash-lite",
+        "note": "thread=history:2CklHhP0Vqc:are-european-values-inside-europe-s",
+        "ok_24h": 1,
+        "output_tokens": 1089,
+        "prompt_tokens": 1245,
+        "run_id": "eli5-20261230T173221Z-3c1562",
+        "skip_24h": 4,
+        "started_at": "2026-12-30T17:32:21Z",
+        "status": "OK",
         "steps": [
           {
             "detail": "online=generativelanguage.googleapis.com:443 proxy_fb=False",
-            "duration_ms": 27,
+            "duration_ms": 20,
             "model_used": "",
             "seq": 1,
             "status": "OK",
@@ -854,17 +796,53 @@
             "total_tokens": 0
           },
           {
-            "detail": "No ELI5 queue candidate passed Gate-3 verification: eA8Xruf9dBw:duplicate_wiki_topic:molotov-ribbentrop-pact-explained; s313pyFOp_E:duplicate_wiki_topic:yalta-split-of-europe; -dpKgh1DOOA:duplicate_wiki_topic:3-ancient-ingredients-inside-every-european; DpoQf2nFmgQ:duplicate_wiki_topic:from-freezing",
-            "duration_ms": 32099,
+            "detail": "video=2CklHhP0Vqc",
+            "duration_ms": 40632,
             "model_used": "",
             "seq": 2,
-            "status": "ERROR",
+            "status": "OK",
             "step_name": "fetch_ephemeris",
+            "total_tokens": 0
+          },
+          {
+            "detail": "",
+            "duration_ms": 14935,
+            "model_used": "gemini-3.1-flash-lite",
+            "seq": 3,
+            "status": "OK",
+            "step_name": "llm_generate",
+            "total_tokens": 2334
+          },
+          {
+            "detail": "0 issues",
+            "duration_ms": 215,
+            "model_used": "",
+            "seq": 4,
+            "status": "OK",
+            "step_name": "validate_seo_gate",
+            "total_tokens": 0
+          },
+          {
+            "detail": "files=11",
+            "duration_ms": 277,
+            "model_used": "",
+            "seq": 5,
+            "status": "OK",
+            "step_name": "build_artifacts",
+            "total_tokens": 0
+          },
+          {
+            "detail": "committed=True pushed=True files=11",
+            "duration_ms": 3568,
+            "model_used": "",
+            "seq": 6,
+            "status": "OK",
+            "step_name": "git_publish",
             "total_tokens": 0
           }
         ],
         "target_date": "2026-12-30",
-        "total_tokens": 0
+        "total_tokens": 2334
       },
       "lv": {
         "contour": "lv",
@@ -1164,23 +1142,23 @@
       },
       "sok-trade-4h": {
         "contour": "sok-trade-4h",
-        "duration_ms": 13368,
+        "duration_ms": 14397,
         "error_24h": 0,
-        "finished_at": "2026-12-30T12:05:31Z",
+        "finished_at": "2026-12-30T16:06:32Z",
         "llm_calls": 1,
-        "model_used": "gemini-3.5-flash-lite",
-        "note": "self-trade-4h-20261230T1205 decision=WAIT",
+        "model_used": "gemini-3.1-flash-lite",
+        "note": "self-trade-4h-20261230T1605 decision=WAIT",
         "ok_24h": 6,
-        "output_tokens": 192,
-        "prompt_tokens": 1011,
-        "run_id": "sok-trade-4h-20261230T120518Z-bccca8",
+        "output_tokens": 119,
+        "prompt_tokens": 978,
+        "run_id": "sok-trade-4h-20261230T160618Z-40726e",
         "skip_24h": 0,
-        "started_at": "2026-12-30T12:05:18Z",
+        "started_at": "2026-12-30T16:06:18Z",
         "status": "OK",
         "steps": [
           {
-            "detail": "slot=2026-12-30T1205",
-            "duration_ms": 10463,
+            "detail": "slot=2026-12-30T1605",
+            "duration_ms": 10845,
             "model_used": "",
             "seq": 1,
             "status": "OK",
@@ -1189,7 +1167,7 @@
           },
           {
             "detail": "decision=WAIT",
-            "duration_ms": 42,
+            "duration_ms": 35,
             "model_used": "",
             "seq": 2,
             "status": "OK",
@@ -1197,13 +1175,13 @@
             "total_tokens": 0
           },
           {
-            "detail": "gemini-3.5-flash-lite",
-            "duration_ms": 2418,
-            "model_used": "gemini-3.5-flash-lite",
+            "detail": "gemini-3.1-flash-lite (fallback)",
+            "duration_ms": 3141,
+            "model_used": "gemini-3.1-flash-lite",
             "seq": 3,
             "status": "OK",
             "step_name": "llm_commentary",
-            "total_tokens": 1203
+            "total_tokens": 1097
           },
           {
             "detail": "equity=1000.00",
@@ -1216,27 +1194,27 @@
           }
         ],
         "target_date": "2026-12-30",
-        "total_tokens": 1203
+        "total_tokens": 1097
       },
       "soklv": {
         "contour": "soklv",
-        "duration_ms": 5015,
+        "duration_ms": 9729,
         "error_24h": 0,
-        "finished_at": "2026-12-30T10:01:53Z",
-        "llm_calls": 0,
-        "model_used": "rebuild-only",
-        "note": "thread=soklv:2026-12-29:ch120",
-        "ok_24h": 7,
-        "output_tokens": 0,
-        "prompt_tokens": 0,
-        "run_id": "soklv-20261230T100148Z-215c8b",
+        "finished_at": "2026-12-30T12:46:28Z",
+        "llm_calls": 1,
+        "model_used": "gemini-3.5-flash-lite",
+        "note": "thread=soklv:2026-12-30:ch120",
+        "ok_24h": 8,
+        "output_tokens": 1029,
+        "prompt_tokens": 1657,
+        "run_id": "soklv-20261230T124618Z-b454af",
         "skip_24h": 0,
-        "started_at": "2026-12-30T10:01:48Z",
+        "started_at": "2026-12-30T12:46:18Z",
         "status": "OK",
         "steps": [
           {
-            "detail": "online=github.com:443 proxy_fb=False",
-            "duration_ms": 41,
+            "detail": "online=generativelanguage.googleapis.com:443 proxy_fb=False",
+            "duration_ms": 19,
             "model_used": "",
             "seq": 1,
             "status": "OK",
@@ -1245,7 +1223,7 @@
           },
           {
             "detail": "be850=ch120",
-            "duration_ms": 2049,
+            "duration_ms": 2057,
             "model_used": "",
             "seq": 2,
             "status": "OK",
@@ -1253,17 +1231,17 @@
             "total_tokens": 0
           },
           {
-            "detail": "reused 2026-12-29.md",
-            "duration_ms": 0,
-            "model_used": "rebuild-only",
+            "detail": "",
+            "duration_ms": 4498,
+            "model_used": "gemini-3.5-flash-lite",
             "seq": 3,
-            "status": "SKIP",
+            "status": "OK",
             "step_name": "llm_generate",
-            "total_tokens": 0
+            "total_tokens": 2686
           },
           {
             "detail": "0 issues",
-            "duration_ms": 50,
+            "duration_ms": 47,
             "model_used": "",
             "seq": 4,
             "status": "OK",
@@ -1272,7 +1250,7 @@
           },
           {
             "detail": "files=25",
-            "duration_ms": 80,
+            "duration_ms": 81,
             "model_used": "",
             "seq": 5,
             "status": "OK",
@@ -1281,7 +1259,7 @@
           },
           {
             "detail": "committed=True pushed=True files=18",
-            "duration_ms": 2739,
+            "duration_ms": 2975,
             "model_used": "",
             "seq": 6,
             "status": "OK",
@@ -1289,8 +1267,8 @@
             "total_tokens": 0
           }
         ],
-        "target_date": "2026-12-29",
-        "total_tokens": 0
+        "target_date": "2026-12-30",
+        "total_tokens": 2686
       },
       "story": {
         "contour": "story",
@@ -1480,23 +1458,23 @@
       },
       "youtube-sync": {
         "contour": "youtube-sync",
-        "duration_ms": 6655,
+        "duration_ms": 6608,
         "error_24h": 0,
-        "finished_at": "2026-12-30T10:12:08Z",
+        "finished_at": "2026-12-30T17:12:09Z",
         "llm_calls": 0,
         "model_used": "",
-        "note": "mode=rss be850_vol2=553 eli5_queued=31",
+        "note": "mode=rss be850_vol2=558 eli5_queued=32",
         "ok_24h": 3,
         "output_tokens": 0,
         "prompt_tokens": 0,
-        "run_id": "youtube-sync-20261230T101201Z-10903c",
+        "run_id": "youtube-sync-20261230T171202Z-7f3d07",
         "skip_24h": 0,
-        "started_at": "2026-12-30T10:12:01Z",
+        "started_at": "2026-12-30T17:12:02Z",
         "status": "OK",
         "steps": [
           {
             "detail": "online=www.youtube.com:443",
-            "duration_ms": 25,
+            "duration_ms": 40,
             "model_used": "",
             "seq": 1,
             "status": "OK",
@@ -1505,7 +1483,7 @@
           },
           {
             "detail": "be850=15 eli5=15",
-            "duration_ms": 1015,
+            "duration_ms": 1724,
             "model_used": "",
             "seq": 2,
             "status": "OK",
@@ -1514,7 +1492,7 @@
           },
           {
             "detail": "status=ok sok=committed_and_pushed be850=committed_and_pushed indexnow=submitted",
-            "duration_ms": 5614,
+            "duration_ms": 4843,
             "model_used": "",
             "seq": 3,
             "status": "OK",
@@ -1526,11 +1504,11 @@
         "total_tokens": 0
       }
     },
-    "llm_calls_24h": 27,
-    "tokens_24h": 91401
+    "llm_calls_24h": 30,
+    "tokens_24h": 96491
   },
   "reconcile": {
-    "checked_at_utc": "2026-12-30T12:46:20Z",
+    "checked_at_utc": "2026-12-30T17:33:24Z",
     "mismatches": [],
     "ok": true,
     "per_site": {
@@ -1549,13 +1527,13 @@
         "snapshot_items": 120
       },
       "eli5": {
-        "canonical_dir_count": 276,
+        "canonical_dir_count": 277,
         "git_ahead": 0,
-        "index_count": 276,
+        "index_count": 277,
         "ok": true,
-        "rss_count": 276,
-        "sitemap_story_count": 276,
-        "snapshot_items": 276
+        "rss_count": 277,
+        "sitemap_story_count": 277,
+        "snapshot_items": 277
       },
       "lv": {
         "git_ahead": 0,
@@ -1614,7 +1592,7 @@
         "commentary"
       ],
       "mismatches": [],
-      "slot_id": "2026-12-30T1205",
+      "slot_id": "2026-12-30T1605",
       "status": "OK"
     },
     "repetition_check": {
@@ -1670,37 +1648,37 @@
           "combined_rationale": {
             "identical_consecutive_pairs": 0,
             "max_consecutive_opener_repeats": 1,
-            "rep_ratio": 0.1598,
+            "rep_ratio": 0.1579,
             "samples": 6,
-            "total_trigrams": 169,
-            "unique_trigrams": 142
+            "total_trigrams": 171,
+            "unique_trigrams": 144
           },
           "expected_scenario": {
             "identical_consecutive_pairs": 0,
             "max_consecutive_opener_repeats": 1,
-            "rep_ratio": 0.0764,
+            "rep_ratio": 0.1046,
             "samples": 6,
-            "total_trigrams": 157,
-            "unique_trigrams": 145
+            "total_trigrams": 153,
+            "unique_trigrams": 137
           },
           "fundamental_thesis": {
             "identical_consecutive_pairs": 0,
             "max_consecutive_opener_repeats": 1,
-            "rep_ratio": 0.1442,
+            "rep_ratio": 0.1955,
             "samples": 6,
-            "total_trigrams": 215,
-            "unique_trigrams": 184
+            "total_trigrams": 220,
+            "unique_trigrams": 177
           },
           "ta_thesis": {
             "identical_consecutive_pairs": 0,
             "max_consecutive_opener_repeats": 1,
-            "rep_ratio": 0.0845,
+            "rep_ratio": 0.0751,
             "samples": 6,
             "total_trigrams": 213,
-            "unique_trigrams": 195
+            "unique_trigrams": 197
           }
         },
-        "mean_rep_ratio": 0.1162,
+        "mean_rep_ratio": 0.1333,
         "status": "OK"
       },
       "status": "OK"
@@ -1736,7 +1714,7 @@
     "be850": {
       "date": "2026-12-29",
       "db_episodes_deployed": 15,
-      "detail": "Ch 120/850 (authority) + 553 Vol.II",
+      "detail": "Ch 120/850 (authority) + 558 Vol.II",
       "excerpt": "When you go forward from the keep of the attraction, the attention, and the art, you come to the authority. In the account we have till now, attention is the act you do when you…",
       "index_count": 120,
       "items_live": 120,
@@ -1747,23 +1725,23 @@
       "target_total": 850,
       "title": "Authority",
       "url": "https://be850.sok.lv/",
-      "volume2_items": 553,
+      "volume2_items": 558,
       "word": "authority"
     },
     "eli5": {
-      "date": "2026-12-28",
-      "db_episodes_deployed": 16,
+      "date": "2026-12-30",
+      "db_episodes_deployed": 17,
       "deferred_quarantined": 185,
-      "detail": "276 pages (31 queued, 185 deferred)",
-      "excerpt": "Explore the historical roots and six core pillars of Western values, from individual liberty and democracy to science and market economies.",
-      "index_count": 276,
-      "items_live": 276,
+      "detail": "277 pages (31 queued, 185 deferred)",
+      "excerpt": "Explore the shared rulebook of Europe, from the Treaty of Lisbon to modern debates on democracy, human rights, and the rule of law.",
+      "index_count": 277,
+      "items_live": 277,
       "label": "ELI5",
-      "latest_published_utc": "2026-12-28T10:41:34Z",
-      "latest_url": "https://eli5.sok.lv/are-western-values-6-house-rules/",
+      "latest_published_utc": "2026-12-30T15:09:29Z",
+      "latest_url": "https://eli5.sok.lv/are-european-values-inside-europe-s/",
       "queued_long": 31,
-      "title": "What Are Western Values? The Six House Rules Explained",
-      "tracked_total": 650,
+      "title": "What Are European Values? Inside the Union’s Shared Rulebook",
+      "tracked_total": 652,
       "url": "https://eli5.sok.lv/"
     },
     "lv": {
@@ -1824,13 +1802,13 @@
     },
     "soklv": {
       "date": "2026-12-30",
-      "db_editions": 23,
-      "db_episodes_deployed": 23,
+      "db_editions": 24,
+      "db_episodes_deployed": 24,
       "detail": "24 hub editions (1 hub + 9 canonical subdomains)",
       "excerpt": "Single JSON snapshot hub across 1 hub (www) + 9 canonical subdomains = 10 sites.",
       "items_live": 24,
       "label": "sok.lv Hub",
-      "latest_published_utc": "2026-12-30T12:46:18Z",
+      "latest_published_utc": "2026-12-30T17:33:22Z",
       "latest_url": "https://www.sok.lv/",
       "title": "sok.lv — Open Knowledge Network Hub",
       "url": "https://www.sok.lv/"
@@ -1866,29 +1844,29 @@
     }
   },
   "snapshot_date": "2026-12-30",
-  "snapshot_utc": "2026-12-30T12:46:20Z",
+  "snapshot_utc": "2026-12-30T17:33:23Z",
   "target_date": "2026-12-30",
   "telemetry_llm_tokens": 0,
   "topology": "1 hub (www) + 9 canonical subdomains = 10 sites",
-  "total_engine_deploys": 212,
-  "total_published_items": 604,
+  "total_engine_deploys": 214,
+  "total_published_items": 605,
   "trade": {
-    "btc_price": 48696.7,
+    "btc_price": 48921.7,
     "cash_usd": 1000.0,
-    "decisions_total": 182,
+    "decisions_total": 183,
     "latest_decision": "WAIT",
-    "latest_slot_id": "2026-12-30T1205",
-    "latest_ts": "2026-12-30T12:05:18Z",
-    "ledger_count": 166,
+    "latest_slot_id": "2026-12-30T1605",
+    "latest_ts": "2026-12-30T16:06:18Z",
+    "ledger_count": 167,
     "max_drawdown_pct": 0.0,
     "non_wait_count": 0,
     "open_positions_count": 0,
     "paper_equity_usd": 1000.0,
-    "reviews_hit": 162,
+    "reviews_hit": 163,
     "reviews_miss": 0,
     "reviews_partial": 18,
-    "reviews_total": 180,
-    "snapshots_count": 145,
-    "wait_count": 182
+    "reviews_total": 181,
+    "snapshots_count": 146,
+    "wait_count": 183
   }
 }
