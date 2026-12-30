@@ -25,13 +25,13 @@
         "aio_state": "ACTIVE",
         "contour": "be850",
         "fresh": true,
-        "is": "SKIP · 120/850 tracked (15 engine)",
+        "is": "OK · 121/850 tracked (16 engine)",
         "kind": "domain",
-        "today": "2026-12-29",
+        "today": "2026-12-30",
         "tomorrow": "Next 850-word chapter + Vol.II Short",
-        "was": "prior=ERROR (2026-12-30)",
+        "was": "prior=SKIP (2026-12-30)",
         "will_be": "Next 850-word chapter + Vol.II Short",
-        "yesterday": "2026-12-28"
+        "yesterday": "2026-12-29"
       },
       {
         "aio_state": "ACTIVE",
@@ -275,7 +275,7 @@
     "backup_verifier_active": 1,
     "broken_prod_deploys": 0,
     "eli5_quarantined_videos": 185,
-    "failed_sok_units": 1,
+    "failed_sok_units": 0,
     "latest_backup_file": "sok-db-2026-12-30.tar.zst",
     "risk_engine_active": 1,
     "site_validators_active": 10,
@@ -304,7 +304,7 @@
     },
     "domains_fresh": 10,
     "domains_total": 10,
-    "failed_sok_units": 1,
+    "failed_sok_units": 0,
     "horizon_scores": {
       "24h": {
         "hit": 197,
@@ -330,7 +330,7 @@
     "lab_decisive_target": 12,
     "lab_hit": 507,
     "lab_miss": 175,
-    "lab_next_window_summary": "4H in 2.0h (1 slot)",
+    "lab_next_window_summary": "4H in 1.1h (1 slot)",
     "lab_noise": 359,
     "lab_pending": 276,
     "lab_status": "ADJUSTED",
@@ -622,23 +622,23 @@
       },
       "be850": {
         "contour": "be850",
-        "duration_ms": 99022,
+        "duration_ms": 44604,
         "error_24h": 4,
-        "finished_at": "2026-12-30T13:28:57Z",
-        "llm_calls": 3,
-        "model_used": "gemini-3.5-flash-lite",
-        "note": "Validation gate failed before staging/deploy (no files or staged DB rows written): SPIRAL OOV words beyond #121 (13 occurrences): part, rear, usual, measure, power, person, complete, similar, line, just, world",
-        "ok_24h": 0,
-        "output_tokens": 1617,
-        "prompt_tokens": 6650,
-        "run_id": "be850-20261230T132718Z-2643ea",
+        "finished_at": "2026-12-30T18:28:04Z",
+        "llm_calls": 1,
+        "model_used": "gemini-4-hydrogen",
+        "note": "thread=be850:ch121:back",
+        "ok_24h": 1,
+        "output_tokens": 1269,
+        "prompt_tokens": 3990,
+        "run_id": "be850-20261230T182719Z-28d7d9",
         "skip_24h": 0,
-        "started_at": "2026-12-30T13:27:18Z",
-        "status": "ERROR",
+        "started_at": "2026-12-30T18:27:19Z",
+        "status": "OK",
         "steps": [
           {
             "detail": "online=generativelanguage.googleapis.com:443 proxy_fb=False",
-            "duration_ms": 41,
+            "duration_ms": 31,
             "model_used": "",
             "seq": 1,
             "status": "OK",
@@ -647,7 +647,7 @@
           },
           {
             "detail": "ch=121:back",
-            "duration_ms": 220,
+            "duration_ms": 247,
             "model_used": "",
             "seq": 2,
             "status": "OK",
@@ -656,25 +656,43 @@
           },
           {
             "detail": "",
-            "duration_ms": 98710,
-            "model_used": "gemini-3.5-flash-lite",
+            "duration_ms": 38954,
+            "model_used": "gemini-4-hydrogen",
             "seq": 3,
             "status": "OK",
             "step_name": "llm_generate",
-            "total_tokens": 8267
+            "total_tokens": 14745
           },
           {
-            "detail": "SPIRAL OOV words beyond #121 (13 occurrences): part, rear, usual, measure, power, person, complete, similar, line, just, world",
-            "duration_ms": 1,
+            "detail": "0 issues",
+            "duration_ms": 3,
             "model_used": "",
             "seq": 4,
-            "status": "WARN",
+            "status": "OK",
             "step_name": "validate_seo_gate",
+            "total_tokens": 0
+          },
+          {
+            "detail": "files=3",
+            "duration_ms": 1473,
+            "model_used": "",
+            "seq": 5,
+            "status": "OK",
+            "step_name": "build_artifacts",
+            "total_tokens": 0
+          },
+          {
+            "detail": "committed=True pushed=True files=5",
+            "duration_ms": 3844,
+            "model_used": "",
+            "seq": 6,
+            "status": "OK",
+            "step_name": "git_publish",
             "total_tokens": 0
           }
         ],
         "target_date": "2026-12-30",
-        "total_tokens": 8267
+        "total_tokens": 14745
       },
       "be850-legacy": {
         "contour": "be850-legacy",
@@ -688,7 +706,7 @@
         "output_tokens": 0,
         "prompt_tokens": 0,
         "run_id": "be850-legacy-20261230T142606Z-625a05",
-        "skip_24h": 5,
+        "skip_24h": 4,
         "started_at": "2026-12-30T14:26:06Z",
         "status": "SKIP",
         "steps": [
@@ -1198,23 +1216,23 @@
       },
       "soklv": {
         "contour": "soklv",
-        "duration_ms": 9729,
+        "duration_ms": 5190,
         "error_24h": 0,
-        "finished_at": "2026-12-30T12:46:28Z",
-        "llm_calls": 1,
-        "model_used": "gemini-3.5-flash-lite",
+        "finished_at": "2026-12-30T17:33:27Z",
+        "llm_calls": 0,
+        "model_used": "rebuild-only",
         "note": "thread=soklv:2026-12-30:ch120",
-        "ok_24h": 8,
-        "output_tokens": 1029,
-        "prompt_tokens": 1657,
-        "run_id": "soklv-20261230T124618Z-b454af",
+        "ok_24h": 9,
+        "output_tokens": 0,
+        "prompt_tokens": 0,
+        "run_id": "soklv-20261230T173321Z-c2815f",
         "skip_24h": 0,
-        "started_at": "2026-12-30T12:46:18Z",
+        "started_at": "2026-12-30T17:33:21Z",
         "status": "OK",
         "steps": [
           {
-            "detail": "online=generativelanguage.googleapis.com:443 proxy_fb=False",
-            "duration_ms": 19,
+            "detail": "online=github.com:443 proxy_fb=False",
+            "duration_ms": 42,
             "model_used": "",
             "seq": 1,
             "status": "OK",
@@ -1223,7 +1241,7 @@
           },
           {
             "detail": "be850=ch120",
-            "duration_ms": 2057,
+            "duration_ms": 2022,
             "model_used": "",
             "seq": 2,
             "status": "OK",
@@ -1231,17 +1249,17 @@
             "total_tokens": 0
           },
           {
-            "detail": "",
-            "duration_ms": 4498,
-            "model_used": "gemini-3.5-flash-lite",
+            "detail": "reused 2026-12-30.md",
+            "duration_ms": 0,
+            "model_used": "rebuild-only",
             "seq": 3,
-            "status": "OK",
+            "status": "SKIP",
             "step_name": "llm_generate",
-            "total_tokens": 2686
+            "total_tokens": 0
           },
           {
             "detail": "0 issues",
-            "duration_ms": 47,
+            "duration_ms": 51,
             "model_used": "",
             "seq": 4,
             "status": "OK",
@@ -1250,7 +1268,7 @@
           },
           {
             "detail": "files=25",
-            "duration_ms": 81,
+            "duration_ms": 79,
             "model_used": "",
             "seq": 5,
             "status": "OK",
@@ -1259,7 +1277,7 @@
           },
           {
             "detail": "committed=True pushed=True files=18",
-            "duration_ms": 2975,
+            "duration_ms": 2946,
             "model_used": "",
             "seq": 6,
             "status": "OK",
@@ -1268,7 +1286,7 @@
           }
         ],
         "target_date": "2026-12-30",
-        "total_tokens": 2686
+        "total_tokens": 0
       },
       "story": {
         "contour": "story",
@@ -1504,11 +1522,11 @@
         "total_tokens": 0
       }
     },
-    "llm_calls_24h": 30,
-    "tokens_24h": 96491
+    "llm_calls_24h": 31,
+    "tokens_24h": 111236
   },
   "reconcile": {
-    "checked_at_utc": "2026-12-30T17:33:24Z",
+    "checked_at_utc": "2026-12-30T18:28:07Z",
     "mismatches": [],
     "ok": true,
     "per_site": {
@@ -1521,10 +1539,10 @@
       },
       "be850": {
         "git_ahead": 0,
-        "index_count": 120,
+        "index_count": 121,
         "ok": true,
-        "rss_count": 120,
-        "snapshot_items": 120
+        "rss_count": 121,
+        "snapshot_items": 121
       },
       "eli5": {
         "canonical_dir_count": 277,
@@ -1712,21 +1730,21 @@
       "url": "https://arcana.sok.lv/"
     },
     "be850": {
-      "date": "2026-12-29",
-      "db_episodes_deployed": 15,
-      "detail": "Ch 120/850 (authority) + 558 Vol.II",
-      "excerpt": "When you go forward from the keep of the attraction, the attention, and the art, you come to the authority. In the account we have till now, attention is the act you do when you…",
-      "index_count": 120,
-      "items_live": 120,
+      "date": "2026-12-30",
+      "db_episodes_deployed": 16,
+      "detail": "Ch 121/850 (back) + 558 Vol.II",
+      "excerpt": "When you go forward from the authority of the keep, you come to the back. In the account we have till now, the back is that amount that is not forward when all other little…",
+      "index_count": 121,
+      "items_live": 121,
       "label": "Book850",
-      "latest_published_utc": "2026-12-29T12:30:00Z",
-      "latest_url": "https://be850.sok.lv/authority/",
-      "progress_pct": 14.12,
+      "latest_published_utc": "2026-12-30T12:30:00Z",
+      "latest_url": "https://be850.sok.lv/back/",
+      "progress_pct": 14.24,
       "target_total": 850,
-      "title": "Authority",
+      "title": "Back",
       "url": "https://be850.sok.lv/",
       "volume2_items": 558,
-      "word": "authority"
+      "word": "back"
     },
     "eli5": {
       "date": "2026-12-30",
@@ -1808,7 +1826,7 @@
       "excerpt": "Single JSON snapshot hub across 1 hub (www) + 9 canonical subdomains = 10 sites.",
       "items_live": 24,
       "label": "sok.lv Hub",
-      "latest_published_utc": "2026-12-30T17:33:22Z",
+      "latest_published_utc": "2026-12-30T18:28:05Z",
       "latest_url": "https://www.sok.lv/",
       "title": "sok.lv — Open Knowledge Network Hub",
       "url": "https://www.sok.lv/"
@@ -1844,12 +1862,12 @@
     }
   },
   "snapshot_date": "2026-12-30",
-  "snapshot_utc": "2026-12-30T17:33:23Z",
+  "snapshot_utc": "2026-12-30T18:28:07Z",
   "target_date": "2026-12-30",
   "telemetry_llm_tokens": 0,
   "topology": "1 hub (www) + 9 canonical subdomains = 10 sites",
-  "total_engine_deploys": 214,
-  "total_published_items": 605,
+  "total_engine_deploys": 215,
+  "total_published_items": 606,
   "trade": {
     "btc_price": 48921.7,
     "cash_usd": 1000.0,
