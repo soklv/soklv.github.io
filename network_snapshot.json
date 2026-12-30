@@ -85,13 +85,13 @@
         "aio_state": "ACTIVE",
         "contour": "neural",
         "fresh": true,
-        "is": "OK · 21 deployed",
+        "is": "OK · 22 deployed",
         "kind": "domain",
-        "today": "2026-12-29",
+        "today": "2026-12-30",
         "tomorrow": "Daily HF/arXiv Profi-ELI5 briefing",
-        "was": "prior=OK (2026-12-28)",
+        "was": "prior=OK (2026-12-29)",
         "will_be": "Daily HF/arXiv Profi-ELI5 briefing",
-        "yesterday": "2026-12-28"
+        "yesterday": "2026-12-29"
       },
       {
         "aio_state": "ACTIVE",
@@ -330,7 +330,7 @@
     "lab_decisive_target": 12,
     "lab_hit": 466,
     "lab_miss": 170,
-    "lab_next_window_summary": "4H in 1.8h (1 slot)",
+    "lab_next_window_summary": "4H in 0.8h (1 slot)",
     "lab_noise": 333,
     "lab_pending": 276,
     "lab_status": "ADJUSTED",
@@ -677,7 +677,7 @@
       "be850": {
         "contour": "be850",
         "duration_ms": 121834,
-        "error_24h": 4,
+        "error_24h": 3,
         "finished_at": "2026-12-29T22:29:17Z",
         "llm_calls": 3,
         "model_used": "gemini-3.5-flash-lite",
@@ -826,23 +826,23 @@
       },
       "eli5": {
         "contour": "eli5",
-        "duration_ms": 28487,
+        "duration_ms": 27383,
         "error_24h": 0,
-        "finished_at": "2026-12-29T21:32:46Z",
+        "finished_at": "2026-12-30T02:32:46Z",
         "llm_calls": 0,
         "model_used": "",
         "note": "No ELI5 queue candidate passed Gate-3 verification: eA8Xruf9dBw:duplicate_wiki_topic:molotov-ribbentrop-pact-explained; s313pyFOp_E:duplicate_wiki_topic:yalta-split-of-europe; -dpKgh1DOOA:duplicate_wiki_topic:3-ancient-ingredients-inside-every-european; DpoQf2nFmgQ:duplicate_wiki_topic:from-freezing-stone-age-camps-bronze; _n8Sm_QqKhM:duplicate_wiki_topic:europe-went-from-empty-beaches-eu",
         "ok_24h": 0,
         "output_tokens": 0,
         "prompt_tokens": 0,
-        "run_id": "eli5-20261229T213217Z-a15477",
-        "skip_24h": 4,
-        "started_at": "2026-12-29T21:32:17Z",
+        "run_id": "eli5-20261230T023218Z-b3e0b2",
+        "skip_24h": 5,
+        "started_at": "2026-12-30T02:32:18Z",
         "status": "SKIP",
         "steps": [
           {
             "detail": "online=generativelanguage.googleapis.com:443 proxy_fb=False",
-            "duration_ms": 24,
+            "duration_ms": 19,
             "model_used": "",
             "seq": 1,
             "status": "OK",
@@ -851,7 +851,7 @@
           },
           {
             "detail": "No ELI5 queue candidate passed Gate-3 verification: eA8Xruf9dBw:duplicate_wiki_topic:molotov-ribbentrop-pact-explained; s313pyFOp_E:duplicate_wiki_topic:yalta-split-of-europe; -dpKgh1DOOA:duplicate_wiki_topic:3-ancient-ingredients-inside-every-european; DpoQf2nFmgQ:duplicate_wiki_topic:from-freezing",
-            "duration_ms": 28395,
+            "duration_ms": 27251,
             "model_used": "",
             "seq": 2,
             "status": "ERROR",
@@ -859,7 +859,7 @@
             "total_tokens": 0
           }
         ],
-        "target_date": "2026-12-29",
+        "target_date": "2026-12-30",
         "total_tokens": 0
       },
       "lv": {
@@ -938,23 +938,23 @@
       },
       "neural": {
         "contour": "neural",
-        "duration_ms": 25241,
+        "duration_ms": 22478,
         "error_24h": 0,
-        "finished_at": "2026-12-29T02:45:43Z",
+        "finished_at": "2026-12-30T02:46:40Z",
         "llm_calls": 1,
         "model_used": "gemini-3.5-flash-lite",
-        "note": "thread=neural:hf:2612.41334",
+        "note": "thread=neural:hf:2612.45409",
         "ok_24h": 1,
-        "output_tokens": 1195,
-        "prompt_tokens": 1828,
-        "run_id": "neural-20261229T024518Z-09ff55",
+        "output_tokens": 1070,
+        "prompt_tokens": 1636,
+        "run_id": "neural-20261230T024618Z-0ddfab",
         "skip_24h": 0,
-        "started_at": "2026-12-29T02:45:18Z",
+        "started_at": "2026-12-30T02:46:18Z",
         "status": "OK",
         "steps": [
           {
             "detail": "online=generativelanguage.googleapis.com:443 proxy_fb=False",
-            "duration_ms": 98,
+            "duration_ms": 33,
             "model_used": "",
             "seq": 1,
             "status": "OK",
@@ -962,8 +962,8 @@
             "total_tokens": 0
           },
           {
-            "detail": "topic=hf:2612.41334",
-            "duration_ms": 929,
+            "detail": "topic=hf:2612.45409",
+            "duration_ms": 1000,
             "model_used": "",
             "seq": 2,
             "status": "OK",
@@ -972,16 +972,16 @@
           },
           {
             "detail": "",
-            "duration_ms": 9482,
+            "duration_ms": 8009,
             "model_used": "gemini-3.5-flash-lite",
             "seq": 3,
             "status": "OK",
             "step_name": "llm_generate",
-            "total_tokens": 3023
+            "total_tokens": 2706
           },
           {
             "detail": "0 issues",
-            "duration_ms": 212,
+            "duration_ms": 213,
             "model_used": "",
             "seq": 4,
             "status": "OK",
@@ -989,8 +989,8 @@
             "total_tokens": 0
           },
           {
-            "detail": "files=59",
-            "duration_ms": 4689,
+            "detail": "files=61",
+            "duration_ms": 4971,
             "model_used": "",
             "seq": 5,
             "status": "OK",
@@ -998,8 +998,8 @@
             "total_tokens": 0
           },
           {
-            "detail": "committed=True pushed=True files=57",
-            "duration_ms": 9772,
+            "detail": "committed=True pushed=True files=59",
+            "duration_ms": 8199,
             "model_used": "",
             "seq": 6,
             "status": "OK",
@@ -1007,8 +1007,8 @@
             "total_tokens": 0
           }
         ],
-        "target_date": "2026-12-29",
-        "total_tokens": 3023
+        "target_date": "2026-12-30",
+        "total_tokens": 2706
       },
       "paper-sky": {
         "contour": "paper-sky",
@@ -1216,23 +1216,23 @@
       },
       "soklv": {
         "contour": "soklv",
-        "duration_ms": 5437,
+        "duration_ms": 5085,
         "error_24h": 0,
-        "finished_at": "2026-12-30T00:46:42Z",
+        "finished_at": "2026-12-30T01:46:44Z",
         "llm_calls": 0,
         "model_used": "rebuild-only",
         "note": "thread=soklv:2026-12-29:ch120",
         "ok_24h": 8,
         "output_tokens": 0,
         "prompt_tokens": 0,
-        "run_id": "soklv-20261230T004636Z-478b5a",
+        "run_id": "soklv-20261230T014639Z-ccec8a",
         "skip_24h": 0,
-        "started_at": "2026-12-30T00:46:36Z",
+        "started_at": "2026-12-30T01:46:39Z",
         "status": "OK",
         "steps": [
           {
             "detail": "online=github.com:443 proxy_fb=False",
-            "duration_ms": 43,
+            "duration_ms": 42,
             "model_used": "",
             "seq": 1,
             "status": "OK",
@@ -1241,7 +1241,7 @@
           },
           {
             "detail": "be850=ch120",
-            "duration_ms": 2043,
+            "duration_ms": 2025,
             "model_used": "",
             "seq": 2,
             "status": "OK",
@@ -1268,7 +1268,7 @@
           },
           {
             "detail": "files=25",
-            "duration_ms": 79,
+            "duration_ms": 80,
             "model_used": "",
             "seq": 5,
             "status": "OK",
@@ -1277,7 +1277,7 @@
           },
           {
             "detail": "committed=True pushed=True files=18",
-            "duration_ms": 3170,
+            "duration_ms": 2836,
             "model_used": "",
             "seq": 6,
             "status": "OK",
@@ -1522,11 +1522,11 @@
         "total_tokens": 0
       }
     },
-    "llm_calls_24h": 28,
-    "tokens_24h": 111941
+    "llm_calls_24h": 25,
+    "tokens_24h": 98118
   },
   "reconcile": {
-    "checked_at_utc": "2026-12-30T01:46:41Z",
+    "checked_at_utc": "2026-12-30T02:46:43Z",
     "mismatches": [],
     "ok": true,
     "per_site": {
@@ -1562,10 +1562,10 @@
       },
       "neural": {
         "git_ahead": 0,
-        "index_count": 21,
+        "index_count": 22,
         "ok": true,
         "rss_count": 20,
-        "snapshot_items": 21
+        "snapshot_items": 22
       },
       "papersky": {
         "git_ahead": 0,
@@ -1778,16 +1778,16 @@
       "url": "https://lv.sok.lv/"
     },
     "neural": {
-      "date": "2026-12-29",
-      "db_episodes_deployed": 21,
-      "detail": "21 AI briefings (2026-12-29)",
-      "excerpt": "An open-source agentic framework diagnoses and resolves numerical drift between GPU and NPU hardware stacks.",
-      "index_count": 21,
-      "items_live": 21,
+      "date": "2026-12-30",
+      "db_episodes_deployed": 22,
+      "detail": "22 AI briefings (2026-12-30)",
+      "excerpt": "YiMu v1 introduces real-time audiovisual avatar generation with synchronized speech and video controlled by text instructions.",
+      "index_count": 22,
+      "items_live": 22,
       "label": "Neural",
-      "latest_published_utc": "2026-12-29T03:00:00Z",
-      "latest_url": "https://neural.sok.lv/episodes/2026-12-29/",
-      "title": "NumericBridge: Fixing Cross-Hardware Numerical Discrepancies at Scale",
+      "latest_published_utc": "2026-12-30T03:00:00Z",
+      "latest_url": "https://neural.sok.lv/episodes/2026-12-30/",
+      "title": "YiMu: Real-Time Audiovisual Avatar Generation with Versatile Control",
       "url": "https://neural.sok.lv/"
     },
     "papersky": {
@@ -1826,7 +1826,7 @@
       "excerpt": "Single JSON snapshot hub across 1 hub (www) + 9 canonical subdomains = 10 sites.",
       "items_live": 23,
       "label": "sok.lv Hub",
-      "latest_published_utc": "2026-12-30T01:46:39Z",
+      "latest_published_utc": "2026-12-30T02:46:41Z",
       "latest_url": "https://www.sok.lv/",
       "title": "sok.lv — Open Knowledge Network Hub",
       "url": "https://www.sok.lv/"
@@ -1862,12 +1862,12 @@
     }
   },
   "snapshot_date": "2026-12-30",
-  "snapshot_utc": "2026-12-30T01:46:41Z",
+  "snapshot_utc": "2026-12-30T02:46:43Z",
   "target_date": "2026-12-29",
   "telemetry_llm_tokens": 0,
   "topology": "1 hub (www) + 9 canonical subdomains = 10 sites",
-  "total_engine_deploys": 207,
-  "total_published_items": 598,
+  "total_engine_deploys": 208,
+  "total_published_items": 599,
   "trade": {
     "btc_price": 48137.4,
     "cash_usd": 1000.0,
