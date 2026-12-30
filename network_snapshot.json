@@ -61,13 +61,13 @@
         "aio_state": "ACTIVE",
         "contour": "vita",
         "fresh": true,
-        "is": "OK · 29 notes (24 engine)",
+        "is": "OK · 30 notes (25 engine)",
         "kind": "domain",
-        "today": "2026-12-29",
+        "today": "2026-12-30",
         "tomorrow": "Weekly NIH ODS / EFSA micronutrient brief",
-        "was": "prior=OK (2026-12-28)",
+        "was": "prior=OK (2026-12-29)",
         "will_be": "Weekly NIH ODS / EFSA micronutrient brief",
-        "yesterday": "2026-12-28"
+        "yesterday": "2026-12-29"
       },
       {
         "aio_state": "ACTIVE",
@@ -330,7 +330,7 @@
     "lab_decisive_target": 12,
     "lab_hit": 466,
     "lab_miss": 170,
-    "lab_next_window_summary": "4H in 2.8h (1 slot)",
+    "lab_next_window_summary": "4H in 1.8h (1 slot)",
     "lab_noise": 333,
     "lab_pending": 276,
     "lab_status": "ADJUSTED",
@@ -836,7 +836,7 @@
         "output_tokens": 0,
         "prompt_tokens": 0,
         "run_id": "eli5-20261229T213217Z-a15477",
-        "skip_24h": 5,
+        "skip_24h": 4,
         "started_at": "2026-12-29T21:32:17Z",
         "status": "SKIP",
         "steps": [
@@ -1216,23 +1216,23 @@
       },
       "soklv": {
         "contour": "soklv",
-        "duration_ms": 8790,
+        "duration_ms": 5437,
         "error_24h": 0,
-        "finished_at": "2026-12-29T12:46:27Z",
-        "llm_calls": 1,
-        "model_used": "gemini-3.5-flash-lite",
+        "finished_at": "2026-12-30T00:46:42Z",
+        "llm_calls": 0,
+        "model_used": "rebuild-only",
         "note": "thread=soklv:2026-12-29:ch120",
         "ok_24h": 8,
-        "output_tokens": 823,
-        "prompt_tokens": 1666,
-        "run_id": "soklv-20261229T124618Z-28d569",
+        "output_tokens": 0,
+        "prompt_tokens": 0,
+        "run_id": "soklv-20261230T004636Z-478b5a",
         "skip_24h": 0,
-        "started_at": "2026-12-29T12:46:18Z",
+        "started_at": "2026-12-30T00:46:36Z",
         "status": "OK",
         "steps": [
           {
-            "detail": "online=generativelanguage.googleapis.com:443 proxy_fb=False",
-            "duration_ms": 34,
+            "detail": "online=github.com:443 proxy_fb=False",
+            "duration_ms": 43,
             "model_used": "",
             "seq": 1,
             "status": "OK",
@@ -1241,7 +1241,7 @@
           },
           {
             "detail": "be850=ch120",
-            "duration_ms": 2126,
+            "duration_ms": 2043,
             "model_used": "",
             "seq": 2,
             "status": "OK",
@@ -1249,17 +1249,17 @@
             "total_tokens": 0
           },
           {
-            "detail": "",
-            "duration_ms": 3384,
-            "model_used": "gemini-3.5-flash-lite",
+            "detail": "reused 2026-12-29.md",
+            "duration_ms": 0,
+            "model_used": "rebuild-only",
             "seq": 3,
-            "status": "OK",
+            "status": "SKIP",
             "step_name": "llm_generate",
-            "total_tokens": 2489
+            "total_tokens": 0
           },
           {
             "detail": "0 issues",
-            "duration_ms": 46,
+            "duration_ms": 49,
             "model_used": "",
             "seq": 4,
             "status": "OK",
@@ -1268,7 +1268,7 @@
           },
           {
             "detail": "files=25",
-            "duration_ms": 82,
+            "duration_ms": 79,
             "model_used": "",
             "seq": 5,
             "status": "OK",
@@ -1277,7 +1277,7 @@
           },
           {
             "detail": "committed=True pushed=True files=18",
-            "duration_ms": 3067,
+            "duration_ms": 3170,
             "model_used": "",
             "seq": 6,
             "status": "OK",
@@ -1286,7 +1286,7 @@
           }
         ],
         "target_date": "2026-12-29",
-        "total_tokens": 2489
+        "total_tokens": 0
       },
       "story": {
         "contour": "story",
@@ -1364,23 +1364,23 @@
       },
       "vita": {
         "contour": "vita",
-        "duration_ms": 12651,
+        "duration_ms": 20195,
         "error_24h": 0,
-        "finished_at": "2026-12-29T01:46:30Z",
-        "llm_calls": 1,
+        "finished_at": "2026-12-30T01:46:38Z",
+        "llm_calls": 3,
         "model_used": "gemini-3.5-flash-lite",
-        "note": "thread=mineral:fluoride",
+        "note": "thread=vitamin:omega-3",
         "ok_24h": 1,
-        "output_tokens": 1603,
-        "prompt_tokens": 1723,
-        "run_id": "vita-20261229T014618Z-89c660",
+        "output_tokens": 4458,
+        "prompt_tokens": 5414,
+        "run_id": "vita-20261230T014618Z-5b8f75",
         "skip_24h": 0,
-        "started_at": "2026-12-29T01:46:18Z",
+        "started_at": "2026-12-30T01:46:18Z",
         "status": "OK",
         "steps": [
           {
             "detail": "online=generativelanguage.googleapis.com:443 proxy_fb=False",
-            "duration_ms": 19,
+            "duration_ms": 33,
             "model_used": "",
             "seq": 1,
             "status": "OK",
@@ -1388,8 +1388,8 @@
             "total_tokens": 0
           },
           {
-            "detail": "topic=fluoride",
-            "duration_ms": 3314,
+            "detail": "topic=omega-3",
+            "duration_ms": 1123,
             "model_used": "",
             "seq": 2,
             "status": "OK",
@@ -1398,16 +1398,16 @@
           },
           {
             "detail": "",
-            "duration_ms": 5163,
+            "duration_ms": 14621,
             "model_used": "gemini-3.5-flash-lite",
             "seq": 3,
             "status": "OK",
             "step_name": "llm_generate",
-            "total_tokens": 3326
+            "total_tokens": 9872
           },
           {
             "detail": "0 issues",
-            "duration_ms": 78,
+            "duration_ms": 76,
             "model_used": "",
             "seq": 4,
             "status": "OK",
@@ -1416,7 +1416,7 @@
           },
           {
             "detail": "files=11",
-            "duration_ms": 368,
+            "duration_ms": 523,
             "model_used": "",
             "seq": 5,
             "status": "OK",
@@ -1425,7 +1425,7 @@
           },
           {
             "detail": "committed=True pushed=True files=11",
-            "duration_ms": 3659,
+            "duration_ms": 3769,
             "model_used": "",
             "seq": 6,
             "status": "OK",
@@ -1433,8 +1433,8 @@
             "total_tokens": 0
           }
         ],
-        "target_date": "2026-12-29",
-        "total_tokens": 3326
+        "target_date": "2026-12-30",
+        "total_tokens": 9872
       },
       "weekly-optimizer": {
         "contour": "weekly-optimizer",
@@ -1522,11 +1522,11 @@
         "total_tokens": 0
       }
     },
-    "llm_calls_24h": 26,
-    "tokens_24h": 105395
+    "llm_calls_24h": 28,
+    "tokens_24h": 111941
   },
   "reconcile": {
-    "checked_at_utc": "2026-12-30T00:46:38Z",
+    "checked_at_utc": "2026-12-30T01:46:41Z",
     "mismatches": [],
     "ok": true,
     "per_site": {
@@ -1590,10 +1590,10 @@
       },
       "vita": {
         "git_ahead": 0,
-        "index_count": 29,
+        "index_count": 30,
         "ok": true,
         "rss_count": 15,
-        "snapshot_items": 29
+        "snapshot_items": 30
       }
     },
     "sites_checked": 9,
@@ -1826,7 +1826,7 @@
       "excerpt": "Single JSON snapshot hub across 1 hub (www) + 9 canonical subdomains = 10 sites.",
       "items_live": 23,
       "label": "sok.lv Hub",
-      "latest_published_utc": "2026-12-30T00:46:36Z",
+      "latest_published_utc": "2026-12-30T01:46:39Z",
       "latest_url": "https://www.sok.lv/",
       "title": "sok.lv — Open Knowledge Network Hub",
       "url": "https://www.sok.lv/"
@@ -1847,27 +1847,27 @@
       "url": "https://story.sok.lv/"
     },
     "vita": {
-      "date": "2026-12-29",
-      "db_episodes_deployed": 24,
-      "detail": "29 notes (29 topics rotated)",
-      "excerpt": "Like a silent geological shield woven into our daily brew and community water, fluoride transforms ordinary tooth enamel into an acid-resistant fortress.",
-      "index_count": 29,
-      "items_live": 29,
+      "date": "2026-12-30",
+      "db_episodes_deployed": 25,
+      "detail": "30 notes (30 topics rotated)",
+      "excerpt": "Long before modern lipidomics mapped their exact molecular architecture, early physiologists noticed that certain flexible fat chains could not be manufactured by human cells from…",
+      "index_count": 30,
+      "items_live": 30,
       "label": "Vita",
-      "latest_published_utc": "2026-12-29T01:45:00Z",
+      "latest_published_utc": "2026-12-30T01:45:00Z",
       "latest_url": "https://vita.sok.lv/",
-      "title": "Fluoride — Crystal Armor for Earth-Born Enamel",
-      "topics_tracked": 29,
+      "title": "Omega-3 Fatty Acids — Molecular Architecture of Cell Membranes and Fluid Signaling",
+      "topics_tracked": 30,
       "url": "https://vita.sok.lv/"
     }
   },
   "snapshot_date": "2026-12-30",
-  "snapshot_utc": "2026-12-30T00:46:38Z",
+  "snapshot_utc": "2026-12-30T01:46:41Z",
   "target_date": "2026-12-29",
   "telemetry_llm_tokens": 0,
   "topology": "1 hub (www) + 9 canonical subdomains = 10 sites",
-  "total_engine_deploys": 206,
-  "total_published_items": 597,
+  "total_engine_deploys": 207,
+  "total_published_items": 598,
   "trade": {
     "btc_price": 48137.4,
     "cash_usd": 1000.0,
