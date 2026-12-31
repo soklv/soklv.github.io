@@ -1,6 +1,6 @@
 # sok.lv — Network Hub
 
-> Independent publishing network operated by KraSer Lab (Jūrmala, Latvia). Snapshot 2026-12-31T01:46:32Z.
+> Independent publishing network operated by KraSer Lab (Jūrmala, Latvia). Snapshot 2026-12-31T02:46:41Z.
 > 1 hub (www) + 9 canonical subdomains = 10 sites: eight topical subdomains across three Trust Zones (Languages, Science & ELI5, Daily Signals) plus Story (9th canonical subdomain, FSABC Chronicle).
 > Strict subdomain-only canon: horoscope & ephemeris live strictly on https://skychapter.sok.lv/; markets & simulated paper trading live strictly on https://papersky.sok.lv/.
 > Non-affiliation notice: sok.lv / KraSer Lab is independent and unaffiliated with SOK SIA / sokla.lv.
@@ -9,7 +9,7 @@
 
 - [Book850](https://be850.sok.lv/): Chapter 121/850 (back) — spiral novel using Ogden's 850 Basic English words (https://be850.sok.lv/back/)
 - [ELI5](https://eli5.sok.lv/): 277 explainer articles with videos — latest: What Are European Values? Inside the Union’s Shared Rulebook (https://eli5.sok.lv/are-european-values-inside-europe-s/)
-- [Neural](https://neural.sok.lv/): 22 Profi-ELI5 daily AI briefings — latest (2026-12-30): YiMu: Real-Time Audiovisual Avatar Generation with Versatile Control
+- [Neural](https://neural.sok.lv/): 23 Profi-ELI5 daily AI briefings — latest (2026-12-31): DesignX: Decomposing Flat Raster Images into Fully Editable Design Elements
 - [Arcana](https://arcana.sok.lv/): 21 daily 3-card Tarot spreads — latest (2026-12-30): From Sharp Clarity to Radiant Truth: The Path of Accelerated Focus
 - [LV Story](https://lv.sok.lv/): Chapter 21 (A2) — living Latvian course anchored on BE850: Dzīves pamats, uzvedība un pārliecība — Foundation of Life, Behavior, and Belief (https://lv.sok.lv/chapters/chapter-21/)
 - [Story (Minimal Budget, Ten Sites)](https://story.sok.lv/): Chapter 19/24 (Act 4) — 9th canonical subdomain, FSABC chronicle & KDP spine: Monetization Without Wrecking Reader Trust or Canonical Pages (https://story.sok.lv/chapters/chapter-19/)
@@ -19,7 +19,7 @@
 
 ## Hub Pages
 
-- [Home](https://www.sok.lv/): Open Knowledge Network Hub (608 items across 1 hub + 9 canonical subdomains)
+- [Home](https://www.sok.lv/): Open Knowledge Network Hub (609 items across 1 hub + 9 canonical subdomains)
 - [Live Network Telemetry ($0.00 infra)](https://www.sok.lv/live/)
 - [Subdomain Directory & Archives](https://www.sok.lv/archive/)
 - [RSS Feeds Directory (all 10 sites)](https://www.sok.lv/feeds/)

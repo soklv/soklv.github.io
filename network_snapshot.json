@@ -85,13 +85,13 @@
         "aio_state": "ACTIVE",
         "contour": "neural",
         "fresh": true,
-        "is": "OK · 22 deployed",
+        "is": "OK · 23 deployed",
         "kind": "domain",
-        "today": "2026-12-30",
+        "today": "2026-12-31",
         "tomorrow": "Daily HF/arXiv Profi-ELI5 briefing",
-        "was": "prior=OK (2026-12-29)",
+        "was": "prior=OK (2026-12-30)",
         "will_be": "Daily HF/arXiv Profi-ELI5 briefing",
-        "yesterday": "2026-12-29"
+        "yesterday": "2026-12-30"
       },
       {
         "aio_state": "ACTIVE",
@@ -137,7 +137,7 @@
         "kind": "domain",
         "today": "2026-12-30",
         "tomorrow": "Daily 10-domain hub & /live/ digest",
-        "was": "prior=OK (2026-12-31)",
+        "was": "prior=OK (2026-12-30)",
         "will_be": "Daily 10-domain hub & /live/ digest",
         "yesterday": "2026-12-29"
       },
@@ -330,7 +330,7 @@
     "lab_decisive_target": 12,
     "lab_hit": 527,
     "lab_miss": 180,
-    "lab_next_window_summary": "4H in 1.8h (1 slot)",
+    "lab_next_window_summary": "4H in 0.8h (1 slot)",
     "lab_noise": 370,
     "lab_pending": 276,
     "lab_status": "ADJUSTED",
@@ -782,7 +782,7 @@
         "output_tokens": 0,
         "prompt_tokens": 0,
         "run_id": "eli5-20261230T223222Z-e9f524",
-        "skip_24h": 4,
+        "skip_24h": 3,
         "started_at": "2026-12-30T22:32:22Z",
         "status": "SKIP",
         "steps": [
@@ -884,23 +884,23 @@
       },
       "neural": {
         "contour": "neural",
-        "duration_ms": 22478,
+        "duration_ms": 20504,
         "error_24h": 0,
-        "finished_at": "2026-12-30T02:46:40Z",
+        "finished_at": "2026-12-31T02:46:39Z",
         "llm_calls": 1,
         "model_used": "gemini-3.5-flash-lite",
-        "note": "thread=neural:hf:2612.45409",
+        "note": "thread=neural:hf:2612.43775",
         "ok_24h": 1,
-        "output_tokens": 1070,
-        "prompt_tokens": 1636,
-        "run_id": "neural-20261230T024618Z-0ddfab",
+        "output_tokens": 1117,
+        "prompt_tokens": 1657,
+        "run_id": "neural-20261231T024618Z-f0119d",
         "skip_24h": 0,
-        "started_at": "2026-12-30T02:46:18Z",
+        "started_at": "2026-12-31T02:46:18Z",
         "status": "OK",
         "steps": [
           {
             "detail": "online=generativelanguage.googleapis.com:443 proxy_fb=False",
-            "duration_ms": 33,
+            "duration_ms": 18,
             "model_used": "",
             "seq": 1,
             "status": "OK",
@@ -908,8 +908,8 @@
             "total_tokens": 0
           },
           {
-            "detail": "topic=hf:2612.45409",
-            "duration_ms": 1000,
+            "detail": "topic=hf:2612.43775",
+            "duration_ms": 949,
             "model_used": "",
             "seq": 2,
             "status": "OK",
@@ -918,16 +918,16 @@
           },
           {
             "detail": "",
-            "duration_ms": 8009,
+            "duration_ms": 5851,
             "model_used": "gemini-3.5-flash-lite",
             "seq": 3,
             "status": "OK",
             "step_name": "llm_generate",
-            "total_tokens": 2706
+            "total_tokens": 2774
           },
           {
             "detail": "0 issues",
-            "duration_ms": 213,
+            "duration_ms": 215,
             "model_used": "",
             "seq": 4,
             "status": "OK",
@@ -935,8 +935,8 @@
             "total_tokens": 0
           },
           {
-            "detail": "files=61",
-            "duration_ms": 4971,
+            "detail": "files=63",
+            "duration_ms": 5253,
             "model_used": "",
             "seq": 5,
             "status": "OK",
@@ -944,8 +944,8 @@
             "total_tokens": 0
           },
           {
-            "detail": "committed=True pushed=True files=59",
-            "duration_ms": 8199,
+            "detail": "committed=True pushed=True files=61",
+            "duration_ms": 8109,
             "model_used": "",
             "seq": 6,
             "status": "OK",
@@ -953,8 +953,8 @@
             "total_tokens": 0
           }
         ],
-        "target_date": "2026-12-30",
-        "total_tokens": 2706
+        "target_date": "2026-12-31",
+        "total_tokens": 2774
       },
       "paper-sky": {
         "contour": "paper-sky",
@@ -1162,23 +1162,23 @@
       },
       "soklv": {
         "contour": "soklv",
-        "duration_ms": 5996,
+        "duration_ms": 5099,
         "error_24h": 0,
-        "finished_at": "2026-12-31T00:46:47Z",
+        "finished_at": "2026-12-31T01:46:35Z",
         "llm_calls": 0,
         "model_used": "rebuild-only",
         "note": "thread=soklv:2026-12-30:ch121",
         "ok_24h": 10,
         "output_tokens": 0,
         "prompt_tokens": 0,
-        "run_id": "soklv-20261231T004641Z-5b09bd",
+        "run_id": "soklv-20261231T014630Z-46223e",
         "skip_24h": 0,
-        "started_at": "2026-12-31T00:46:41Z",
+        "started_at": "2026-12-31T01:46:30Z",
         "status": "OK",
         "steps": [
           {
             "detail": "online=github.com:443 proxy_fb=False",
-            "duration_ms": 43,
+            "duration_ms": 41,
             "model_used": "",
             "seq": 1,
             "status": "OK",
@@ -1187,7 +1187,7 @@
           },
           {
             "detail": "be850=ch121",
-            "duration_ms": 2091,
+            "duration_ms": 2056,
             "model_used": "",
             "seq": 2,
             "status": "OK",
@@ -1205,7 +1205,7 @@
           },
           {
             "detail": "0 issues",
-            "duration_ms": 52,
+            "duration_ms": 50,
             "model_used": "",
             "seq": 4,
             "status": "OK",
@@ -1214,7 +1214,7 @@
           },
           {
             "detail": "files=25",
-            "duration_ms": 85,
+            "duration_ms": 79,
             "model_used": "",
             "seq": 5,
             "status": "OK",
@@ -1223,7 +1223,7 @@
           },
           {
             "detail": "committed=True pushed=True files=18",
-            "duration_ms": 3670,
+            "duration_ms": 2818,
             "model_used": "",
             "seq": 6,
             "status": "OK",
@@ -1469,10 +1469,10 @@
       }
     },
     "llm_calls_24h": 29,
-    "tokens_24h": 104296
+    "tokens_24h": 104364
   },
   "reconcile": {
-    "checked_at_utc": "2026-12-31T01:46:32Z",
+    "checked_at_utc": "2026-12-31T02:46:41Z",
     "mismatches": [],
     "ok": true,
     "per_site": {
@@ -1508,10 +1508,10 @@
       },
       "neural": {
         "git_ahead": 0,
-        "index_count": 22,
+        "index_count": 23,
         "ok": true,
         "rss_count": 20,
-        "snapshot_items": 22
+        "snapshot_items": 23
       },
       "papersky": {
         "git_ahead": 0,
@@ -1724,16 +1724,16 @@
       "url": "https://lv.sok.lv/"
     },
     "neural": {
-      "date": "2026-12-30",
-      "db_episodes_deployed": 22,
-      "detail": "22 AI briefings (2026-12-30)",
-      "excerpt": "YiMu v1 introduces real-time audiovisual avatar generation with synchronized speech and video controlled by text instructions.",
-      "index_count": 22,
-      "items_live": 22,
+      "date": "2026-12-31",
+      "db_episodes_deployed": 23,
+      "detail": "23 AI briefings (2026-12-31)",
+      "excerpt": "DesignX introduces a recommendation-based visual design agent that decomposes static raster images into editable raster, vector, and text layers.",
+      "index_count": 23,
+      "items_live": 23,
       "label": "Neural",
-      "latest_published_utc": "2026-12-30T03:00:00Z",
-      "latest_url": "https://neural.sok.lv/episodes/2026-12-30/",
-      "title": "YiMu: Real-Time Audiovisual Avatar Generation with Versatile Control",
+      "latest_published_utc": "2026-12-31T03:00:00Z",
+      "latest_url": "https://neural.sok.lv/episodes/2026-12-31/",
+      "title": "DesignX: Decomposing Flat Raster Images into Fully Editable Design Elements",
       "url": "https://neural.sok.lv/"
     },
     "papersky": {
@@ -1772,7 +1772,7 @@
       "excerpt": "Single JSON snapshot hub across 1 hub (www) + 9 canonical subdomains = 10 sites.",
       "items_live": 24,
       "label": "sok.lv Hub",
-      "latest_published_utc": "2026-12-31T01:46:30Z",
+      "latest_published_utc": "2026-12-31T02:46:39Z",
       "latest_url": "https://www.sok.lv/",
       "title": "sok.lv — Open Knowledge Network Hub",
       "url": "https://www.sok.lv/"
@@ -1808,12 +1808,12 @@
     }
   },
   "snapshot_date": "2026-12-31",
-  "snapshot_utc": "2026-12-31T01:46:32Z",
+  "snapshot_utc": "2026-12-31T02:46:41Z",
   "target_date": "2026-12-30",
   "telemetry_llm_tokens": 0,
   "topology": "1 hub (www) + 9 canonical subdomains = 10 sites",
-  "total_engine_deploys": 217,
-  "total_published_items": 608,
+  "total_engine_deploys": 218,
+  "total_published_items": 609,
   "trade": {
     "btc_price": 49959.5,
     "cash_usd": 1000.0,
