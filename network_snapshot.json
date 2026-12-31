@@ -61,13 +61,13 @@
         "aio_state": "ACTIVE",
         "contour": "vita",
         "fresh": true,
-        "is": "OK · 30 notes (25 engine)",
+        "is": "OK · 31 notes (26 engine)",
         "kind": "domain",
-        "today": "2026-12-30",
+        "today": "2026-12-31",
         "tomorrow": "Weekly NIH ODS / EFSA micronutrient brief",
-        "was": "prior=OK (2026-12-29)",
+        "was": "prior=OK (2026-12-30)",
         "will_be": "Weekly NIH ODS / EFSA micronutrient brief",
-        "yesterday": "2026-12-29"
+        "yesterday": "2026-12-30"
       },
       {
         "aio_state": "ACTIVE",
@@ -137,7 +137,7 @@
         "kind": "domain",
         "today": "2026-12-30",
         "tomorrow": "Daily 10-domain hub & /live/ digest",
-        "was": "prior=OK (2026-12-30)",
+        "was": "prior=OK (2026-12-31)",
         "will_be": "Daily 10-domain hub & /live/ digest",
         "yesterday": "2026-12-29"
       },
@@ -330,7 +330,7 @@
     "lab_decisive_target": 12,
     "lab_hit": 527,
     "lab_miss": 180,
-    "lab_next_window_summary": "4H in 2.8h (1 slot)",
+    "lab_next_window_summary": "4H in 1.8h (1 slot)",
     "lab_noise": 370,
     "lab_pending": 276,
     "lab_status": "ADJUSTED",
@@ -1162,23 +1162,23 @@
       },
       "soklv": {
         "contour": "soklv",
-        "duration_ms": 5482,
+        "duration_ms": 5996,
         "error_24h": 0,
-        "finished_at": "2026-12-30T18:28:10Z",
+        "finished_at": "2026-12-31T00:46:47Z",
         "llm_calls": 0,
         "model_used": "rebuild-only",
         "note": "thread=soklv:2026-12-30:ch121",
-        "ok_24h": 9,
+        "ok_24h": 10,
         "output_tokens": 0,
         "prompt_tokens": 0,
-        "run_id": "soklv-20261230T182804Z-47dd0a",
+        "run_id": "soklv-20261231T004641Z-5b09bd",
         "skip_24h": 0,
-        "started_at": "2026-12-30T18:28:04Z",
+        "started_at": "2026-12-31T00:46:41Z",
         "status": "OK",
         "steps": [
           {
             "detail": "online=github.com:443 proxy_fb=False",
-            "duration_ms": 41,
+            "duration_ms": 43,
             "model_used": "",
             "seq": 1,
             "status": "OK",
@@ -1187,7 +1187,7 @@
           },
           {
             "detail": "be850=ch121",
-            "duration_ms": 2240,
+            "duration_ms": 2091,
             "model_used": "",
             "seq": 2,
             "status": "OK",
@@ -1205,7 +1205,7 @@
           },
           {
             "detail": "0 issues",
-            "duration_ms": 51,
+            "duration_ms": 52,
             "model_used": "",
             "seq": 4,
             "status": "OK",
@@ -1214,7 +1214,7 @@
           },
           {
             "detail": "files=25",
-            "duration_ms": 78,
+            "duration_ms": 85,
             "model_used": "",
             "seq": 5,
             "status": "OK",
@@ -1223,7 +1223,7 @@
           },
           {
             "detail": "committed=True pushed=True files=18",
-            "duration_ms": 3016,
+            "duration_ms": 3670,
             "model_used": "",
             "seq": 6,
             "status": "OK",
@@ -1310,18 +1310,18 @@
       },
       "vita": {
         "contour": "vita",
-        "duration_ms": 20195,
+        "duration_ms": 11510,
         "error_24h": 0,
-        "finished_at": "2026-12-30T01:46:38Z",
-        "llm_calls": 3,
+        "finished_at": "2026-12-31T01:46:29Z",
+        "llm_calls": 1,
         "model_used": "gemini-3.5-flash-lite",
-        "note": "thread=vitamin:omega-3",
+        "note": "thread=mineral:manganese",
         "ok_24h": 1,
-        "output_tokens": 4458,
-        "prompt_tokens": 5414,
-        "run_id": "vita-20261230T014618Z-5b8f75",
+        "output_tokens": 1502,
+        "prompt_tokens": 1748,
+        "run_id": "vita-20261231T014618Z-2645b5",
         "skip_24h": 0,
-        "started_at": "2026-12-30T01:46:18Z",
+        "started_at": "2026-12-31T01:46:18Z",
         "status": "OK",
         "steps": [
           {
@@ -1334,8 +1334,8 @@
             "total_tokens": 0
           },
           {
-            "detail": "topic=omega-3",
-            "duration_ms": 1123,
+            "detail": "topic=manganese",
+            "duration_ms": 3309,
             "model_used": "",
             "seq": 2,
             "status": "OK",
@@ -1344,16 +1344,16 @@
           },
           {
             "detail": "",
-            "duration_ms": 14621,
+            "duration_ms": 4588,
             "model_used": "gemini-3.5-flash-lite",
             "seq": 3,
             "status": "OK",
             "step_name": "llm_generate",
-            "total_tokens": 9872
+            "total_tokens": 3250
           },
           {
             "detail": "0 issues",
-            "duration_ms": 76,
+            "duration_ms": 56,
             "model_used": "",
             "seq": 4,
             "status": "OK",
@@ -1362,7 +1362,7 @@
           },
           {
             "detail": "files=11",
-            "duration_ms": 523,
+            "duration_ms": 539,
             "model_used": "",
             "seq": 5,
             "status": "OK",
@@ -1371,7 +1371,7 @@
           },
           {
             "detail": "committed=True pushed=True files=11",
-            "duration_ms": 3769,
+            "duration_ms": 2933,
             "model_used": "",
             "seq": 6,
             "status": "OK",
@@ -1379,8 +1379,8 @@
             "total_tokens": 0
           }
         ],
-        "target_date": "2026-12-30",
-        "total_tokens": 9872
+        "target_date": "2026-12-31",
+        "total_tokens": 3250
       },
       "weekly-optimizer": {
         "contour": "weekly-optimizer",
@@ -1468,11 +1468,11 @@
         "total_tokens": 0
       }
     },
-    "llm_calls_24h": 31,
-    "tokens_24h": 110918
+    "llm_calls_24h": 29,
+    "tokens_24h": 104296
   },
   "reconcile": {
-    "checked_at_utc": "2026-12-31T00:46:43Z",
+    "checked_at_utc": "2026-12-31T01:46:32Z",
     "mismatches": [],
     "ok": true,
     "per_site": {
@@ -1536,10 +1536,10 @@
       },
       "vita": {
         "git_ahead": 0,
-        "index_count": 30,
+        "index_count": 31,
         "ok": true,
         "rss_count": 15,
-        "snapshot_items": 30
+        "snapshot_items": 31
       }
     },
     "sites_checked": 9,
@@ -1772,7 +1772,7 @@
       "excerpt": "Single JSON snapshot hub across 1 hub (www) + 9 canonical subdomains = 10 sites.",
       "items_live": 24,
       "label": "sok.lv Hub",
-      "latest_published_utc": "2026-12-31T00:46:41Z",
+      "latest_published_utc": "2026-12-31T01:46:30Z",
       "latest_url": "https://www.sok.lv/",
       "title": "sok.lv — Open Knowledge Network Hub",
       "url": "https://www.sok.lv/"
@@ -1793,27 +1793,27 @@
       "url": "https://story.sok.lv/"
     },
     "vita": {
-      "date": "2026-12-30",
-      "db_episodes_deployed": 25,
-      "detail": "30 notes (30 topics rotated)",
-      "excerpt": "Long before modern lipidomics mapped their exact molecular architecture, early physiologists noticed that certain flexible fat chains could not be manufactured by human cells from…",
-      "index_count": 30,
-      "items_live": 30,
+      "date": "2026-12-31",
+      "db_episodes_deployed": 26,
+      "detail": "31 notes (31 topics rotated)",
+      "excerpt": "Deep inside our cellular power plants, an indestructible metallic element quietly catches rogue sparks to protect our biological machinery from oxidative stress.",
+      "index_count": 31,
+      "items_live": 31,
       "label": "Vita",
-      "latest_published_utc": "2026-12-30T01:45:00Z",
+      "latest_published_utc": "2026-12-31T01:45:00Z",
       "latest_url": "https://vita.sok.lv/",
-      "title": "Omega-3 Fatty Acids — Molecular Architecture of Cell Membranes and Fluid Signaling",
-      "topics_tracked": 30,
+      "title": "Manganese — The Inorganic Metallurgist of Cellular Energy",
+      "topics_tracked": 31,
       "url": "https://vita.sok.lv/"
     }
   },
   "snapshot_date": "2026-12-31",
-  "snapshot_utc": "2026-12-31T00:46:43Z",
+  "snapshot_utc": "2026-12-31T01:46:32Z",
   "target_date": "2026-12-30",
   "telemetry_llm_tokens": 0,
   "topology": "1 hub (www) + 9 canonical subdomains = 10 sites",
-  "total_engine_deploys": 216,
-  "total_published_items": 607,
+  "total_engine_deploys": 217,
+  "total_published_items": 608,
   "trade": {
     "btc_price": 49959.5,
     "cash_usd": 1000.0,
