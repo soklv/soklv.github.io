@@ -1,6 +1,6 @@
 # sok.lv — Network Hub
 
-> Independent publishing network operated by KraSer Lab (Jūrmala, Latvia). Snapshot 2026-12-30T18:28:07Z.
+> Independent publishing network operated by KraSer Lab (Jūrmala, Latvia). Snapshot 2026-12-31T00:46:43Z.
 > 1 hub (www) + 9 canonical subdomains = 10 sites: eight topical subdomains across three Trust Zones (Languages, Science & ELI5, Daily Signals) plus Story (9th canonical subdomain, FSABC Chronicle).
 > Strict subdomain-only canon: horoscope & ephemeris live strictly on https://skychapter.sok.lv/; markets & simulated paper trading live strictly on https://papersky.sok.lv/.
 > Non-affiliation notice: sok.lv / KraSer Lab is independent and unaffiliated with SOK SIA / sokla.lv.
@@ -13,13 +13,13 @@
 - [Arcana](https://arcana.sok.lv/): 21 daily 3-card Tarot spreads — latest (2026-12-30): From Sharp Clarity to Radiant Truth: The Path of Accelerated Focus
 - [LV Story](https://lv.sok.lv/): Chapter 21 (A2) — living Latvian course anchored on BE850: Dzīves pamats, uzvedība un pārliecība — Foundation of Life, Behavior, and Belief (https://lv.sok.lv/chapters/chapter-21/)
 - [Story (Minimal Budget, Ten Sites)](https://story.sok.lv/): Chapter 19/24 (Act 4) — 9th canonical subdomain, FSABC chronicle & KDP spine: Monetization Without Wrecking Reader Trust or Canonical Pages (https://story.sok.lv/chapters/chapter-19/)
-- [Sky Chapter](https://skychapter.sok.lv/): 38 canonical daily computed-ephemeris horoscope chapters — latest (2026-12-31 (Kiribati UTC+14 edition)): Sky Chapter · The Architect's Audit
+- [Sky Chapter](https://skychapter.sok.lv/): 38 canonical daily computed-ephemeris horoscope chapters — latest (2026-12-31): Sky Chapter · The Architect's Audit
 - [Vita](https://vita.sok.lv/): 30 evidence-led micronutrient notes — latest (2026-12-30): Omega-3 Fatty Acids — Molecular Architecture of Cell Membranes and Fluid Signaling
-- [Paper Sky](https://papersky.sok.lv/): 33 canonical market chapters & simulated paper-trading journal — latest (2026-12-30, 00:05 UTC): Chapter 33: Central Bank Statements Meet Extreme Fear While Paper Book Defends Cash (equity $1000.00)
+- [Paper Sky](https://papersky.sok.lv/): 34 canonical market chapters & simulated paper-trading journal — latest (2026-12-31, 00:05 UTC): Chapter 34: Extreme Fear Meets 4H Recovery While Macro Yields Press DXY (equity $1000.00)
 
 ## Hub Pages
 
-- [Home](https://www.sok.lv/): Open Knowledge Network Hub (606 items across 1 hub + 9 canonical subdomains)
+- [Home](https://www.sok.lv/): Open Knowledge Network Hub (607 items across 1 hub + 9 canonical subdomains)
 - [Live Network Telemetry ($0.00 infra)](https://www.sok.lv/live/)
 - [Subdomain Directory & Archives](https://www.sok.lv/archive/)
 - [RSS Feeds Directory (all 10 sites)](https://www.sok.lv/feeds/)
