@@ -25,11 +25,11 @@
         "aio_state": "ACTIVE",
         "contour": "be850",
         "fresh": true,
-        "is": "ERROR · 122/850 tracked (17 engine)",
+        "is": "SKIP · 122/850 tracked (17 engine)",
         "kind": "domain",
         "today": "2026-12-31",
         "tomorrow": "Next 850-word chapter + Vol.II Short",
-        "was": "prior=SKIP (2026-12-31)",
+        "was": "prior=ERROR (2026-12-31)",
         "will_be": "Next 850-word chapter + Vol.II Short",
         "yesterday": "2026-12-30"
       },
@@ -61,13 +61,13 @@
         "aio_state": "ACTIVE",
         "contour": "vita",
         "fresh": true,
-        "is": "OK · 31 notes (26 engine)",
+        "is": "OK · 32 notes (27 engine)",
         "kind": "domain",
-        "today": "2026-12-31",
+        "today": "2027-01-01",
         "tomorrow": "Weekly NIH ODS / EFSA micronutrient brief",
-        "was": "prior=OK (2026-12-30)",
+        "was": "prior=OK (2026-12-31)",
         "will_be": "Weekly NIH ODS / EFSA micronutrient brief",
-        "yesterday": "2026-12-30"
+        "yesterday": "2026-12-31"
       },
       {
         "aio_state": "ACTIVE",
@@ -330,7 +330,7 @@
     "lab_decisive_target": 12,
     "lab_hit": 573,
     "lab_miss": 204,
-    "lab_next_window_summary": "4H in 2.8h (1 slot)",
+    "lab_next_window_summary": "4H in 1.8h (1 slot)",
     "lab_noise": 408,
     "lab_pending": 276,
     "lab_status": "ADJUSTED",
@@ -678,23 +678,23 @@
       },
       "be850-legacy": {
         "contour": "be850-legacy",
-        "duration_ms": 339,
+        "duration_ms": 331,
         "error_24h": 0,
-        "finished_at": "2026-12-31T20:26:13Z",
+        "finished_at": "2027-01-01T01:26:14Z",
         "llm_calls": 0,
         "model_used": "0-tok deterministic",
         "note": "NOOP: all 82/82 legacy chapters aligned",
         "ok_24h": 0,
         "output_tokens": 0,
         "prompt_tokens": 0,
-        "run_id": "be850-legacy-20261231T202612Z-7a7ca0",
-        "skip_24h": 4,
-        "started_at": "2026-12-31T20:26:12Z",
+        "run_id": "be850-legacy-20270101T012613Z-c04824",
+        "skip_24h": 5,
+        "started_at": "2027-01-01T01:26:13Z",
         "status": "SKIP",
         "steps": [
           {
             "detail": "seeded=0, pending_batch=0, done=82/82",
-            "duration_ms": 286,
+            "duration_ms": 276,
             "model_used": "",
             "seq": 1,
             "status": "OK",
@@ -702,7 +702,7 @@
             "total_tokens": 0
           }
         ],
-        "target_date": "2026-12-31",
+        "target_date": "2027-01-01",
         "total_tokens": 0
       },
       "boot-reconcile": {
@@ -1162,23 +1162,23 @@
       },
       "soklv": {
         "contour": "soklv",
-        "duration_ms": 9456,
+        "duration_ms": 5315,
         "error_24h": 0,
-        "finished_at": "2026-12-31T12:46:27Z",
-        "llm_calls": 1,
-        "model_used": "gemini-3.5-flash-lite",
+        "finished_at": "2027-01-01T00:46:36Z",
+        "llm_calls": 0,
+        "model_used": "rebuild-only",
         "note": "thread=soklv:2026-12-31:ch122",
         "ok_24h": 9,
-        "output_tokens": 1115,
-        "prompt_tokens": 1668,
-        "run_id": "soklv-20261231T124618Z-ddc6b6",
+        "output_tokens": 0,
+        "prompt_tokens": 0,
+        "run_id": "soklv-20270101T004631Z-5ff54c",
         "skip_24h": 0,
-        "started_at": "2026-12-31T12:46:18Z",
+        "started_at": "2027-01-01T00:46:31Z",
         "status": "OK",
         "steps": [
           {
-            "detail": "online=generativelanguage.googleapis.com:443 proxy_fb=False",
-            "duration_ms": 27,
+            "detail": "online=github.com:443 proxy_fb=False",
+            "duration_ms": 40,
             "model_used": "",
             "seq": 1,
             "status": "OK",
@@ -1187,7 +1187,7 @@
           },
           {
             "detail": "be850=ch122",
-            "duration_ms": 2049,
+            "duration_ms": 2061,
             "model_used": "",
             "seq": 2,
             "status": "OK",
@@ -1195,17 +1195,17 @@
             "total_tokens": 0
           },
           {
-            "detail": "",
-            "duration_ms": 4080,
-            "model_used": "gemini-3.5-flash-lite",
+            "detail": "reused 2026-12-31.md",
+            "duration_ms": 0,
+            "model_used": "rebuild-only",
             "seq": 3,
-            "status": "OK",
+            "status": "SKIP",
             "step_name": "llm_generate",
-            "total_tokens": 2783
+            "total_tokens": 0
           },
           {
             "detail": "0 issues",
-            "duration_ms": 47,
+            "duration_ms": 50,
             "model_used": "",
             "seq": 4,
             "status": "OK",
@@ -1214,7 +1214,7 @@
           },
           {
             "detail": "files=25",
-            "duration_ms": 81,
+            "duration_ms": 79,
             "model_used": "",
             "seq": 5,
             "status": "OK",
@@ -1223,7 +1223,7 @@
           },
           {
             "detail": "committed=True pushed=True files=18",
-            "duration_ms": 3123,
+            "duration_ms": 3030,
             "model_used": "",
             "seq": 6,
             "status": "OK",
@@ -1232,7 +1232,7 @@
           }
         ],
         "target_date": "2026-12-31",
-        "total_tokens": 2783
+        "total_tokens": 0
       },
       "story": {
         "contour": "story",
@@ -1310,23 +1310,23 @@
       },
       "vita": {
         "contour": "vita",
-        "duration_ms": 11510,
+        "duration_ms": 9888,
         "error_24h": 0,
-        "finished_at": "2026-12-31T01:46:29Z",
+        "finished_at": "2027-01-01T01:46:28Z",
         "llm_calls": 1,
         "model_used": "gemini-3.5-flash-lite",
-        "note": "thread=mineral:manganese",
+        "note": "thread=vitamin:pantothenic-acid",
         "ok_24h": 1,
-        "output_tokens": 1502,
-        "prompt_tokens": 1748,
-        "run_id": "vita-20261231T014618Z-2645b5",
+        "output_tokens": 1604,
+        "prompt_tokens": 1756,
+        "run_id": "vita-20270101T014618Z-17b333",
         "skip_24h": 0,
-        "started_at": "2026-12-31T01:46:18Z",
+        "started_at": "2027-01-01T01:46:18Z",
         "status": "OK",
         "steps": [
           {
             "detail": "online=generativelanguage.googleapis.com:443 proxy_fb=False",
-            "duration_ms": 33,
+            "duration_ms": 18,
             "model_used": "",
             "seq": 1,
             "status": "OK",
@@ -1334,8 +1334,8 @@
             "total_tokens": 0
           },
           {
-            "detail": "topic=manganese",
-            "duration_ms": 3309,
+            "detail": "topic=pantothenic-acid",
+            "duration_ms": 1586,
             "model_used": "",
             "seq": 2,
             "status": "OK",
@@ -1344,12 +1344,12 @@
           },
           {
             "detail": "",
-            "duration_ms": 4588,
+            "duration_ms": 4447,
             "model_used": "gemini-3.5-flash-lite",
             "seq": 3,
             "status": "OK",
             "step_name": "llm_generate",
-            "total_tokens": 3250
+            "total_tokens": 3360
           },
           {
             "detail": "0 issues",
@@ -1362,7 +1362,7 @@
           },
           {
             "detail": "files=11",
-            "duration_ms": 539,
+            "duration_ms": 508,
             "model_used": "",
             "seq": 5,
             "status": "OK",
@@ -1371,7 +1371,7 @@
           },
           {
             "detail": "committed=True pushed=True files=11",
-            "duration_ms": 2933,
+            "duration_ms": 3221,
             "model_used": "",
             "seq": 6,
             "status": "OK",
@@ -1379,8 +1379,8 @@
             "total_tokens": 0
           }
         ],
-        "target_date": "2026-12-31",
-        "total_tokens": 3250
+        "target_date": "2027-01-01",
+        "total_tokens": 3360
       },
       "weekly-optimizer": {
         "contour": "weekly-optimizer",
@@ -1469,10 +1469,10 @@
       }
     },
     "llm_calls_24h": 29,
-    "tokens_24h": 90826
+    "tokens_24h": 90936
   },
   "reconcile": {
-    "checked_at_utc": "2027-01-01T00:46:33Z",
+    "checked_at_utc": "2027-01-01T01:46:31Z",
     "mismatches": [],
     "ok": true,
     "per_site": {
@@ -1536,10 +1536,10 @@
       },
       "vita": {
         "git_ahead": 0,
-        "index_count": 31,
+        "index_count": 32,
         "ok": true,
         "rss_count": 15,
-        "snapshot_items": 31
+        "snapshot_items": 32
       }
     },
     "sites_checked": 9,
@@ -1772,7 +1772,7 @@
       "excerpt": "Single JSON snapshot hub across 1 hub (www) + 9 canonical subdomains = 10 sites.",
       "items_live": 25,
       "label": "sok.lv Hub",
-      "latest_published_utc": "2027-01-01T00:46:31Z",
+      "latest_published_utc": "2027-01-01T01:46:29Z",
       "latest_url": "https://www.sok.lv/",
       "title": "sok.lv — Open Knowledge Network Hub",
       "url": "https://www.sok.lv/"
@@ -1793,27 +1793,27 @@
       "url": "https://story.sok.lv/"
     },
     "vita": {
-      "date": "2026-12-31",
-      "db_episodes_deployed": 26,
-      "detail": "31 notes (31 topics rotated)",
-      "excerpt": "Deep inside our cellular power plants, an indestructible metallic element quietly catches rogue sparks to protect our biological machinery from oxidative stress.",
-      "index_count": 31,
-      "items_live": 31,
+      "date": "2027-01-01",
+      "db_episodes_deployed": 27,
+      "detail": "32 notes (32 topics rotated)",
+      "excerpt": "Derived from the Greek word pantos, meaning 'from everywhere,' vitamin B5 is quietly threaded through almost every metabolic turning point in living cells.",
+      "index_count": 32,
+      "items_live": 32,
       "label": "Vita",
-      "latest_published_utc": "2026-12-31T01:45:00Z",
+      "latest_published_utc": "2027-01-01T01:45:00Z",
       "latest_url": "https://vita.sok.lv/",
-      "title": "Manganese — The Inorganic Metallurgist of Cellular Energy",
-      "topics_tracked": 31,
+      "title": "Pantothenic Acid (Vitamin B5) — The Everywhere Catalyst for Cellular Energy",
+      "topics_tracked": 32,
       "url": "https://vita.sok.lv/"
     }
   },
   "snapshot_date": "2027-01-01",
-  "snapshot_utc": "2027-01-01T00:46:33Z",
+  "snapshot_utc": "2027-01-01T01:46:30Z",
   "target_date": "2026-12-31",
   "telemetry_llm_tokens": 0,
   "topology": "1 hub (www) + 9 canonical subdomains = 10 sites",
-  "total_engine_deploys": 225,
-  "total_published_items": 616,
+  "total_engine_deploys": 226,
+  "total_published_items": 617,
   "trade": {
     "btc_price": 49378.7,
     "cash_usd": 1000.0,

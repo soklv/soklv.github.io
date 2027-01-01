@@ -1,6 +1,6 @@
 # sok.lv — Network Hub
 
-> Independent publishing network operated by KraSer Lab (Jūrmala, Latvia). Snapshot 2027-01-01T00:46:33Z.
+> Independent publishing network operated by KraSer Lab (Jūrmala, Latvia). Snapshot 2027-01-01T01:46:30Z.
 > 1 hub (www) + 9 canonical subdomains = 10 sites: eight topical subdomains across three Trust Zones (Languages, Science & ELI5, Daily Signals) plus Story (9th canonical subdomain, FSABC Chronicle).
 > Strict subdomain-only canon: horoscope & ephemeris live strictly on https://skychapter.sok.lv/; markets & simulated paper trading live strictly on https://papersky.sok.lv/.
 > Non-affiliation notice: sok.lv / KraSer Lab is independent and unaffiliated with SOK SIA / sokla.lv.
@@ -14,12 +14,12 @@
 - [LV Story](https://lv.sok.lv/): Chapter 22 (A2) — living Latvian course anchored on BE850: Neliels kumoss, stiprs vējš un miskaste no misiņa — A Small Bite, a Strong Wind, and a Trash Can Made of Brass (https://lv.sok.lv/chapters/chapter-22/)
 - [Story (Minimal Budget, Ten Sites)](https://story.sok.lv/): Chapter 20/24 (Act 4) — 9th canonical subdomain, FSABC chronicle & KDP spine: Being Legible to Search Engines and LLMs Alike (https://story.sok.lv/chapters/chapter-20/)
 - [Sky Chapter](https://skychapter.sok.lv/): 39 canonical daily computed-ephemeris horoscope chapters — latest (2027-01-01): Sky Chapter · The Clearing of the Ledger
-- [Vita](https://vita.sok.lv/): 31 evidence-led micronutrient notes — latest (2026-12-31): Manganese — The Inorganic Metallurgist of Cellular Energy
+- [Vita](https://vita.sok.lv/): 32 evidence-led micronutrient notes — latest (2027-01-01): Pantothenic Acid (Vitamin B5) — The Everywhere Catalyst for Cellular Energy
 - [Paper Sky](https://papersky.sok.lv/): 35 canonical market chapters & simulated paper-trading journal — latest (2027-01-01, 00:05 UTC): Chapter 35: Extreme Fear Anchors the Book While Central Bank Minutes Set a Cautious Tone (equity $1000.00)
 
 ## Hub Pages
 
-- [Home](https://www.sok.lv/): Open Knowledge Network Hub (616 items across 1 hub + 9 canonical subdomains)
+- [Home](https://www.sok.lv/): Open Knowledge Network Hub (617 items across 1 hub + 9 canonical subdomains)
 - [Live Network Telemetry ($0.00 infra)](https://www.sok.lv/live/)
 - [Subdomain Directory & Archives](https://www.sok.lv/archive/)
 - [RSS Feeds Directory (all 10 sites)](https://www.sok.lv/feeds/)
