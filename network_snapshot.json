@@ -34,9 +34,9 @@
         "yesterday": "2026-12-31"
       },
       {
-        "aio_state": "ACTIVE",
+        "aio_state": "STALE",
         "contour": "eli5",
-        "fresh": true,
+        "fresh": false,
         "is": "SKIP · 17 deployed, 32 queued",
         "kind": "domain",
         "today": "2026-12-30",
@@ -137,7 +137,7 @@
         "kind": "domain",
         "today": "2026-12-31",
         "tomorrow": "Daily 10-domain hub & /live/ digest",
-        "was": "prior=OK (2026-12-31)",
+        "was": "prior=OK (2027-01-01)",
         "will_be": "Daily 10-domain hub & /live/ digest",
         "yesterday": "2026-12-30"
       },
@@ -154,7 +154,7 @@
         "yesterday": "2027-01-01T0805"
       }
     ],
-    "domains_fresh": 10,
+    "domains_fresh": 9,
     "domains_total": 10,
     "self_control": {
       "ema_consistency": {
@@ -263,12 +263,14 @@
         "status": "OK"
       },
       "status": "OK",
-      "target_date": "2026-12-31",
+      "target_date": "2027-01-01",
       "warnings": [],
       "warnings_count": 0
     },
-    "stale_domains": [],
-    "target_date": "2026-12-31"
+    "stale_domains": [
+      "eli5"
+    ],
+    "target_date": "2027-01-01"
   },
   "api_cost_usd": 0.0,
   "guardrails": {
@@ -302,7 +304,7 @@
       "youtube_note": "YouTube Data API v3 403 quotaExceeded is expected on unbilled project quota; keyless yt-dlp fallback is active.",
       "youtube_sync_fallback": "EXPECTED_YTDLP_FALLBACK"
     },
-    "domains_fresh": 10,
+    "domains_fresh": 9,
     "domains_total": 10,
     "failed_sok_units": 0,
     "horizon_scores": {
@@ -330,7 +332,7 @@
     "lab_decisive_target": 12,
     "lab_hit": 605,
     "lab_miss": 207,
-    "lab_next_window_summary": "4H in 3.5h (1 slot)",
+    "lab_next_window_summary": "4H in 2.8h (1 slot)",
     "lab_noise": 427,
     "lab_pending": 276,
     "lab_status": "ADJUSTED",
@@ -441,11 +443,13 @@
         "status": "OK"
       },
       "status": "OK",
-      "target_date": "2026-12-31",
+      "target_date": "2027-01-01",
       "warnings": [],
       "warnings_count": 0
     },
-    "stale_domains": [],
+    "stale_domains": [
+      "eli5"
+    ],
     "timers_active": 18,
     "timers_expected": 18
   },
@@ -460,7 +464,7 @@
         "llm_calls": 0,
         "model_used": "",
         "note": "mirror=9d1484436c75",
-        "ok_24h": 4,
+        "ok_24h": 2,
         "output_tokens": 0,
         "prompt_tokens": 0,
         "run_id": "analytics-sync-20270101T083408Z-41ec21",
@@ -563,7 +567,7 @@
         "llm_calls": 0,
         "model_used": "",
         "note": "archive=sok-db-2026-12-31.tar.zst drive=uploaded_updated",
-        "ok_24h": 3,
+        "ok_24h": 1,
         "output_tokens": 0,
         "prompt_tokens": 0,
         "run_id": "backup-daily-20261231T130618Z-7f71a8",
@@ -1180,18 +1184,18 @@
       },
       "soklv": {
         "contour": "soklv",
-        "duration_ms": 5060,
+        "duration_ms": 4949,
         "error_24h": 0,
-        "finished_at": "2027-01-01T10:01:40Z",
+        "finished_at": "2027-01-01T12:05:32Z",
         "llm_calls": 0,
         "model_used": "rebuild-only",
-        "note": "thread=soklv:2026-12-31:ch122",
+        "note": "thread=soklv:2026-12-31:ch123",
         "ok_24h": 8,
         "output_tokens": 0,
         "prompt_tokens": 0,
-        "run_id": "soklv-20270101T100135Z-7fd6fe",
+        "run_id": "soklv-20270101T120527Z-55e7d6",
         "skip_24h": 0,
-        "started_at": "2027-01-01T10:01:35Z",
+        "started_at": "2027-01-01T12:05:27Z",
         "status": "OK",
         "steps": [
           {
@@ -1204,8 +1208,8 @@
             "total_tokens": 0
           },
           {
-            "detail": "be850=ch122",
-            "duration_ms": 2082,
+            "detail": "be850=ch123",
+            "duration_ms": 2017,
             "model_used": "",
             "seq": 2,
             "status": "OK",
@@ -1241,7 +1245,7 @@
           },
           {
             "detail": "committed=True pushed=True files=18",
-            "duration_ms": 2757,
+            "duration_ms": 2710,
             "model_used": "",
             "seq": 6,
             "status": "OK",
@@ -1486,11 +1490,11 @@
         "total_tokens": 0
       }
     },
-    "llm_calls_24h": 27,
-    "tokens_24h": 97091
+    "llm_calls_24h": 26,
+    "tokens_24h": 94308
   },
   "reconcile": {
-    "checked_at_utc": "2027-01-01T12:05:29Z",
+    "checked_at_utc": "2027-01-01T12:46:21Z",
     "mismatches": [],
     "ok": true,
     "per_site": {
@@ -1672,7 +1676,7 @@
       "status": "OK"
     },
     "status": "OK",
-    "target_date": "2026-12-31",
+    "target_date": "2027-01-01",
     "warnings": [],
     "warnings_count": 0
   },
@@ -1786,11 +1790,11 @@
       "date": "2027-01-01",
       "db_editions": 25,
       "db_episodes_deployed": 25,
-      "detail": "25 hub editions (1 hub + 9 canonical subdomains)",
+      "detail": "26 hub editions (1 hub + 9 canonical subdomains)",
       "excerpt": "Single JSON snapshot hub across 1 hub (www) + 9 canonical subdomains = 10 sites.",
-      "items_live": 25,
+      "items_live": 26,
       "label": "sok.lv Hub",
-      "latest_published_utc": "2027-01-01T12:05:28Z",
+      "latest_published_utc": "2027-01-01T12:46:19Z",
       "latest_url": "https://www.sok.lv/",
       "title": "sok.lv — Open Knowledge Network Hub",
       "url": "https://www.sok.lv/"
@@ -1826,12 +1830,12 @@
     }
   },
   "snapshot_date": "2027-01-01",
-  "snapshot_utc": "2027-01-01T12:05:29Z",
-  "target_date": "2026-12-31",
+  "snapshot_utc": "2027-01-01T12:46:21Z",
+  "target_date": "2027-01-01",
   "telemetry_llm_tokens": 0,
   "topology": "1 hub (www) + 9 canonical subdomains = 10 sites",
   "total_engine_deploys": 232,
-  "total_published_items": 623,
+  "total_published_items": 624,
   "trade": {
     "btc_price": 49480.1,
     "cash_usd": 1000.0,
