@@ -25,11 +25,11 @@
         "aio_state": "ACTIVE",
         "contour": "be850",
         "fresh": true,
-        "is": "SKIP · 122/850 tracked (17 engine)",
+        "is": "ERROR · 122/850 tracked (17 engine)",
         "kind": "domain",
         "today": "2026-12-31",
         "tomorrow": "Next 850-word chapter + Vol.II Short",
-        "was": "prior=ERROR (2026-12-31)",
+        "was": "prior=SKIP (2027-01-01)",
         "will_be": "Next 850-word chapter + Vol.II Short",
         "yesterday": "2026-12-30"
       },
@@ -85,13 +85,13 @@
         "aio_state": "ACTIVE",
         "contour": "neural",
         "fresh": true,
-        "is": "OK · 23 deployed",
+        "is": "OK · 24 deployed",
         "kind": "domain",
-        "today": "2026-12-31",
+        "today": "2027-01-01",
         "tomorrow": "Daily HF/arXiv Profi-ELI5 briefing",
-        "was": "prior=OK (2026-12-30)",
+        "was": "prior=OK (2026-12-31)",
         "will_be": "Daily HF/arXiv Profi-ELI5 briefing",
-        "yesterday": "2026-12-30"
+        "yesterday": "2026-12-31"
       },
       {
         "aio_state": "ACTIVE",
@@ -330,7 +330,7 @@
     "lab_decisive_target": 12,
     "lab_hit": 573,
     "lab_miss": 204,
-    "lab_next_window_summary": "4H in 1.8h (1 slot)",
+    "lab_next_window_summary": "4H in 0.8h (1 slot)",
     "lab_noise": 408,
     "lab_pending": 276,
     "lab_status": "ADJUSTED",
@@ -622,23 +622,23 @@
       },
       "be850": {
         "contour": "be850",
-        "duration_ms": 72716,
-        "error_24h": 5,
-        "finished_at": "2026-12-31T21:05:57Z",
+        "duration_ms": 68718,
+        "error_24h": 6,
+        "finished_at": "2027-01-01T02:05:54Z",
         "llm_calls": 3,
         "model_used": "gemini-3.5-flash-lite",
-        "note": "Validation gate failed before staging/deploy (no files or staged DB rows written): SPIRAL OOV words beyond #123 (11 occurrences): spot, stone, iron, time, power, motion, wet, storm, man",
+        "note": "Validation gate failed before staging/deploy (no files or staged DB rows written): SPIRAL OOV words beyond #123 (12 occurrences): place, great, weight, long, time, strength, liquid, rain, person",
         "ok_24h": 1,
-        "output_tokens": 1869,
-        "prompt_tokens": 7812,
-        "run_id": "be850-20261231T210444Z-bb4090",
+        "output_tokens": 1312,
+        "prompt_tokens": 6446,
+        "run_id": "be850-20270101T020446Z-f72f58",
         "skip_24h": 0,
-        "started_at": "2026-12-31T21:04:44Z",
+        "started_at": "2027-01-01T02:04:46Z",
         "status": "ERROR",
         "steps": [
           {
             "detail": "online=generativelanguage.googleapis.com:443 proxy_fb=False",
-            "duration_ms": 40,
+            "duration_ms": 23,
             "model_used": "",
             "seq": 1,
             "status": "OK",
@@ -647,7 +647,7 @@
           },
           {
             "detail": "ch=123:base",
-            "duration_ms": 233,
+            "duration_ms": 231,
             "model_used": "",
             "seq": 2,
             "status": "OK",
@@ -656,15 +656,15 @@
           },
           {
             "detail": "",
-            "duration_ms": 72370,
+            "duration_ms": 68367,
             "model_used": "gemini-3.5-flash-lite",
             "seq": 3,
             "status": "OK",
             "step_name": "llm_generate",
-            "total_tokens": 9681
+            "total_tokens": 7758
           },
           {
-            "detail": "SPIRAL OOV words beyond #123 (11 occurrences): spot, stone, iron, time, power, motion, wet, storm, man",
+            "detail": "SPIRAL OOV words beyond #123 (12 occurrences): place, great, weight, long, time, strength, liquid, rain, person",
             "duration_ms": 1,
             "model_used": "",
             "seq": 4,
@@ -673,8 +673,8 @@
             "total_tokens": 0
           }
         ],
-        "target_date": "2026-12-31",
-        "total_tokens": 9681
+        "target_date": "2027-01-01",
+        "total_tokens": 7758
       },
       "be850-legacy": {
         "contour": "be850-legacy",
@@ -884,23 +884,23 @@
       },
       "neural": {
         "contour": "neural",
-        "duration_ms": 20504,
+        "duration_ms": 18660,
         "error_24h": 0,
-        "finished_at": "2026-12-31T02:46:39Z",
+        "finished_at": "2027-01-01T02:46:23Z",
         "llm_calls": 1,
         "model_used": "gemini-3.5-flash-lite",
-        "note": "thread=neural:hf:2612.43775",
+        "note": "thread=neural:hf:2612.41457",
         "ok_24h": 1,
-        "output_tokens": 1117,
-        "prompt_tokens": 1657,
-        "run_id": "neural-20261231T024618Z-f0119d",
+        "output_tokens": 1138,
+        "prompt_tokens": 1807,
+        "run_id": "neural-20270101T024605Z-edbf83",
         "skip_24h": 0,
-        "started_at": "2026-12-31T02:46:18Z",
+        "started_at": "2027-01-01T02:46:05Z",
         "status": "OK",
         "steps": [
           {
             "detail": "online=generativelanguage.googleapis.com:443 proxy_fb=False",
-            "duration_ms": 18,
+            "duration_ms": 29,
             "model_used": "",
             "seq": 1,
             "status": "OK",
@@ -908,8 +908,8 @@
             "total_tokens": 0
           },
           {
-            "detail": "topic=hf:2612.43775",
-            "duration_ms": 949,
+            "detail": "topic=hf:2612.41457",
+            "duration_ms": 935,
             "model_used": "",
             "seq": 2,
             "status": "OK",
@@ -918,16 +918,16 @@
           },
           {
             "detail": "",
-            "duration_ms": 5851,
+            "duration_ms": 3294,
             "model_used": "gemini-3.5-flash-lite",
             "seq": 3,
             "status": "OK",
             "step_name": "llm_generate",
-            "total_tokens": 2774
+            "total_tokens": 2945
           },
           {
             "detail": "0 issues",
-            "duration_ms": 215,
+            "duration_ms": 222,
             "model_used": "",
             "seq": 4,
             "status": "OK",
@@ -935,8 +935,8 @@
             "total_tokens": 0
           },
           {
-            "detail": "files=63",
-            "duration_ms": 5253,
+            "detail": "files=65",
+            "duration_ms": 5542,
             "model_used": "",
             "seq": 5,
             "status": "OK",
@@ -944,8 +944,8 @@
             "total_tokens": 0
           },
           {
-            "detail": "committed=True pushed=True files=61",
-            "duration_ms": 8109,
+            "detail": "committed=True pushed=True files=63",
+            "duration_ms": 8578,
             "model_used": "",
             "seq": 6,
             "status": "OK",
@@ -953,8 +953,8 @@
             "total_tokens": 0
           }
         ],
-        "target_date": "2026-12-31",
-        "total_tokens": 2774
+        "target_date": "2027-01-01",
+        "total_tokens": 2945
       },
       "paper-sky": {
         "contour": "paper-sky",
@@ -1162,23 +1162,23 @@
       },
       "soklv": {
         "contour": "soklv",
-        "duration_ms": 5315,
+        "duration_ms": 5186,
         "error_24h": 0,
-        "finished_at": "2027-01-01T00:46:36Z",
+        "finished_at": "2027-01-01T01:46:34Z",
         "llm_calls": 0,
         "model_used": "rebuild-only",
         "note": "thread=soklv:2026-12-31:ch122",
         "ok_24h": 9,
         "output_tokens": 0,
         "prompt_tokens": 0,
-        "run_id": "soklv-20270101T004631Z-5ff54c",
+        "run_id": "soklv-20270101T014628Z-985717",
         "skip_24h": 0,
-        "started_at": "2027-01-01T00:46:31Z",
+        "started_at": "2027-01-01T01:46:28Z",
         "status": "OK",
         "steps": [
           {
             "detail": "online=github.com:443 proxy_fb=False",
-            "duration_ms": 40,
+            "duration_ms": 41,
             "model_used": "",
             "seq": 1,
             "status": "OK",
@@ -1187,7 +1187,7 @@
           },
           {
             "detail": "be850=ch122",
-            "duration_ms": 2061,
+            "duration_ms": 2101,
             "model_used": "",
             "seq": 2,
             "status": "OK",
@@ -1205,7 +1205,7 @@
           },
           {
             "detail": "0 issues",
-            "duration_ms": 50,
+            "duration_ms": 52,
             "model_used": "",
             "seq": 4,
             "status": "OK",
@@ -1214,7 +1214,7 @@
           },
           {
             "detail": "files=25",
-            "duration_ms": 79,
+            "duration_ms": 84,
             "model_used": "",
             "seq": 5,
             "status": "OK",
@@ -1223,7 +1223,7 @@
           },
           {
             "detail": "committed=True pushed=True files=18",
-            "duration_ms": 3030,
+            "duration_ms": 2858,
             "model_used": "",
             "seq": 6,
             "status": "OK",
@@ -1468,11 +1468,11 @@
         "total_tokens": 0
       }
     },
-    "llm_calls_24h": 29,
-    "tokens_24h": 90936
+    "llm_calls_24h": 32,
+    "tokens_24h": 98865
   },
   "reconcile": {
-    "checked_at_utc": "2027-01-01T01:46:31Z",
+    "checked_at_utc": "2027-01-01T02:46:26Z",
     "mismatches": [],
     "ok": true,
     "per_site": {
@@ -1508,10 +1508,10 @@
       },
       "neural": {
         "git_ahead": 0,
-        "index_count": 23,
+        "index_count": 24,
         "ok": true,
         "rss_count": 20,
-        "snapshot_items": 23
+        "snapshot_items": 24
       },
       "papersky": {
         "git_ahead": 0,
@@ -1724,16 +1724,16 @@
       "url": "https://lv.sok.lv/"
     },
     "neural": {
-      "date": "2026-12-31",
-      "db_episodes_deployed": 23,
-      "detail": "23 AI briefings (2026-12-31)",
-      "excerpt": "DesignX introduces a recommendation-based visual design agent that decomposes static raster images into editable raster, vector, and text layers.",
-      "index_count": 23,
-      "items_live": 23,
+      "date": "2027-01-01",
+      "db_episodes_deployed": 24,
+      "detail": "24 AI briefings (2027-01-01)",
+      "excerpt": "A comprehensive survey analyzes when explicit scene graphs are truly needed for multimodal foundation models and embodied reasoning.",
+      "index_count": 24,
+      "items_live": 24,
       "label": "Neural",
-      "latest_published_utc": "2026-12-31T03:00:00Z",
-      "latest_url": "https://neural.sok.lv/episodes/2026-12-31/",
-      "title": "DesignX: Decomposing Flat Raster Images into Fully Editable Design Elements",
+      "latest_published_utc": "2027-01-01T03:00:00Z",
+      "latest_url": "https://neural.sok.lv/episodes/2027-01-01/",
+      "title": "Rethinking Scene Graphs in the Foundation Model Era",
       "url": "https://neural.sok.lv/"
     },
     "papersky": {
@@ -1772,7 +1772,7 @@
       "excerpt": "Single JSON snapshot hub across 1 hub (www) + 9 canonical subdomains = 10 sites.",
       "items_live": 25,
       "label": "sok.lv Hub",
-      "latest_published_utc": "2027-01-01T01:46:29Z",
+      "latest_published_utc": "2027-01-01T02:46:24Z",
       "latest_url": "https://www.sok.lv/",
       "title": "sok.lv — Open Knowledge Network Hub",
       "url": "https://www.sok.lv/"
@@ -1808,12 +1808,12 @@
     }
   },
   "snapshot_date": "2027-01-01",
-  "snapshot_utc": "2027-01-01T01:46:30Z",
+  "snapshot_utc": "2027-01-01T02:46:26Z",
   "target_date": "2026-12-31",
   "telemetry_llm_tokens": 0,
   "topology": "1 hub (www) + 9 canonical subdomains = 10 sites",
-  "total_engine_deploys": 226,
-  "total_published_items": 617,
+  "total_engine_deploys": 227,
+  "total_published_items": 618,
   "trade": {
     "btc_price": 49378.7,
     "cash_usd": 1000.0,
