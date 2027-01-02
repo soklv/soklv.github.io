@@ -25,11 +25,11 @@
         "aio_state": "ACTIVE",
         "contour": "be850",
         "fresh": true,
-        "is": "ERROR · 123/850 tracked (18 engine)",
+        "is": "SKIP · 123/850 tracked (18 engine)",
         "kind": "domain",
         "today": "2027-01-01",
         "tomorrow": "Next 850-word chapter + Vol.II Short",
-        "was": "prior=SKIP (2027-01-01)",
+        "was": "prior=ERROR (2027-01-01)",
         "will_be": "Next 850-word chapter + Vol.II Short",
         "yesterday": "2026-12-31"
       },
@@ -85,13 +85,13 @@
         "aio_state": "ACTIVE",
         "contour": "neural",
         "fresh": true,
-        "is": "OK · 24 deployed",
+        "is": "OK · 25 deployed",
         "kind": "domain",
-        "today": "2027-01-01",
+        "today": "2027-01-02",
         "tomorrow": "Daily HF/arXiv Profi-ELI5 briefing",
-        "was": "prior=OK (2026-12-31)",
+        "was": "prior=OK (2027-01-01)",
         "will_be": "Daily HF/arXiv Profi-ELI5 briefing",
-        "yesterday": "2026-12-31"
+        "yesterday": "2027-01-01"
       },
       {
         "aio_state": "ACTIVE",
@@ -137,7 +137,7 @@
         "kind": "domain",
         "today": "2027-01-01",
         "tomorrow": "Daily 10-domain hub & /live/ digest",
-        "was": "prior=OK (2027-01-01)",
+        "was": "prior=OK (2027-01-02)",
         "will_be": "Daily 10-domain hub & /live/ digest",
         "yesterday": "2026-12-31"
       },
@@ -330,7 +330,7 @@
     "lab_decisive_target": 12,
     "lab_hit": 642,
     "lab_miss": 210,
-    "lab_next_window_summary": "4H in 1.9h (1 slot)",
+    "lab_next_window_summary": "4H in 0.8h (1 slot)",
     "lab_noise": 441,
     "lab_pending": 276,
     "lab_status": "ADJUSTED",
@@ -623,7 +623,7 @@
       "be850": {
         "contour": "be850",
         "duration_ms": 6716,
-        "error_24h": 4,
+        "error_24h": 3,
         "finished_at": "2027-01-01T22:04:55Z",
         "llm_calls": 3,
         "model_used": "gemini-3.5-flash-lite",
@@ -678,23 +678,23 @@
       },
       "be850-legacy": {
         "contour": "be850-legacy",
-        "duration_ms": 347,
+        "duration_ms": 324,
         "error_24h": 0,
-        "finished_at": "2027-01-01T21:26:18Z",
+        "finished_at": "2027-01-02T02:26:19Z",
         "llm_calls": 0,
         "model_used": "0-tok deterministic",
         "note": "NOOP: all 82/82 legacy chapters aligned",
         "ok_24h": 0,
         "output_tokens": 0,
         "prompt_tokens": 0,
-        "run_id": "be850-legacy-20270101T212617Z-aa6d39",
-        "skip_24h": 4,
-        "started_at": "2027-01-01T21:26:17Z",
+        "run_id": "be850-legacy-20270102T022618Z-9e568c",
+        "skip_24h": 5,
+        "started_at": "2027-01-02T02:26:18Z",
         "status": "SKIP",
         "steps": [
           {
             "detail": "seeded=0, pending_batch=0, done=82/82",
-            "duration_ms": 289,
+            "duration_ms": 275,
             "model_used": "",
             "seq": 1,
             "status": "OK",
@@ -702,7 +702,7 @@
             "total_tokens": 0
           }
         ],
-        "target_date": "2027-01-01",
+        "target_date": "2027-01-02",
         "total_tokens": 0
       },
       "boot-reconcile": {
@@ -884,23 +884,23 @@
       },
       "neural": {
         "contour": "neural",
-        "duration_ms": 18660,
+        "duration_ms": 19168,
         "error_24h": 0,
-        "finished_at": "2027-01-01T02:46:23Z",
+        "finished_at": "2027-01-02T02:46:37Z",
         "llm_calls": 1,
         "model_used": "gemini-3.5-flash-lite",
-        "note": "thread=neural:hf:2612.41457",
+        "note": "thread=neural:hf:2612.39189",
         "ok_24h": 1,
-        "output_tokens": 1138,
-        "prompt_tokens": 1807,
-        "run_id": "neural-20270101T024605Z-edbf83",
+        "output_tokens": 1046,
+        "prompt_tokens": 1768,
+        "run_id": "neural-20270102T024618Z-dea5b7",
         "skip_24h": 0,
-        "started_at": "2027-01-01T02:46:05Z",
+        "started_at": "2027-01-02T02:46:18Z",
         "status": "OK",
         "steps": [
           {
             "detail": "online=generativelanguage.googleapis.com:443 proxy_fb=False",
-            "duration_ms": 29,
+            "duration_ms": 19,
             "model_used": "",
             "seq": 1,
             "status": "OK",
@@ -908,8 +908,8 @@
             "total_tokens": 0
           },
           {
-            "detail": "topic=hf:2612.41457",
-            "duration_ms": 935,
+            "detail": "topic=hf:2612.39189",
+            "duration_ms": 913,
             "model_used": "",
             "seq": 2,
             "status": "OK",
@@ -918,16 +918,16 @@
           },
           {
             "detail": "",
-            "duration_ms": 3294,
+            "duration_ms": 3499,
             "model_used": "gemini-3.5-flash-lite",
             "seq": 3,
             "status": "OK",
             "step_name": "llm_generate",
-            "total_tokens": 2945
+            "total_tokens": 2814
           },
           {
             "detail": "0 issues",
-            "duration_ms": 222,
+            "duration_ms": 217,
             "model_used": "",
             "seq": 4,
             "status": "OK",
@@ -935,8 +935,8 @@
             "total_tokens": 0
           },
           {
-            "detail": "files=65",
-            "duration_ms": 5542,
+            "detail": "files=67",
+            "duration_ms": 5532,
             "model_used": "",
             "seq": 5,
             "status": "OK",
@@ -944,8 +944,8 @@
             "total_tokens": 0
           },
           {
-            "detail": "committed=True pushed=True files=63",
-            "duration_ms": 8578,
+            "detail": "committed=True pushed=True files=65",
+            "duration_ms": 8936,
             "model_used": "",
             "seq": 6,
             "status": "OK",
@@ -953,8 +953,8 @@
             "total_tokens": 0
           }
         ],
-        "target_date": "2027-01-01",
-        "total_tokens": 2945
+        "target_date": "2027-01-02",
+        "total_tokens": 2814
       },
       "paper-sky": {
         "contour": "paper-sky",
@@ -1162,23 +1162,23 @@
       },
       "soklv": {
         "contour": "soklv",
-        "duration_ms": 6029,
+        "duration_ms": 5201,
         "error_24h": 0,
-        "finished_at": "2027-01-02T00:46:40Z",
+        "finished_at": "2027-01-02T01:45:34Z",
         "llm_calls": 0,
         "model_used": "rebuild-only",
         "note": "thread=soklv:2027-01-01:ch123",
-        "ok_24h": 10,
+        "ok_24h": 9,
         "output_tokens": 0,
         "prompt_tokens": 0,
-        "run_id": "soklv-20270102T004634Z-cc8798",
+        "run_id": "soklv-20270102T014529Z-61329b",
         "skip_24h": 0,
-        "started_at": "2027-01-02T00:46:34Z",
+        "started_at": "2027-01-02T01:45:29Z",
         "status": "OK",
         "steps": [
           {
             "detail": "online=github.com:443 proxy_fb=False",
-            "duration_ms": 41,
+            "duration_ms": 40,
             "model_used": "",
             "seq": 1,
             "status": "OK",
@@ -1187,7 +1187,7 @@
           },
           {
             "detail": "be850=ch123",
-            "duration_ms": 2046,
+            "duration_ms": 2038,
             "model_used": "",
             "seq": 2,
             "status": "OK",
@@ -1205,7 +1205,7 @@
           },
           {
             "detail": "0 issues",
-            "duration_ms": 49,
+            "duration_ms": 50,
             "model_used": "",
             "seq": 4,
             "status": "OK",
@@ -1214,7 +1214,7 @@
           },
           {
             "detail": "files=25",
-            "duration_ms": 80,
+            "duration_ms": 79,
             "model_used": "",
             "seq": 5,
             "status": "OK",
@@ -1223,7 +1223,7 @@
           },
           {
             "detail": "committed=True pushed=True files=18",
-            "duration_ms": 3761,
+            "duration_ms": 2942,
             "model_used": "",
             "seq": 6,
             "status": "OK",
@@ -1316,7 +1316,7 @@
         "llm_calls": 1,
         "model_used": "gemini-3.5-flash-lite",
         "note": "thread=mineral:molybdenum",
-        "ok_24h": 2,
+        "ok_24h": 1,
         "output_tokens": 1618,
         "prompt_tokens": 1723,
         "run_id": "vita-20270102T014518Z-918473",
@@ -1468,11 +1468,11 @@
         "total_tokens": 0
       }
     },
-    "llm_calls_24h": 31,
-    "tokens_24h": 111849
+    "llm_calls_24h": 27,
+    "tokens_24h": 100600
   },
   "reconcile": {
-    "checked_at_utc": "2027-01-02T01:45:31Z",
+    "checked_at_utc": "2027-01-02T02:46:40Z",
     "mismatches": [],
     "ok": true,
     "per_site": {
@@ -1508,10 +1508,10 @@
       },
       "neural": {
         "git_ahead": 0,
-        "index_count": 24,
+        "index_count": 25,
         "ok": true,
         "rss_count": 20,
-        "snapshot_items": 24
+        "snapshot_items": 25
       },
       "papersky": {
         "git_ahead": 0,
@@ -1724,16 +1724,16 @@
       "url": "https://lv.sok.lv/"
     },
     "neural": {
-      "date": "2027-01-01",
-      "db_episodes_deployed": 24,
-      "detail": "24 AI briefings (2027-01-01)",
-      "excerpt": "A comprehensive survey analyzes when explicit scene graphs are truly needed for multimodal foundation models and embodied reasoning.",
-      "index_count": 24,
-      "items_live": 24,
+      "date": "2027-01-02",
+      "db_episodes_deployed": 25,
+      "detail": "25 AI briefings (2027-01-02)",
+      "excerpt": "MetaEnv introduces Agentic World Optimization, adapting human-centered environments to AI agent constraints.",
+      "index_count": 25,
+      "items_live": 25,
       "label": "Neural",
-      "latest_published_utc": "2027-01-01T03:00:00Z",
-      "latest_url": "https://neural.sok.lv/episodes/2027-01-01/",
-      "title": "Rethinking Scene Graphs in the Foundation Model Era",
+      "latest_published_utc": "2027-01-02T03:00:00Z",
+      "latest_url": "https://neural.sok.lv/episodes/2027-01-02/",
+      "title": "MetaEnv: Optimizing Human-Oriented Worlds for Native AI Agents",
       "url": "https://neural.sok.lv/"
     },
     "papersky": {
@@ -1772,7 +1772,7 @@
       "excerpt": "Single JSON snapshot hub across 1 hub (www) + 9 canonical subdomains = 10 sites.",
       "items_live": 26,
       "label": "sok.lv Hub",
-      "latest_published_utc": "2027-01-02T01:45:29Z",
+      "latest_published_utc": "2027-01-02T02:46:38Z",
       "latest_url": "https://www.sok.lv/",
       "title": "sok.lv — Open Knowledge Network Hub",
       "url": "https://www.sok.lv/"
@@ -1808,12 +1808,12 @@
     }
   },
   "snapshot_date": "2027-01-02",
-  "snapshot_utc": "2027-01-02T01:45:31Z",
+  "snapshot_utc": "2027-01-02T02:46:40Z",
   "target_date": "2027-01-01",
   "telemetry_llm_tokens": 0,
   "topology": "1 hub (www) + 9 canonical subdomains = 10 sites",
-  "total_engine_deploys": 236,
-  "total_published_items": 627,
+  "total_engine_deploys": 237,
+  "total_published_items": 628,
   "trade": {
     "btc_price": 47237.3,
     "cash_usd": 1000.0,
