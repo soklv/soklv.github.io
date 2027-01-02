@@ -97,13 +97,13 @@
         "aio_state": "ACTIVE",
         "contour": "arcana",
         "fresh": true,
-        "is": "OK · 23 deployed",
+        "is": "OK · 24 deployed",
         "kind": "domain",
-        "today": "2027-01-01",
+        "today": "2027-01-02",
         "tomorrow": "Daily 3-card Tarot bridge synced to Moon",
-        "was": "prior=OK (2026-12-31)",
+        "was": "prior=OK (2027-01-01)",
         "will_be": "Daily 3-card Tarot bridge synced to Moon",
-        "yesterday": "2026-12-31"
+        "yesterday": "2027-01-01"
       },
       {
         "aio_state": "ACTIVE",
@@ -330,7 +330,7 @@
     "lab_decisive_target": 12,
     "lab_hit": 642,
     "lab_miss": 210,
-    "lab_next_window_summary": "4H in 0.5h (1 slot)",
+    "lab_next_window_summary": "4H ready now (6 pending)",
     "lab_noise": 441,
     "lab_pending": 276,
     "lab_status": "ADJUSTED",
@@ -483,23 +483,23 @@
       },
       "arcana": {
         "contour": "arcana",
-        "duration_ms": 20933,
+        "duration_ms": 21127,
         "error_24h": 0,
-        "finished_at": "2027-01-01T03:46:39Z",
+        "finished_at": "2027-01-02T03:46:39Z",
         "llm_calls": 1,
         "model_used": "gemini-3.5-flash-lite",
-        "note": "thread=arcana:66-09-44",
+        "note": "thread=arcana:62-30-01",
         "ok_24h": 1,
-        "output_tokens": 867,
-        "prompt_tokens": 1922,
-        "run_id": "arcana-20270101T034618Z-d81026",
+        "output_tokens": 929,
+        "prompt_tokens": 1914,
+        "run_id": "arcana-20270102T034618Z-2b9731",
         "skip_24h": 0,
-        "started_at": "2027-01-01T03:46:18Z",
+        "started_at": "2027-01-02T03:46:18Z",
         "status": "OK",
         "steps": [
           {
             "detail": "online=generativelanguage.googleapis.com:443 proxy_fb=False",
-            "duration_ms": 34,
+            "duration_ms": 33,
             "model_used": "",
             "seq": 1,
             "status": "OK",
@@ -507,8 +507,8 @@
             "total_tokens": 0
           },
           {
-            "detail": "draw=66-09-44",
-            "duration_ms": 13,
+            "detail": "draw=62-30-01",
+            "duration_ms": 11,
             "model_used": "",
             "seq": 2,
             "status": "OK",
@@ -517,16 +517,16 @@
           },
           {
             "detail": "",
-            "duration_ms": 3224,
+            "duration_ms": 3034,
             "model_used": "gemini-3.5-flash-lite",
             "seq": 3,
             "status": "OK",
             "step_name": "llm_generate",
-            "total_tokens": 2789
+            "total_tokens": 2843
           },
           {
             "detail": "0 issues",
-            "duration_ms": 296,
+            "duration_ms": 288,
             "model_used": "",
             "seq": 4,
             "status": "OK",
@@ -534,8 +534,8 @@
             "total_tokens": 0
           },
           {
-            "detail": "files=62",
-            "duration_ms": 7056,
+            "detail": "files=64",
+            "duration_ms": 7137,
             "model_used": "",
             "seq": 5,
             "status": "OK",
@@ -543,8 +543,8 @@
             "total_tokens": 0
           },
           {
-            "detail": "committed=True pushed=True files=60",
-            "duration_ms": 10258,
+            "detail": "committed=True pushed=True files=62",
+            "duration_ms": 10572,
             "model_used": "",
             "seq": 6,
             "status": "OK",
@@ -552,8 +552,8 @@
             "total_tokens": 0
           }
         ],
-        "target_date": "2027-01-01",
-        "total_tokens": 2789
+        "target_date": "2027-01-02",
+        "total_tokens": 2843
       },
       "backup-daily": {
         "contour": "backup-daily",
@@ -1180,23 +1180,23 @@
       },
       "soklv": {
         "contour": "soklv",
-        "duration_ms": 4979,
+        "duration_ms": 5219,
         "error_24h": 0,
-        "finished_at": "2027-01-02T02:46:43Z",
+        "finished_at": "2027-01-02T03:05:48Z",
         "llm_calls": 0,
         "model_used": "rebuild-only",
-        "note": "thread=soklv:2027-01-01:ch123",
+        "note": "thread=soklv:2027-01-01:ch124",
         "ok_24h": 10,
         "output_tokens": 0,
         "prompt_tokens": 0,
-        "run_id": "soklv-20270102T024638Z-92cf12",
+        "run_id": "soklv-20270102T030543Z-5368ee",
         "skip_24h": 0,
-        "started_at": "2027-01-02T02:46:38Z",
+        "started_at": "2027-01-02T03:05:43Z",
         "status": "OK",
         "steps": [
           {
             "detail": "online=github.com:443 proxy_fb=False",
-            "duration_ms": 45,
+            "duration_ms": 41,
             "model_used": "",
             "seq": 1,
             "status": "OK",
@@ -1204,8 +1204,8 @@
             "total_tokens": 0
           },
           {
-            "detail": "be850=ch123",
-            "duration_ms": 2021,
+            "detail": "be850=ch124",
+            "duration_ms": 2095,
             "model_used": "",
             "seq": 2,
             "status": "OK",
@@ -1232,7 +1232,7 @@
           },
           {
             "detail": "files=25",
-            "duration_ms": 80,
+            "duration_ms": 79,
             "model_used": "",
             "seq": 5,
             "status": "OK",
@@ -1241,7 +1241,7 @@
           },
           {
             "detail": "committed=True pushed=True files=18",
-            "duration_ms": 2733,
+            "duration_ms": 2905,
             "model_used": "",
             "seq": 6,
             "status": "OK",
@@ -1487,19 +1487,19 @@
       }
     },
     "llm_calls_24h": 28,
-    "tokens_24h": 111243
+    "tokens_24h": 111297
   },
   "reconcile": {
-    "checked_at_utc": "2027-01-02T03:05:45Z",
+    "checked_at_utc": "2027-01-02T03:46:42Z",
     "mismatches": [],
     "ok": true,
     "per_site": {
       "arcana": {
         "git_ahead": 0,
-        "index_count": 23,
+        "index_count": 24,
         "ok": true,
         "rss_count": 20,
-        "snapshot_items": 23
+        "snapshot_items": 24
       },
       "be850": {
         "git_ahead": 0,
@@ -1678,19 +1678,19 @@
   },
   "sites": {
     "arcana": {
-      "cards": "Was: #66 Three of Pentacles (Upright), Is: #09 The Hermit (Upright), Will Be: #44 Nine of Cups (Upright)",
-      "date": "2027-01-01",
-      "db_episodes_deployed": 23,
-      "detail": "23 3-card spreads (66-09-44)",
-      "draw_code": "66-09-44",
-      "excerpt": "Step away from collaborative noise into quiet study today, laying the solid groundwork for emotional poise tomorrow.",
-      "index_count": 23,
-      "items_live": 23,
+      "cards": "Was: #62 Queen of Swords (Reversed), Is: #30 Nine of Wands (Upright), Will Be: #01 The Magician (Upright)",
+      "date": "2027-01-02",
+      "db_episodes_deployed": 24,
+      "detail": "24 3-card spreads (62-30-01)",
+      "draw_code": "62-30-01",
+      "excerpt": "Shift from defensive fatigue into seasoned grit and effortless creative execution with today's 3-card spread.",
+      "index_count": 24,
+      "items_live": 24,
       "label": "Arcana",
-      "latest_published_utc": "2027-01-01T04:00:00Z",
-      "latest_url": "https://arcana.sok.lv/episodes/2027-01-01/",
-      "moon": "🌘 waning crescent · 36%",
-      "title": "From Collaboration to Quiet Wisdom: The Architecture of Balance",
+      "latest_published_utc": "2027-01-02T04:00:00Z",
+      "latest_url": "https://arcana.sok.lv/episodes/2027-01-02/",
+      "moon": "🌘 waning crescent · 27%",
+      "title": "From Shielded Fortitude to the Master Toolkit: Guarding Your Edge",
       "url": "https://arcana.sok.lv/"
     },
     "be850": {
@@ -1790,7 +1790,7 @@
       "excerpt": "Single JSON snapshot hub across 1 hub (www) + 9 canonical subdomains = 10 sites.",
       "items_live": 26,
       "label": "sok.lv Hub",
-      "latest_published_utc": "2027-01-02T03:05:43Z",
+      "latest_published_utc": "2027-01-02T03:46:40Z",
       "latest_url": "https://www.sok.lv/",
       "title": "sok.lv — Open Knowledge Network Hub",
       "url": "https://www.sok.lv/"
@@ -1826,12 +1826,12 @@
     }
   },
   "snapshot_date": "2027-01-02",
-  "snapshot_utc": "2027-01-02T03:05:45Z",
+  "snapshot_utc": "2027-01-02T03:46:42Z",
   "target_date": "2027-01-01",
   "telemetry_llm_tokens": 0,
   "topology": "1 hub (www) + 9 canonical subdomains = 10 sites",
-  "total_engine_deploys": 238,
-  "total_published_items": 629,
+  "total_engine_deploys": 239,
+  "total_published_items": 630,
   "trade": {
     "btc_price": 47237.3,
     "cash_usd": 1000.0,

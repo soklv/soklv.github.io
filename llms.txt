@@ -1,6 +1,6 @@
 # sok.lv — Network Hub
 
-> Independent publishing network operated by KraSer Lab (Jūrmala, Latvia). Snapshot 2027-01-02T03:05:45Z.
+> Independent publishing network operated by KraSer Lab (Jūrmala, Latvia). Snapshot 2027-01-02T03:46:42Z.
 > 1 hub (www) + 9 canonical subdomains = 10 sites: eight topical subdomains across three Trust Zones (Languages, Science & ELI5, Daily Signals) plus Story (9th canonical subdomain, FSABC Chronicle).
 > Strict subdomain-only canon: horoscope & ephemeris live strictly on https://skychapter.sok.lv/; markets & simulated paper trading live strictly on https://papersky.sok.lv/.
 > Non-affiliation notice: sok.lv / KraSer Lab is independent and unaffiliated with SOK SIA / sokla.lv.
@@ -10,7 +10,7 @@
 - [Book850](https://be850.sok.lv/): Chapter 124/850 (behavior) — spiral novel using Ogden's 850 Basic English words (https://be850.sok.lv/behavior/)
 - [ELI5](https://eli5.sok.lv/): 278 explainer articles with videos — latest: The Great Frankenstein Name Mix-Up: Why the Monster Isn't Frankenstein (https://eli5.sok.lv/great-frankenstein-name-mix-up/)
 - [Neural](https://neural.sok.lv/): 25 Profi-ELI5 daily AI briefings — latest (2027-01-02): MetaEnv: Optimizing Human-Oriented Worlds for Native AI Agents
-- [Arcana](https://arcana.sok.lv/): 23 daily 3-card Tarot spreads — latest (2027-01-01): From Collaboration to Quiet Wisdom: The Architecture of Balance
+- [Arcana](https://arcana.sok.lv/): 24 daily 3-card Tarot spreads — latest (2027-01-02): From Shielded Fortitude to the Master Toolkit: Guarding Your Edge
 - [LV Story](https://lv.sok.lv/): Chapter 23 (A2) — living Latvian course anchored on BE850: Siltā maize, dziļa elpa un brālis vecajā ēkā — Warm Bread, Deep Breath, and Brother in the Old Building (https://lv.sok.lv/chapters/chapter-23/)
 - [Story (Minimal Budget, Ten Sites)](https://story.sok.lv/): Chapter 21/24 (Act 4) — 9th canonical subdomain, FSABC chronicle & KDP spine: Productizing Spiral Wordlists Into Structured Study Packs (https://story.sok.lv/chapters/chapter-21/)
 - [Sky Chapter](https://skychapter.sok.lv/): 40 canonical daily computed-ephemeris horoscope chapters — latest (2027-01-02): Sky Chapter · The Anatomy of Momentum
@@ -19,7 +19,7 @@
 
 ## Hub Pages
 
-- [Home](https://www.sok.lv/): Open Knowledge Network Hub (629 items across 1 hub + 9 canonical subdomains)
+- [Home](https://www.sok.lv/): Open Knowledge Network Hub (630 items across 1 hub + 9 canonical subdomains)
 - [Live Network Telemetry ($0.00 infra)](https://www.sok.lv/live/)
 - [Subdomain Directory & Archives](https://www.sok.lv/archive/)
 - [RSS Feeds Directory (all 10 sites)](https://www.sok.lv/feeds/)
