@@ -37,13 +37,13 @@
         "aio_state": "ACTIVE",
         "contour": "eli5",
         "fresh": true,
-        "is": "SKIP · 18 deployed, 34 queued",
+        "is": "OK · 19 deployed, 33 queued",
         "kind": "domain",
-        "today": "2027-01-01",
+        "today": "2027-01-02",
         "tomorrow": "Next queued YouTube topic explainer",
-        "was": "prior=OK (2027-01-01)",
+        "was": "prior=SKIP (2027-01-02)",
         "will_be": "Next queued YouTube topic explainer",
-        "yesterday": "2026-12-30"
+        "yesterday": "2027-01-01"
       },
       {
         "aio_state": "ACTIVE",
@@ -330,7 +330,7 @@
     "lab_decisive_target": 12,
     "lab_hit": 655,
     "lab_miss": 211,
-    "lab_next_window_summary": "4H in 2.8h (1 slot)",
+    "lab_next_window_summary": "4H in 2.0h (1 slot)",
     "lab_noise": 445,
     "lab_pending": 276,
     "lab_status": "ADJUSTED",
@@ -790,23 +790,23 @@
       },
       "eli5": {
         "contour": "eli5",
-        "duration_ms": 31639,
+        "duration_ms": 40781,
         "error_24h": 0,
-        "finished_at": "2027-01-02T00:33:04Z",
-        "llm_calls": 0,
-        "model_used": "",
-        "note": "No ELI5 queue candidate passed Gate-3 verification: eA8Xruf9dBw:duplicate_wiki_topic:molotov-ribbentrop-pact-explained; s313pyFOp_E:duplicate_wiki_topic:yalta-split-of-europe; -dpKgh1DOOA:duplicate_wiki_topic:3-ancient-ingredients-inside-every-european; DpoQf2nFmgQ:duplicate_wiki_topic:from-freezing-stone-age-camps-bronze; _n8Sm_QqKhM:duplicate_wiki_topic:europe-went-from-empty-beaches-eu",
-        "ok_24h": 1,
-        "output_tokens": 0,
-        "prompt_tokens": 0,
-        "run_id": "eli5-20270102T003232Z-063232",
+        "finished_at": "2027-01-02T05:33:14Z",
+        "llm_calls": 1,
+        "model_used": "gemini-3.5-flash-lite",
+        "note": "thread=language:GnfmpxmnYYM:false-memory-remember-things-never-happened",
+        "ok_24h": 2,
+        "output_tokens": 891,
+        "prompt_tokens": 1172,
+        "run_id": "eli5-20270102T053233Z-10bbef",
         "skip_24h": 3,
-        "started_at": "2027-01-02T00:32:32Z",
-        "status": "SKIP",
+        "started_at": "2027-01-02T05:32:33Z",
+        "status": "OK",
         "steps": [
           {
             "detail": "online=generativelanguage.googleapis.com:443 proxy_fb=False",
-            "duration_ms": 31,
+            "duration_ms": 20,
             "model_used": "",
             "seq": 1,
             "status": "OK",
@@ -814,17 +814,53 @@
             "total_tokens": 0
           },
           {
-            "detail": "No ELI5 queue candidate passed Gate-3 verification: eA8Xruf9dBw:duplicate_wiki_topic:molotov-ribbentrop-pact-explained; s313pyFOp_E:duplicate_wiki_topic:yalta-split-of-europe; -dpKgh1DOOA:duplicate_wiki_topic:3-ancient-ingredients-inside-every-european; DpoQf2nFmgQ:duplicate_wiki_topic:from-freezing",
-            "duration_ms": 31552,
+            "detail": "video=GnfmpxmnYYM",
+            "duration_ms": 31383,
             "model_used": "",
             "seq": 2,
-            "status": "ERROR",
+            "status": "OK",
             "step_name": "fetch_ephemeris",
+            "total_tokens": 0
+          },
+          {
+            "detail": "",
+            "duration_ms": 4642,
+            "model_used": "gemini-3.5-flash-lite",
+            "seq": 3,
+            "status": "OK",
+            "step_name": "llm_generate",
+            "total_tokens": 2063
+          },
+          {
+            "detail": "0 issues",
+            "duration_ms": 207,
+            "model_used": "",
+            "seq": 4,
+            "status": "OK",
+            "step_name": "validate_seo_gate",
+            "total_tokens": 0
+          },
+          {
+            "detail": "files=11",
+            "duration_ms": 272,
+            "model_used": "",
+            "seq": 5,
+            "status": "OK",
+            "step_name": "build_artifacts",
+            "total_tokens": 0
+          },
+          {
+            "detail": "committed=True pushed=True files=11",
+            "duration_ms": 4111,
+            "model_used": "",
+            "seq": 6,
+            "status": "OK",
+            "step_name": "git_publish",
             "total_tokens": 0
           }
         ],
         "target_date": "2027-01-02",
-        "total_tokens": 0
+        "total_tokens": 2063
       },
       "lv": {
         "contour": "lv",
@@ -1180,23 +1216,23 @@
       },
       "soklv": {
         "contour": "soklv",
-        "duration_ms": 5788,
+        "duration_ms": 5002,
         "error_24h": 0,
-        "finished_at": "2027-01-02T03:46:45Z",
+        "finished_at": "2027-01-02T04:46:56Z",
         "llm_calls": 0,
         "model_used": "rebuild-only",
         "note": "thread=soklv:2027-01-01:ch124",
         "ok_24h": 11,
         "output_tokens": 0,
         "prompt_tokens": 0,
-        "run_id": "soklv-20270102T034640Z-b49e2e",
+        "run_id": "soklv-20270102T044651Z-9da9fa",
         "skip_24h": 0,
-        "started_at": "2027-01-02T03:46:40Z",
+        "started_at": "2027-01-02T04:46:51Z",
         "status": "OK",
         "steps": [
           {
             "detail": "online=github.com:443 proxy_fb=False",
-            "duration_ms": 41,
+            "duration_ms": 42,
             "model_used": "",
             "seq": 1,
             "status": "OK",
@@ -1205,7 +1241,7 @@
           },
           {
             "detail": "be850=ch124",
-            "duration_ms": 2010,
+            "duration_ms": 2058,
             "model_used": "",
             "seq": 2,
             "status": "OK",
@@ -1232,7 +1268,7 @@
           },
           {
             "detail": "files=25",
-            "duration_ms": 80,
+            "duration_ms": 79,
             "model_used": "",
             "seq": 5,
             "status": "OK",
@@ -1241,7 +1277,7 @@
           },
           {
             "detail": "committed=True pushed=True files=18",
-            "duration_ms": 3556,
+            "duration_ms": 2723,
             "model_used": "",
             "seq": 6,
             "status": "OK",
@@ -1486,11 +1522,11 @@
         "total_tokens": 0
       }
     },
-    "llm_calls_24h": 27,
-    "tokens_24h": 106112
+    "llm_calls_24h": 28,
+    "tokens_24h": 108175
   },
   "reconcile": {
-    "checked_at_utc": "2027-01-02T04:46:53Z",
+    "checked_at_utc": "2027-01-02T05:33:17Z",
     "mismatches": [],
     "ok": true,
     "per_site": {
@@ -1509,13 +1545,13 @@
         "snapshot_items": 124
       },
       "eli5": {
-        "canonical_dir_count": 278,
+        "canonical_dir_count": 279,
         "git_ahead": 0,
-        "index_count": 278,
+        "index_count": 279,
         "ok": true,
-        "rss_count": 278,
-        "sitemap_story_count": 278,
-        "snapshot_items": 278
+        "rss_count": 279,
+        "sitemap_story_count": 279,
+        "snapshot_items": 279
       },
       "lv": {
         "git_ahead": 0,
@@ -1711,18 +1747,18 @@
       "word": "behavior"
     },
     "eli5": {
-      "date": "2027-01-01",
-      "db_episodes_deployed": 18,
+      "date": "2027-01-02",
+      "db_episodes_deployed": 19,
       "deferred_quarantined": 185,
-      "detail": "278 pages (34 queued, 185 deferred)",
-      "excerpt": "Discover why the famous green movie monster is actually named after his creator, Victor Frankenstein, in this classic 1818 tale.",
-      "index_count": 278,
-      "items_live": 278,
+      "detail": "279 pages (33 queued, 185 deferred)",
+      "excerpt": "Explore why your brain invents memories that never happened and how a single word can rewrite your past.",
+      "index_count": 279,
+      "items_live": 279,
       "label": "ELI5",
-      "latest_published_utc": "2027-01-01T16:01:31Z",
-      "latest_url": "https://eli5.sok.lv/great-frankenstein-name-mix-up/",
-      "queued_long": 34,
-      "title": "The Great Frankenstein Name Mix-Up: Why the Monster Isn't Frankenstein",
+      "latest_published_utc": "2027-01-02T00:49:22Z",
+      "latest_url": "https://eli5.sok.lv/false-memory-remember-things-never-happened/",
+      "queued_long": 33,
+      "title": "False Memory: Why You Remember Things That Never Happened",
       "tracked_total": 658,
       "url": "https://eli5.sok.lv/"
     },
@@ -1790,7 +1826,7 @@
       "excerpt": "Single JSON snapshot hub across 1 hub (www) + 9 canonical subdomains = 10 sites.",
       "items_live": 26,
       "label": "sok.lv Hub",
-      "latest_published_utc": "2027-01-02T04:46:52Z",
+      "latest_published_utc": "2027-01-02T05:33:15Z",
       "latest_url": "https://www.sok.lv/",
       "title": "sok.lv — Open Knowledge Network Hub",
       "url": "https://www.sok.lv/"
@@ -1826,12 +1862,12 @@
     }
   },
   "snapshot_date": "2027-01-02",
-  "snapshot_utc": "2027-01-02T04:46:53Z",
+  "snapshot_utc": "2027-01-02T05:33:17Z",
   "target_date": "2027-01-01",
   "telemetry_llm_tokens": 0,
   "topology": "1 hub (www) + 9 canonical subdomains = 10 sites",
-  "total_engine_deploys": 240,
-  "total_published_items": 631,
+  "total_engine_deploys": 241,
+  "total_published_items": 632,
   "trade": {
     "btc_price": 47170.7,
     "cash_usd": 1000.0,
