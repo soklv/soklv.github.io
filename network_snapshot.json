@@ -109,13 +109,13 @@
         "aio_state": "ACTIVE",
         "contour": "lv",
         "fresh": true,
-        "is": "OK · 23 ch deployed, 0 feedback",
+        "is": "OK · 24 ch deployed, 0 feedback",
         "kind": "domain",
-        "today": "2027-01-01",
+        "today": "2027-01-02",
         "tomorrow": "Next CEFR A1->B2 Latvian narrative chapter",
-        "was": "prior=OK (2026-12-31)",
+        "was": "prior=OK (2027-01-01)",
         "will_be": "Next CEFR A1->B2 Latvian narrative chapter",
-        "yesterday": "2026-12-31"
+        "yesterday": "2027-01-01"
       },
       {
         "aio_state": "ACTIVE",
@@ -147,11 +147,11 @@
         "fresh": true,
         "is": "Core WAIT · Lab ADJUSTED (61/12 decisive)",
         "kind": "paper_desk",
-        "today": "2027-01-02T0005",
+        "today": "2027-01-02T0405",
         "tomorrow": "Next 4H slot",
-        "was": "175/195 Core reviews HIT",
+        "was": "176/196 Core reviews HIT",
         "will_be": "Next 4H slot (00/04/08/12/16/20:05 UTC)",
-        "yesterday": "2027-01-01T2005"
+        "yesterday": "2027-01-02T0005"
       }
     ],
     "domains_fresh": 10,
@@ -165,7 +165,7 @@
           "commentary"
         ],
         "mismatches": [],
-        "slot_id": "2027-01-02T0005",
+        "slot_id": "2027-01-02T0405",
         "status": "OK"
       },
       "repetition_check": {
@@ -221,37 +221,37 @@
             "combined_rationale": {
               "identical_consecutive_pairs": 0,
               "max_consecutive_opener_repeats": 1,
-              "rep_ratio": 0.1954,
+              "rep_ratio": 0.1754,
               "samples": 6,
-              "total_trigrams": 174,
-              "unique_trigrams": 140
+              "total_trigrams": 171,
+              "unique_trigrams": 141
             },
             "expected_scenario": {
               "identical_consecutive_pairs": 0,
               "max_consecutive_opener_repeats": 1,
-              "rep_ratio": 0.0962,
+              "rep_ratio": 0.1118,
               "samples": 6,
-              "total_trigrams": 156,
-              "unique_trigrams": 141
+              "total_trigrams": 152,
+              "unique_trigrams": 135
             },
             "fundamental_thesis": {
               "identical_consecutive_pairs": 0,
               "max_consecutive_opener_repeats": 1,
-              "rep_ratio": 0.2322,
+              "rep_ratio": 0.25,
               "samples": 6,
-              "total_trigrams": 211,
+              "total_trigrams": 216,
               "unique_trigrams": 162
             },
             "ta_thesis": {
               "identical_consecutive_pairs": 0,
               "max_consecutive_opener_repeats": 1,
-              "rep_ratio": 0.1005,
+              "rep_ratio": 0.0691,
               "samples": 6,
-              "total_trigrams": 219,
-              "unique_trigrams": 197
+              "total_trigrams": 217,
+              "unique_trigrams": 202
             }
           },
-          "mean_rep_ratio": 0.1561,
+          "mean_rep_ratio": 0.1516,
           "status": "OK"
         },
         "status": "OK"
@@ -307,31 +307,31 @@
     "failed_sok_units": 0,
     "horizon_scores": {
       "24h": {
-        "hit": 237,
+        "hit": 241,
         "miss": 90,
-        "noise": 166,
+        "noise": 168,
         "pending": 30
       },
       "4h": {
-        "hit": 263,
+        "hit": 268,
         "miss": 63,
-        "noise": 197,
+        "noise": 198,
         "pending": 0
       },
       "7d": {
-        "hit": 142,
-        "miss": 57,
-        "noise": 78,
+        "hit": 146,
+        "miss": 58,
+        "noise": 79,
         "pending": 246
       }
     },
     "lab_decisive_remaining": 0,
     "lab_decisive_scored": 61,
     "lab_decisive_target": 12,
-    "lab_hit": 642,
-    "lab_miss": 210,
-    "lab_next_window_summary": "4H ready now (6 pending)",
-    "lab_noise": 441,
+    "lab_hit": 655,
+    "lab_miss": 211,
+    "lab_next_window_summary": "4H in 2.8h (1 slot)",
+    "lab_noise": 445,
     "lab_pending": 276,
     "lab_status": "ADJUSTED",
     "self_control": {
@@ -343,7 +343,7 @@
           "commentary"
         ],
         "mismatches": [],
-        "slot_id": "2027-01-02T0005",
+        "slot_id": "2027-01-02T0405",
         "status": "OK"
       },
       "repetition_check": {
@@ -399,37 +399,37 @@
             "combined_rationale": {
               "identical_consecutive_pairs": 0,
               "max_consecutive_opener_repeats": 1,
-              "rep_ratio": 0.1954,
+              "rep_ratio": 0.1754,
               "samples": 6,
-              "total_trigrams": 174,
-              "unique_trigrams": 140
+              "total_trigrams": 171,
+              "unique_trigrams": 141
             },
             "expected_scenario": {
               "identical_consecutive_pairs": 0,
               "max_consecutive_opener_repeats": 1,
-              "rep_ratio": 0.0962,
+              "rep_ratio": 0.1118,
               "samples": 6,
-              "total_trigrams": 156,
-              "unique_trigrams": 141
+              "total_trigrams": 152,
+              "unique_trigrams": 135
             },
             "fundamental_thesis": {
               "identical_consecutive_pairs": 0,
               "max_consecutive_opener_repeats": 1,
-              "rep_ratio": 0.2322,
+              "rep_ratio": 0.25,
               "samples": 6,
-              "total_trigrams": 211,
+              "total_trigrams": 216,
               "unique_trigrams": 162
             },
             "ta_thesis": {
               "identical_consecutive_pairs": 0,
               "max_consecutive_opener_repeats": 1,
-              "rep_ratio": 0.1005,
+              "rep_ratio": 0.0691,
               "samples": 6,
-              "total_trigrams": 219,
-              "unique_trigrams": 197
+              "total_trigrams": 217,
+              "unique_trigrams": 202
             }
           },
-          "mean_rep_ratio": 0.1561,
+          "mean_rep_ratio": 0.1516,
           "status": "OK"
         },
         "status": "OK"
@@ -800,7 +800,7 @@
         "output_tokens": 0,
         "prompt_tokens": 0,
         "run_id": "eli5-20270102T003232Z-063232",
-        "skip_24h": 4,
+        "skip_24h": 3,
         "started_at": "2027-01-02T00:32:32Z",
         "status": "SKIP",
         "steps": [
@@ -828,23 +828,23 @@
       },
       "lv": {
         "contour": "lv",
-        "duration_ms": 99528,
+        "duration_ms": 92798,
         "error_24h": 0,
-        "finished_at": "2027-01-01T04:47:58Z",
-        "llm_calls": 2,
+        "finished_at": "2027-01-02T04:46:51Z",
+        "llm_calls": 1,
         "model_used": "gemini-3.5-flash-lite",
-        "note": "thread=lv:ch23:A2",
+        "note": "thread=lv:ch24:A2",
         "ok_24h": 1,
-        "output_tokens": 4087,
-        "prompt_tokens": 5651,
-        "run_id": "lv-20270101T044618Z-6c04f1",
+        "output_tokens": 1743,
+        "prompt_tokens": 2850,
+        "run_id": "lv-20270102T044518Z-9025f7",
         "skip_24h": 0,
-        "started_at": "2027-01-01T04:46:18Z",
+        "started_at": "2027-01-02T04:45:18Z",
         "status": "OK",
         "steps": [
           {
             "detail": "online=generativelanguage.googleapis.com:443 proxy_fb=False",
-            "duration_ms": 21,
+            "duration_ms": 20,
             "model_used": "",
             "seq": 1,
             "status": "OK",
@@ -852,8 +852,8 @@
             "total_tokens": 0
           },
           {
-            "detail": "ch=23:A2",
-            "duration_ms": 265,
+            "detail": "ch=24:A2",
+            "duration_ms": 218,
             "model_used": "",
             "seq": 2,
             "status": "OK",
@@ -862,16 +862,16 @@
           },
           {
             "detail": "",
-            "duration_ms": 76593,
+            "duration_ms": 70335,
             "model_used": "gemini-3.5-flash-lite",
             "seq": 3,
             "status": "OK",
             "step_name": "llm_generate",
-            "total_tokens": 9738
+            "total_tokens": 4593
           },
           {
             "detail": "0 issues",
-            "duration_ms": 215,
+            "duration_ms": 208,
             "model_used": "",
             "seq": 4,
             "status": "OK",
@@ -879,8 +879,8 @@
             "total_tokens": 0
           },
           {
-            "detail": "files=62",
-            "duration_ms": 9183,
+            "detail": "files=64",
+            "duration_ms": 9358,
             "model_used": "",
             "seq": 5,
             "status": "OK",
@@ -888,8 +888,8 @@
             "total_tokens": 0
           },
           {
-            "detail": "committed=True pushed=True files=60",
-            "duration_ms": 13199,
+            "detail": "committed=True pushed=True files=62",
+            "duration_ms": 12608,
             "model_used": "",
             "seq": 6,
             "status": "OK",
@@ -897,8 +897,8 @@
             "total_tokens": 0
           }
         ],
-        "target_date": "2027-01-01",
-        "total_tokens": 9738
+        "target_date": "2027-01-02",
+        "total_tokens": 4593
       },
       "neural": {
         "contour": "neural",
@@ -1124,23 +1124,23 @@
       },
       "sok-trade-4h": {
         "contour": "sok-trade-4h",
-        "duration_ms": 13369,
+        "duration_ms": 14427,
         "error_24h": 0,
-        "finished_at": "2027-01-02T00:06:31Z",
+        "finished_at": "2027-01-02T04:06:32Z",
         "llm_calls": 1,
         "model_used": "gemini-3.5-flash-lite",
-        "note": "self-trade-4h-20270102T0005 decision=WAIT",
+        "note": "self-trade-4h-20270102T0405 decision=WAIT",
         "ok_24h": 6,
-        "output_tokens": 132,
-        "prompt_tokens": 964,
-        "run_id": "sok-trade-4h-20270102T000618Z-b8153c",
+        "output_tokens": 168,
+        "prompt_tokens": 948,
+        "run_id": "sok-trade-4h-20270102T040618Z-0ff9a4",
         "skip_24h": 0,
-        "started_at": "2027-01-02T00:06:18Z",
+        "started_at": "2027-01-02T04:06:18Z",
         "status": "OK",
         "steps": [
           {
-            "detail": "slot=2027-01-02T0005",
-            "duration_ms": 10238,
+            "detail": "slot=2027-01-02T0405",
+            "duration_ms": 10065,
             "model_used": "",
             "seq": 1,
             "status": "OK",
@@ -1158,16 +1158,16 @@
           },
           {
             "detail": "gemini-3.5-flash-lite",
-            "duration_ms": 2598,
+            "duration_ms": 3938,
             "model_used": "gemini-3.5-flash-lite",
             "seq": 3,
             "status": "OK",
             "step_name": "llm_commentary",
-            "total_tokens": 1096
+            "total_tokens": 1116
           },
           {
             "detail": "equity=1000.00",
-            "duration_ms": 43,
+            "duration_ms": 40,
             "model_used": "",
             "seq": 4,
             "status": "OK",
@@ -1176,22 +1176,22 @@
           }
         ],
         "target_date": "2027-01-02",
-        "total_tokens": 1096
+        "total_tokens": 1116
       },
       "soklv": {
         "contour": "soklv",
-        "duration_ms": 5219,
+        "duration_ms": 5788,
         "error_24h": 0,
-        "finished_at": "2027-01-02T03:05:48Z",
+        "finished_at": "2027-01-02T03:46:45Z",
         "llm_calls": 0,
         "model_used": "rebuild-only",
         "note": "thread=soklv:2027-01-01:ch124",
-        "ok_24h": 10,
+        "ok_24h": 11,
         "output_tokens": 0,
         "prompt_tokens": 0,
-        "run_id": "soklv-20270102T030543Z-5368ee",
+        "run_id": "soklv-20270102T034640Z-b49e2e",
         "skip_24h": 0,
-        "started_at": "2027-01-02T03:05:43Z",
+        "started_at": "2027-01-02T03:46:40Z",
         "status": "OK",
         "steps": [
           {
@@ -1205,7 +1205,7 @@
           },
           {
             "detail": "be850=ch124",
-            "duration_ms": 2095,
+            "duration_ms": 2010,
             "model_used": "",
             "seq": 2,
             "status": "OK",
@@ -1232,7 +1232,7 @@
           },
           {
             "detail": "files=25",
-            "duration_ms": 79,
+            "duration_ms": 80,
             "model_used": "",
             "seq": 5,
             "status": "OK",
@@ -1241,7 +1241,7 @@
           },
           {
             "detail": "committed=True pushed=True files=18",
-            "duration_ms": 2905,
+            "duration_ms": 3556,
             "model_used": "",
             "seq": 6,
             "status": "OK",
@@ -1486,11 +1486,11 @@
         "total_tokens": 0
       }
     },
-    "llm_calls_24h": 28,
-    "tokens_24h": 111297
+    "llm_calls_24h": 27,
+    "tokens_24h": 106112
   },
   "reconcile": {
-    "checked_at_utc": "2027-01-02T03:46:42Z",
+    "checked_at_utc": "2027-01-02T04:46:53Z",
     "mismatches": [],
     "ok": true,
     "per_site": {
@@ -1519,10 +1519,10 @@
       },
       "lv": {
         "git_ahead": 0,
-        "index_count": 23,
+        "index_count": 24,
         "ok": true,
         "rss_count": 20,
-        "snapshot_items": 23
+        "snapshot_items": 24
       },
       "neural": {
         "git_ahead": 0,
@@ -1574,7 +1574,7 @@
         "commentary"
       ],
       "mismatches": [],
-      "slot_id": "2027-01-02T0005",
+      "slot_id": "2027-01-02T0405",
       "status": "OK"
     },
     "repetition_check": {
@@ -1630,37 +1630,37 @@
           "combined_rationale": {
             "identical_consecutive_pairs": 0,
             "max_consecutive_opener_repeats": 1,
-            "rep_ratio": 0.1954,
+            "rep_ratio": 0.1754,
             "samples": 6,
-            "total_trigrams": 174,
-            "unique_trigrams": 140
+            "total_trigrams": 171,
+            "unique_trigrams": 141
           },
           "expected_scenario": {
             "identical_consecutive_pairs": 0,
             "max_consecutive_opener_repeats": 1,
-            "rep_ratio": 0.0962,
+            "rep_ratio": 0.1118,
             "samples": 6,
-            "total_trigrams": 156,
-            "unique_trigrams": 141
+            "total_trigrams": 152,
+            "unique_trigrams": 135
           },
           "fundamental_thesis": {
             "identical_consecutive_pairs": 0,
             "max_consecutive_opener_repeats": 1,
-            "rep_ratio": 0.2322,
+            "rep_ratio": 0.25,
             "samples": 6,
-            "total_trigrams": 211,
+            "total_trigrams": 216,
             "unique_trigrams": 162
           },
           "ta_thesis": {
             "identical_consecutive_pairs": 0,
             "max_consecutive_opener_repeats": 1,
-            "rep_ratio": 0.1005,
+            "rep_ratio": 0.0691,
             "samples": 6,
-            "total_trigrams": 219,
-            "unique_trigrams": 197
+            "total_trigrams": 217,
+            "unique_trigrams": 202
           }
         },
-        "mean_rep_ratio": 0.1561,
+        "mean_rep_ratio": 0.1516,
         "status": "OK"
       },
       "status": "OK"
@@ -1727,18 +1727,18 @@
       "url": "https://eli5.sok.lv/"
     },
     "lv": {
-      "be850_words": "bread, breath, brother, building, burn, burst",
+      "be850_words": "business, butter, canvas, care, cause, chalk",
       "cefr": "A2",
-      "date": "2027-01-01",
-      "db_episodes_deployed": 23,
-      "detail": "23 Latvian chapters (A2)",
-      "excerpt": "Explore A2 Latvian cases and Baltic roots with Anna and Jānis as they bake bread, take a breath, and visit an old building.",
-      "index_count": 23,
-      "items_live": 23,
+      "date": "2027-01-02",
+      "db_episodes_deployed": 24,
+      "detail": "24 Latvian chapters (A2)",
+      "excerpt": "Explore daily Latvian conversations around business, butter, canvas, care, cause, and chalk with trilingual EN/RU bridge.",
+      "index_count": 24,
+      "items_live": 24,
       "label": "LV Story",
-      "latest_published_utc": "2027-01-01T05:00:00Z",
-      "latest_url": "https://lv.sok.lv/chapters/chapter-23/",
-      "title": "Siltā maize, dziļa elpa un brālis vecajā ēkā — Warm Bread, Deep Breath, and Brother in the Old Building",
+      "latest_published_utc": "2027-01-02T05:00:00Z",
+      "latest_url": "https://lv.sok.lv/chapters/chapter-24/",
+      "title": "Bizness, maize un baltais audekls studijā — Business, Butter, and the White Canvas in the Studio",
       "url": "https://lv.sok.lv/"
     },
     "neural": {
@@ -1790,7 +1790,7 @@
       "excerpt": "Single JSON snapshot hub across 1 hub (www) + 9 canonical subdomains = 10 sites.",
       "items_live": 26,
       "label": "sok.lv Hub",
-      "latest_published_utc": "2027-01-02T03:46:40Z",
+      "latest_published_utc": "2027-01-02T04:46:52Z",
       "latest_url": "https://www.sok.lv/",
       "title": "sok.lv — Open Knowledge Network Hub",
       "url": "https://www.sok.lv/"
@@ -1826,29 +1826,29 @@
     }
   },
   "snapshot_date": "2027-01-02",
-  "snapshot_utc": "2027-01-02T03:46:42Z",
+  "snapshot_utc": "2027-01-02T04:46:53Z",
   "target_date": "2027-01-01",
   "telemetry_llm_tokens": 0,
   "topology": "1 hub (www) + 9 canonical subdomains = 10 sites",
-  "total_engine_deploys": 239,
-  "total_published_items": 630,
+  "total_engine_deploys": 240,
+  "total_published_items": 631,
   "trade": {
-    "btc_price": 47237.3,
+    "btc_price": 47170.7,
     "cash_usd": 1000.0,
-    "decisions_total": 197,
+    "decisions_total": 198,
     "latest_decision": "WAIT",
-    "latest_slot_id": "2027-01-02T0005",
-    "latest_ts": "2027-01-02T00:06:18Z",
-    "ledger_count": 181,
+    "latest_slot_id": "2027-01-02T0405",
+    "latest_ts": "2027-01-02T04:06:18Z",
+    "ledger_count": 182,
     "max_drawdown_pct": 0.0,
     "non_wait_count": 0,
     "open_positions_count": 0,
     "paper_equity_usd": 1000.0,
-    "reviews_hit": 175,
+    "reviews_hit": 176,
     "reviews_miss": 0,
     "reviews_partial": 20,
-    "reviews_total": 195,
-    "snapshots_count": 160,
-    "wait_count": 197
+    "reviews_total": 196,
+    "snapshots_count": 161,
+    "wait_count": 198
   }
 }
