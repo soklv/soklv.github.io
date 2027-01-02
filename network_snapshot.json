@@ -37,7 +37,7 @@
         "aio_state": "ACTIVE",
         "contour": "eli5",
         "fresh": true,
-        "is": "SKIP · 18 deployed, 33 queued",
+        "is": "SKIP · 18 deployed, 34 queued",
         "kind": "domain",
         "today": "2027-01-01",
         "tomorrow": "Next queued YouTube topic explainer",
@@ -61,13 +61,13 @@
         "aio_state": "ACTIVE",
         "contour": "vita",
         "fresh": true,
-        "is": "OK · 32 notes (27 engine)",
+        "is": "OK · 33 notes (28 engine)",
         "kind": "domain",
-        "today": "2027-01-01",
+        "today": "2027-01-02",
         "tomorrow": "Weekly NIH ODS / EFSA micronutrient brief",
-        "was": "prior=OK (2026-12-31)",
+        "was": "prior=OK (2027-01-01)",
         "will_be": "Weekly NIH ODS / EFSA micronutrient brief",
-        "yesterday": "2026-12-31"
+        "yesterday": "2027-01-01"
       },
       {
         "aio_state": "ACTIVE",
@@ -330,7 +330,7 @@
     "lab_decisive_target": 12,
     "lab_hit": 642,
     "lab_miss": 210,
-    "lab_next_window_summary": "4H in 2.8h (1 slot)",
+    "lab_next_window_summary": "4H in 1.9h (1 slot)",
     "lab_noise": 441,
     "lab_pending": 276,
     "lab_status": "ADJUSTED",
@@ -688,7 +688,7 @@
         "output_tokens": 0,
         "prompt_tokens": 0,
         "run_id": "be850-legacy-20270101T212617Z-aa6d39",
-        "skip_24h": 5,
+        "skip_24h": 4,
         "started_at": "2027-01-01T21:26:17Z",
         "status": "SKIP",
         "steps": [
@@ -1162,23 +1162,23 @@
       },
       "soklv": {
         "contour": "soklv",
-        "duration_ms": 5486,
+        "duration_ms": 6029,
         "error_24h": 0,
-        "finished_at": "2027-01-01T19:33:24Z",
+        "finished_at": "2027-01-02T00:46:40Z",
         "llm_calls": 0,
         "model_used": "rebuild-only",
         "note": "thread=soklv:2027-01-01:ch123",
-        "ok_24h": 9,
+        "ok_24h": 10,
         "output_tokens": 0,
         "prompt_tokens": 0,
-        "run_id": "soklv-20270101T193319Z-74d3bf",
+        "run_id": "soklv-20270102T004634Z-cc8798",
         "skip_24h": 0,
-        "started_at": "2027-01-01T19:33:19Z",
+        "started_at": "2027-01-02T00:46:34Z",
         "status": "OK",
         "steps": [
           {
             "detail": "online=github.com:443 proxy_fb=False",
-            "duration_ms": 40,
+            "duration_ms": 41,
             "model_used": "",
             "seq": 1,
             "status": "OK",
@@ -1187,7 +1187,7 @@
           },
           {
             "detail": "be850=ch123",
-            "duration_ms": 2049,
+            "duration_ms": 2046,
             "model_used": "",
             "seq": 2,
             "status": "OK",
@@ -1205,7 +1205,7 @@
           },
           {
             "detail": "0 issues",
-            "duration_ms": 48,
+            "duration_ms": 49,
             "model_used": "",
             "seq": 4,
             "status": "OK",
@@ -1214,7 +1214,7 @@
           },
           {
             "detail": "files=25",
-            "duration_ms": 75,
+            "duration_ms": 80,
             "model_used": "",
             "seq": 5,
             "status": "OK",
@@ -1223,7 +1223,7 @@
           },
           {
             "detail": "committed=True pushed=True files=18",
-            "duration_ms": 3222,
+            "duration_ms": 3761,
             "model_used": "",
             "seq": 6,
             "status": "OK",
@@ -1310,18 +1310,18 @@
       },
       "vita": {
         "contour": "vita",
-        "duration_ms": 9888,
+        "duration_ms": 10547,
         "error_24h": 0,
-        "finished_at": "2027-01-01T01:46:28Z",
+        "finished_at": "2027-01-02T01:45:28Z",
         "llm_calls": 1,
         "model_used": "gemini-3.5-flash-lite",
-        "note": "thread=vitamin:pantothenic-acid",
-        "ok_24h": 1,
-        "output_tokens": 1604,
-        "prompt_tokens": 1756,
-        "run_id": "vita-20270101T014618Z-17b333",
+        "note": "thread=mineral:molybdenum",
+        "ok_24h": 2,
+        "output_tokens": 1618,
+        "prompt_tokens": 1723,
+        "run_id": "vita-20270102T014518Z-918473",
         "skip_24h": 0,
-        "started_at": "2027-01-01T01:46:18Z",
+        "started_at": "2027-01-02T01:45:18Z",
         "status": "OK",
         "steps": [
           {
@@ -1334,8 +1334,8 @@
             "total_tokens": 0
           },
           {
-            "detail": "topic=pantothenic-acid",
-            "duration_ms": 1586,
+            "detail": "topic=molybdenum",
+            "duration_ms": 1408,
             "model_used": "",
             "seq": 2,
             "status": "OK",
@@ -1344,16 +1344,16 @@
           },
           {
             "detail": "",
-            "duration_ms": 4447,
+            "duration_ms": 4625,
             "model_used": "gemini-3.5-flash-lite",
             "seq": 3,
             "status": "OK",
             "step_name": "llm_generate",
-            "total_tokens": 3360
+            "total_tokens": 3341
           },
           {
             "detail": "0 issues",
-            "duration_ms": 56,
+            "duration_ms": 53,
             "model_used": "",
             "seq": 4,
             "status": "OK",
@@ -1362,7 +1362,7 @@
           },
           {
             "detail": "files=11",
-            "duration_ms": 508,
+            "duration_ms": 521,
             "model_used": "",
             "seq": 5,
             "status": "OK",
@@ -1371,7 +1371,7 @@
           },
           {
             "detail": "committed=True pushed=True files=11",
-            "duration_ms": 3221,
+            "duration_ms": 3871,
             "model_used": "",
             "seq": 6,
             "status": "OK",
@@ -1379,8 +1379,8 @@
             "total_tokens": 0
           }
         ],
-        "target_date": "2027-01-01",
-        "total_tokens": 3360
+        "target_date": "2027-01-02",
+        "total_tokens": 3341
       },
       "weekly-optimizer": {
         "contour": "weekly-optimizer",
@@ -1422,23 +1422,23 @@
       },
       "youtube-sync": {
         "contour": "youtube-sync",
-        "duration_ms": 7868,
+        "duration_ms": 4224,
         "error_24h": 0,
-        "finished_at": "2027-01-01T18:12:17Z",
+        "finished_at": "2027-01-02T01:12:15Z",
         "llm_calls": 0,
         "model_used": "",
         "note": "mode=rss be850_vol2=567 eli5_queued=34",
-        "ok_24h": 2,
+        "ok_24h": 3,
         "output_tokens": 0,
         "prompt_tokens": 0,
-        "run_id": "youtube-sync-20270101T181209Z-d9a79c",
+        "run_id": "youtube-sync-20270102T011210Z-13f39e",
         "skip_24h": 0,
-        "started_at": "2027-01-01T18:12:09Z",
+        "started_at": "2027-01-02T01:12:10Z",
         "status": "OK",
         "steps": [
           {
             "detail": "online=www.youtube.com:443",
-            "duration_ms": 30,
+            "duration_ms": 18,
             "model_used": "",
             "seq": 1,
             "status": "OK",
@@ -1447,7 +1447,7 @@
           },
           {
             "detail": "be850=15 eli5=15",
-            "duration_ms": 1991,
+            "duration_ms": 2549,
             "model_used": "",
             "seq": 2,
             "status": "OK",
@@ -1455,8 +1455,8 @@
             "total_tokens": 0
           },
           {
-            "detail": "status=ok sok=committed_and_pushed be850=committed_and_pushed indexnow=submitted",
-            "duration_ms": 5845,
+            "detail": "status=ok sok=committed_and_pushed be850=unchanged indexnow=unchanged",
+            "duration_ms": 1655,
             "model_used": "",
             "seq": 3,
             "status": "OK",
@@ -1464,15 +1464,15 @@
             "total_tokens": 0
           }
         ],
-        "target_date": "2027-01-01",
+        "target_date": "2027-01-02",
         "total_tokens": 0
       }
     },
-    "llm_calls_24h": 30,
-    "tokens_24h": 108508
+    "llm_calls_24h": 31,
+    "tokens_24h": 111849
   },
   "reconcile": {
-    "checked_at_utc": "2027-01-02T00:46:36Z",
+    "checked_at_utc": "2027-01-02T01:45:31Z",
     "mismatches": [],
     "ok": true,
     "per_site": {
@@ -1536,10 +1536,10 @@
       },
       "vita": {
         "git_ahead": 0,
-        "index_count": 32,
+        "index_count": 33,
         "ok": true,
         "rss_count": 15,
-        "snapshot_items": 32
+        "snapshot_items": 33
       }
     },
     "sites_checked": 9,
@@ -1696,16 +1696,16 @@
       "date": "2027-01-01",
       "db_episodes_deployed": 18,
       "deferred_quarantined": 185,
-      "detail": "278 pages (33 queued, 185 deferred)",
+      "detail": "278 pages (34 queued, 185 deferred)",
       "excerpt": "Discover why the famous green movie monster is actually named after his creator, Victor Frankenstein, in this classic 1818 tale.",
       "index_count": 278,
       "items_live": 278,
       "label": "ELI5",
       "latest_published_utc": "2027-01-01T16:01:31Z",
       "latest_url": "https://eli5.sok.lv/great-frankenstein-name-mix-up/",
-      "queued_long": 33,
+      "queued_long": 34,
       "title": "The Great Frankenstein Name Mix-Up: Why the Monster Isn't Frankenstein",
-      "tracked_total": 656,
+      "tracked_total": 658,
       "url": "https://eli5.sok.lv/"
     },
     "lv": {
@@ -1772,7 +1772,7 @@
       "excerpt": "Single JSON snapshot hub across 1 hub (www) + 9 canonical subdomains = 10 sites.",
       "items_live": 26,
       "label": "sok.lv Hub",
-      "latest_published_utc": "2027-01-02T00:46:34Z",
+      "latest_published_utc": "2027-01-02T01:45:29Z",
       "latest_url": "https://www.sok.lv/",
       "title": "sok.lv — Open Knowledge Network Hub",
       "url": "https://www.sok.lv/"
@@ -1793,27 +1793,27 @@
       "url": "https://story.sok.lv/"
     },
     "vita": {
-      "date": "2027-01-01",
-      "db_episodes_deployed": 27,
-      "detail": "32 notes (32 topics rotated)",
-      "excerpt": "Derived from the Greek word pantos, meaning 'from everywhere,' vitamin B5 is quietly threaded through almost every metabolic turning point in living cells.",
-      "index_count": 32,
-      "items_live": 32,
+      "date": "2027-01-02",
+      "db_episodes_deployed": 28,
+      "detail": "33 notes (33 topics rotated)",
+      "excerpt": "Deep inside human cells, an inorganic transition metal atom sits as the ultimate master key that unlocks complex enzymatic machinery.",
+      "index_count": 33,
+      "items_live": 33,
       "label": "Vita",
-      "latest_published_utc": "2027-01-01T01:45:00Z",
+      "latest_published_utc": "2027-01-02T01:45:00Z",
       "latest_url": "https://vita.sok.lv/",
-      "title": "Pantothenic Acid (Vitamin B5) — The Everywhere Catalyst for Cellular Energy",
-      "topics_tracked": 32,
+      "title": "Molybdenum — The atomic gear inside life's ancient chemical engines",
+      "topics_tracked": 33,
       "url": "https://vita.sok.lv/"
     }
   },
   "snapshot_date": "2027-01-02",
-  "snapshot_utc": "2027-01-02T00:46:36Z",
+  "snapshot_utc": "2027-01-02T01:45:31Z",
   "target_date": "2027-01-01",
   "telemetry_llm_tokens": 0,
   "topology": "1 hub (www) + 9 canonical subdomains = 10 sites",
-  "total_engine_deploys": 235,
-  "total_published_items": 626,
+  "total_engine_deploys": 236,
+  "total_published_items": 627,
   "trade": {
     "btc_price": 47237.3,
     "cash_usd": 1000.0,
