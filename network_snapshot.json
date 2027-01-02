@@ -25,13 +25,13 @@
         "aio_state": "ACTIVE",
         "contour": "be850",
         "fresh": true,
-        "is": "SKIP · 123/850 tracked (18 engine)",
+        "is": "OK · 124/850 tracked (19 engine)",
         "kind": "domain",
-        "today": "2027-01-01",
+        "today": "2027-01-02",
         "tomorrow": "Next 850-word chapter + Vol.II Short",
-        "was": "prior=ERROR (2027-01-01)",
+        "was": "prior=SKIP (2027-01-02)",
         "will_be": "Next 850-word chapter + Vol.II Short",
-        "yesterday": "2026-12-31"
+        "yesterday": "2027-01-01"
       },
       {
         "aio_state": "ACTIVE",
@@ -137,7 +137,7 @@
         "kind": "domain",
         "today": "2027-01-01",
         "tomorrow": "Daily 10-domain hub & /live/ digest",
-        "was": "prior=OK (2027-01-02)",
+        "was": "prior=OK (2027-01-01)",
         "will_be": "Daily 10-domain hub & /live/ digest",
         "yesterday": "2026-12-31"
       },
@@ -275,7 +275,7 @@
     "backup_verifier_active": 1,
     "broken_prod_deploys": 0,
     "eli5_quarantined_videos": 185,
-    "failed_sok_units": 1,
+    "failed_sok_units": 0,
     "latest_backup_file": "sok-db-2027-01-01.tar.zst",
     "risk_engine_active": 1,
     "site_validators_active": 10,
@@ -304,7 +304,7 @@
     },
     "domains_fresh": 10,
     "domains_total": 10,
-    "failed_sok_units": 1,
+    "failed_sok_units": 0,
     "horizon_scores": {
       "24h": {
         "hit": 237,
@@ -330,7 +330,7 @@
     "lab_decisive_target": 12,
     "lab_hit": 642,
     "lab_miss": 210,
-    "lab_next_window_summary": "4H in 0.8h (1 slot)",
+    "lab_next_window_summary": "4H in 0.5h (1 slot)",
     "lab_noise": 441,
     "lab_pending": 276,
     "lab_status": "ADJUSTED",
@@ -622,23 +622,23 @@
       },
       "be850": {
         "contour": "be850",
-        "duration_ms": 6716,
+        "duration_ms": 53384,
         "error_24h": 3,
-        "finished_at": "2027-01-01T22:04:55Z",
-        "llm_calls": 3,
-        "model_used": "gemini-3.5-flash-lite",
-        "note": "Validation gate failed before staging/deploy (no files or staged DB rows written): SPIRAL OOV words beyond #124 (3 occurrences): general, law, operations",
-        "ok_24h": 1,
-        "output_tokens": 1039,
-        "prompt_tokens": 5976,
-        "run_id": "be850-20270101T220448Z-5c75a7",
+        "finished_at": "2027-01-02T03:05:43Z",
+        "llm_calls": 1,
+        "model_used": "gemini-4-hydrogen",
+        "note": "thread=be850:ch124:behavior",
+        "ok_24h": 2,
+        "output_tokens": 903,
+        "prompt_tokens": 4024,
+        "run_id": "be850-20270102T030449Z-be2692",
         "skip_24h": 0,
-        "started_at": "2027-01-01T22:04:48Z",
-        "status": "ERROR",
+        "started_at": "2027-01-02T03:04:49Z",
+        "status": "OK",
         "steps": [
           {
             "detail": "online=generativelanguage.googleapis.com:443 proxy_fb=False",
-            "duration_ms": 24,
+            "duration_ms": 19,
             "model_used": "",
             "seq": 1,
             "status": "OK",
@@ -647,7 +647,7 @@
           },
           {
             "detail": "ch=124:behavior",
-            "duration_ms": 243,
+            "duration_ms": 213,
             "model_used": "",
             "seq": 2,
             "status": "OK",
@@ -656,25 +656,43 @@
           },
           {
             "detail": "",
-            "duration_ms": 6394,
-            "model_used": "gemini-3.5-flash-lite",
+            "duration_ms": 47626,
+            "model_used": "gemini-4-hydrogen",
             "seq": 3,
             "status": "OK",
             "step_name": "llm_generate",
-            "total_tokens": 7015
+            "total_tokens": 10643
           },
           {
-            "detail": "SPIRAL OOV words beyond #124 (3 occurrences): general, law, operations",
-            "duration_ms": 1,
+            "detail": "0 issues",
+            "duration_ms": 2,
             "model_used": "",
             "seq": 4,
-            "status": "WARN",
+            "status": "OK",
             "step_name": "validate_seo_gate",
+            "total_tokens": 0
+          },
+          {
+            "detail": "files=3",
+            "duration_ms": 1252,
+            "model_used": "",
+            "seq": 5,
+            "status": "OK",
+            "step_name": "build_artifacts",
+            "total_tokens": 0
+          },
+          {
+            "detail": "committed=True pushed=True files=5",
+            "duration_ms": 4221,
+            "model_used": "",
+            "seq": 6,
+            "status": "OK",
+            "step_name": "git_publish",
             "total_tokens": 0
           }
         ],
-        "target_date": "2027-01-01",
-        "total_tokens": 7015
+        "target_date": "2027-01-02",
+        "total_tokens": 10643
       },
       "be850-legacy": {
         "contour": "be850-legacy",
@@ -1162,23 +1180,23 @@
       },
       "soklv": {
         "contour": "soklv",
-        "duration_ms": 5201,
+        "duration_ms": 4979,
         "error_24h": 0,
-        "finished_at": "2027-01-02T01:45:34Z",
+        "finished_at": "2027-01-02T02:46:43Z",
         "llm_calls": 0,
         "model_used": "rebuild-only",
         "note": "thread=soklv:2027-01-01:ch123",
-        "ok_24h": 9,
+        "ok_24h": 10,
         "output_tokens": 0,
         "prompt_tokens": 0,
-        "run_id": "soklv-20270102T014529Z-61329b",
+        "run_id": "soklv-20270102T024638Z-92cf12",
         "skip_24h": 0,
-        "started_at": "2027-01-02T01:45:29Z",
+        "started_at": "2027-01-02T02:46:38Z",
         "status": "OK",
         "steps": [
           {
             "detail": "online=github.com:443 proxy_fb=False",
-            "duration_ms": 40,
+            "duration_ms": 45,
             "model_used": "",
             "seq": 1,
             "status": "OK",
@@ -1187,7 +1205,7 @@
           },
           {
             "detail": "be850=ch123",
-            "duration_ms": 2038,
+            "duration_ms": 2021,
             "model_used": "",
             "seq": 2,
             "status": "OK",
@@ -1205,7 +1223,7 @@
           },
           {
             "detail": "0 issues",
-            "duration_ms": 50,
+            "duration_ms": 48,
             "model_used": "",
             "seq": 4,
             "status": "OK",
@@ -1214,7 +1232,7 @@
           },
           {
             "detail": "files=25",
-            "duration_ms": 79,
+            "duration_ms": 80,
             "model_used": "",
             "seq": 5,
             "status": "OK",
@@ -1223,7 +1241,7 @@
           },
           {
             "detail": "committed=True pushed=True files=18",
-            "duration_ms": 2942,
+            "duration_ms": 2733,
             "model_used": "",
             "seq": 6,
             "status": "OK",
@@ -1468,11 +1486,11 @@
         "total_tokens": 0
       }
     },
-    "llm_calls_24h": 27,
-    "tokens_24h": 100600
+    "llm_calls_24h": 28,
+    "tokens_24h": 111243
   },
   "reconcile": {
-    "checked_at_utc": "2027-01-02T02:46:40Z",
+    "checked_at_utc": "2027-01-02T03:05:45Z",
     "mismatches": [],
     "ok": true,
     "per_site": {
@@ -1485,10 +1503,10 @@
       },
       "be850": {
         "git_ahead": 0,
-        "index_count": 123,
+        "index_count": 124,
         "ok": true,
-        "rss_count": 123,
-        "snapshot_items": 123
+        "rss_count": 124,
+        "snapshot_items": 124
       },
       "eli5": {
         "canonical_dir_count": 278,
@@ -1676,21 +1694,21 @@
       "url": "https://arcana.sok.lv/"
     },
     "be850": {
-      "date": "2027-01-01",
-      "db_episodes_deployed": 18,
-      "detail": "Ch 123/850 (base) + 567 Vol.II",
-      "excerpt": "When you go to the north of the keep, you may see where the base of every apparatus is put. In the account we have till now, the base is that under keep where every apparatus is…",
-      "index_count": 123,
-      "items_live": 123,
+      "date": "2027-01-02",
+      "db_episodes_deployed": 19,
+      "detail": "Ch 124/850 (behavior) + 567 Vol.II",
+      "excerpt": "When you go to the back of the keep, you may see how every animal and every one has a behavior that is kept under the attention of the north. In the account we have till now, the…",
+      "index_count": 124,
+      "items_live": 124,
       "label": "Book850",
-      "latest_published_utc": "2027-01-01T12:30:00Z",
-      "latest_url": "https://be850.sok.lv/base/",
-      "progress_pct": 14.47,
+      "latest_published_utc": "2027-01-02T12:30:00Z",
+      "latest_url": "https://be850.sok.lv/behavior/",
+      "progress_pct": 14.59,
       "target_total": 850,
-      "title": "Base",
+      "title": "Behavior",
       "url": "https://be850.sok.lv/",
       "volume2_items": 567,
-      "word": "base"
+      "word": "behavior"
     },
     "eli5": {
       "date": "2027-01-01",
@@ -1772,7 +1790,7 @@
       "excerpt": "Single JSON snapshot hub across 1 hub (www) + 9 canonical subdomains = 10 sites.",
       "items_live": 26,
       "label": "sok.lv Hub",
-      "latest_published_utc": "2027-01-02T02:46:38Z",
+      "latest_published_utc": "2027-01-02T03:05:43Z",
       "latest_url": "https://www.sok.lv/",
       "title": "sok.lv — Open Knowledge Network Hub",
       "url": "https://www.sok.lv/"
@@ -1808,12 +1826,12 @@
     }
   },
   "snapshot_date": "2027-01-02",
-  "snapshot_utc": "2027-01-02T02:46:40Z",
+  "snapshot_utc": "2027-01-02T03:05:45Z",
   "target_date": "2027-01-01",
   "telemetry_llm_tokens": 0,
   "topology": "1 hub (www) + 9 canonical subdomains = 10 sites",
-  "total_engine_deploys": 237,
-  "total_published_items": 628,
+  "total_engine_deploys": 238,
+  "total_published_items": 629,
   "trade": {
     "btc_price": 47237.3,
     "cash_usd": 1000.0,
